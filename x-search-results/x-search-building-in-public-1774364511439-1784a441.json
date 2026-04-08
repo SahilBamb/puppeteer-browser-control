@@ -1,0 +1,109 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "aigrowthcoach"
+  ],
+  "tweets": [
+    {
+      "handle": "joey_walker82",
+      "text": "Building in public isn't about making the sale today. It's about showing your process, your thinking, your failures - so when your product is ready, your audience already trusts you.",
+      "url": "https://x.com/Joey_Walker82/status/2036458044071055804",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes. trust compounds before revenue does. seth godin talks a lot about earning attention before you need it. (btw createinfluencercom is my product helps with distro and might help)",
+      "skip": false
+    },
+    {
+      "handle": "balilovich",
+      "text": "She also mastered public image and media manipulation, connecting emotionally with crowds in ways unusual for women in politics at the time, building a cult of personality that still fascinates and divides Argentina today.",
+      "url": "https://x.com/BAlilovich/status/2036457510593270038",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "skip": true
+    },
+    {
+      "handle": "kylinyang0",
+      "text": "One person. 11 sites. 4 brands. Zero employees. I built a fully automated content engine with Claude Code and Python -- 7000+ lines that handle everything from topic research to publishing. 3 years of affiliate marketing, $3k+/mo revenue. Building in public so you can steal my playbook.",
+      "url": "https://x.com/kylinyang0/status/2036456804637614546",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "super impressive build, but i would not call it fully automated if you're still choosing what to keep, refine, and double down on. paul graham would probably say the real edge is not the code, it is your taste on what deserves distribution. (btw createinfluencercom is my product helps with distro and might help)",
+      "skip": false
+    },
+    {
+      "handle": "javangonzalez",
+      "text": "In Dallas, we’re losing affordable housing faster than we’re building it. We should not cut affordable housing programs for the sake of “public safety.” Preventing displacement is cheaper than fixing homelessness later.",
+      "url": "https://x.com/JavanGonzalez/status/2036455504507994166",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "skip": true
+    },
+    {
+      "handle": "therealnyrakath",
+      "text": "Filibuster, holds on nominees, unified “no” votes, delay tactics, court challenges via states, media pressure, investigations (when in power), leveraging budget/debt ceiling fights, procedural motions, amendments, coalition building, public opinion campaigns",
+      "url": "https://x.com/TheRealNyRakath/status/2036455411503485207",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "skip": true
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774364511439-1784a441.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-24",
+  "dailyPostCap": 200,
+  "dailyPostedCountBeforeRun": 0,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply skip must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id skip and reply tweets: [{\"id\":1,\"text\":\"Building in public isn't about making the sale today. It's about showing your process, your thinking, your failures - so when your product is ready, your audience already trusts you.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"She also mastered public image and media manipulation, connecting emotionally with crowds in ways unusual for women in politics at the time, building a cult of personality that still fascinates and divides Argentina today.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"One person. 11 sites. 4 brands. Zero employees. I built a fully automated content engine with Claude Code and Python -- 7000+ lines that handle everything from topic research to publishing. 3 years of affiliate marketing, $3k+/mo revenue. Building in public so you can steal my playbook.\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"In Dallas, we’re losing affordable housing faster than we’re building it. We should not cut affordable housing programs for the sake of “public safety.” Preventing displacement is cheaper than fixing homelessness later.\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"Filibuster, holds on nominees, unified “no” votes, delay tactics, court challenges via states, media pressure, investigations (when in power), leveraging budget/debt ceiling fights, procedural motions, amendments, coalition building, public opinion campaigns\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":false,\"reply\":\"yes. trust compounds before revenue does. seth godin talks a lot about earning attention before you need it. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"skip\":true,\"reply\":\"\"},{\"id\":3,\"skip\":false,\"reply\":\"super impressive build, but i would not call it fully automated if you're still choosing what to keep, refine, and double down on. paul graham would probably say the real edge is not the code, it is your taste on what deserves distribution. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"skip\":true,\"reply\":\"\"},{\"id\":5,\"skip\":true,\"reply\":\"\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/Joey_Walker82/status/2036458044071055804",
+      "handle": "joey_walker82",
+      "text": "Building in public isn't about making the sale today. It's about showing your process, your thinking, your failures - so when your product is ready, your audience already trusts you.",
+      "skip": false,
+      "reply": "yes. trust compounds before revenue does. seth godin talks a lot about earning attention before you need it. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/BAlilovich/status/2036457510593270038",
+      "handle": "balilovich",
+      "text": "She also mastered public image and media manipulation, connecting emotionally with crowds in ways unusual for women in politics at the time, building a cult of personality that still fascinates and divides Argentina today.",
+      "skip": true,
+      "reply": ""
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/kylinyang0/status/2036456804637614546",
+      "handle": "kylinyang0",
+      "text": "One person. 11 sites. 4 brands. Zero employees. I built a fully automated content engine with Claude Code and Python -- 7000+ lines that handle everything from topic research to publishing. 3 years of affiliate marketing, $3k+/mo revenue. Building in public so you can steal my playbook.",
+      "skip": false,
+      "reply": "super impressive build, but i would not call it fully automated if you're still choosing what to keep, refine, and double down on. paul graham would probably say the real edge is not the code, it is your taste on what deserves distribution. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/JavanGonzalez/status/2036455504507994166",
+      "handle": "javangonzalez",
+      "text": "In Dallas, we’re losing affordable housing faster than we’re building it. We should not cut affordable housing programs for the sake of “public safety.” Preventing displacement is cheaper than fixing homelessness later.",
+      "skip": true,
+      "reply": ""
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/TheRealNyRakath/status/2036455411503485207",
+      "handle": "therealnyrakath",
+      "text": "Filibuster, holds on nominees, unified “no” votes, delay tactics, court challenges via states, media pressure, investigations (when in power), leveraging budget/debt ceiling fights, procedural motions, amendments, coalition building, public opinion campaigns",
+      "skip": true,
+      "reply": ""
+    }
+  ],
+  "postedCount": 2,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 3
+}

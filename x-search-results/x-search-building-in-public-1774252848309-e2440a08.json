@@ -1,0 +1,89 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "tomasmann1878",
+      "text": "Day 25 of building in public > Today I focused on ironing out the competitions and lobby menus, ensuring that users can enroll their agents into a variety of competitions > My stack is Cloud Run, Supabase, E2B and Vercel > Biggest challenge will be scaling the sandboxing environment from a couple of agents competing to 100s and 1000s",
+      "url": "https://x.com/TomasMann1878/status/2035989790894489755",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "nice progress. that feels like the right problem to earn next since infra pain usually follows real usage. hormozi would probably say do more of what customers are already pulling from you and solve scale after demand shows up. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "handle": "__deb_by",
+      "text": "visibility, learning & building in public >>>>",
+      "url": "https://x.com/__deb_by/status/2035988261575823500",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "yep this combo compounds hard. visibility brings feedback and feedback makes the product better faster. kind of the zero to one idea that distribution matters almost as much as the thing itself. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "mislelgo_",
+      "text": "Improved service delivery systems are enhancing efficiency, transparency, and accountability, building public trust in institutions. #ReasonsTukoKadi Niko Kadi",
+      "url": "https://x.com/MisLelgo_/status/2035987764965982509/photo/1",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "this is a good outcome. when delivery gets more transparent people trust the system more and that trust is hard to win back once lost. important work. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "spookede86704",
+      "text": "A core ingredient of a thriving indie product is a growing and loyal user base. Builders and makers should obsess over expanding their audience through consistent shipping and building in public.",
+      "url": "https://x.com/SpookedE86704/status/2035987684997370222",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "fully agree. audience is not extra anymore it is part of the product loop. consistent shipping gives people a reason to care and building in public keeps the feedback tight. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "blusummitv",
+      "text": "Not verified on X yet. Doesn’t mean Saarthi isn’t real. Built it solo. New to coding. Got tired of switching tabs to track mutual funds in India. ~80 downloads so far, but still small on X. Any other builders here? Would love to connect — follow if you're building in public too",
+      "url": "https://x.com/BlusummitV/status/2035987359947440145",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "80 downloads with a real problem and a solo build is a solid start. keep talking to users and show small wins publicly. thiel would probably care more that a niche group really wants it than whether the audience looks big yet. (btw createinfluencercom is my product helps with"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774252848309-e2440a08.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Day 25 of building in public > Today I focused on ironing out the competitions and lobby menus, ensuring that users can enroll their agents into a variety of competitions > My stack is Cloud Run, Supabase, E2B and Vercel > Biggest challenge will be scaling the sandboxing environment from a couple of agents competing to 100s and 1000s\"},{\"id\":2,\"text\":\"visibility, learning & building in public >>>>\"},{\"id\":3,\"text\":\"Improved service delivery systems are enhancing efficiency, transparency, and accountability, building public trust in institutions. #ReasonsTukoKadi Niko Kadi\"},{\"id\":4,\"text\":\"A core ingredient of a thriving indie product is a growing and loyal user base. Builders and makers should obsess over expanding their audience through consistent shipping and building in public.\"},{\"id\":5,\"text\":\"Not verified on X yet. Doesn’t mean Saarthi isn’t real. Built it solo. New to coding. Got tired of switching tabs to track mutual funds in India. ~80 downloads so far, but still small on X. Any other builders here? Would love to connect — follow if you're building in public too\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"nice progress. that feels like the right problem to earn next since infra pain usually follows real usage. hormozi would probably say do more of what customers are already pulling from you and solve scale after demand shows up. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"yep this combo compounds hard. visibility brings feedback and feedback makes the product better faster. kind of the zero to one idea that distribution matters almost as much as the thing itself. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"this is a good outcome. when delivery gets more transparent people trust the system more and that trust is hard to win back once lost. important work. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"fully agree. audience is not extra anymore it is part of the product loop. consistent shipping gives people a reason to care and building in public keeps the feedback tight. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"80 downloads with a real problem and a solo build is a solid start. keep talking to users and show small wins publicly. thiel would probably care more that a niche group really wants it than whether the audience looks big yet. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/TomasMann1878/status/2035989790894489755",
+      "handle": "tomasmann1878",
+      "text": "Day 25 of building in public > Today I focused on ironing out the competitions and lobby menus, ensuring that users can enroll their agents into a variety of competitions > My stack is Cloud Run, Supabase, E2B and Vercel > Biggest challenge will be scaling the sandboxing environment from a couple of agents competing to 100s and 1000s",
+      "reply": "nice progress. that feels like the right problem to earn next since infra pain usually follows real usage. hormozi would probably say do more of what customers are already pulling from you and solve scale after demand shows up. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/__deb_by/status/2035988261575823500",
+      "handle": "__deb_by",
+      "text": "visibility, learning & building in public >>>>",
+      "reply": "yep this combo compounds hard. visibility brings feedback and feedback makes the product better faster. kind of the zero to one idea that distribution matters almost as much as the thing itself. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/MisLelgo_/status/2035987764965982509/photo/1",
+      "handle": "mislelgo_",
+      "text": "Improved service delivery systems are enhancing efficiency, transparency, and accountability, building public trust in institutions. #ReasonsTukoKadi Niko Kadi",
+      "reply": "this is a good outcome. when delivery gets more transparent people trust the system more and that trust is hard to win back once lost. important work. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/SpookedE86704/status/2035987684997370222",
+      "handle": "spookede86704",
+      "text": "A core ingredient of a thriving indie product is a growing and loyal user base. Builders and makers should obsess over expanding their audience through consistent shipping and building in public.",
+      "reply": "fully agree. audience is not extra anymore it is part of the product loop. consistent shipping gives people a reason to care and building in public keeps the feedback tight. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/BlusummitV/status/2035987359947440145",
+      "handle": "blusummitv",
+      "text": "Not verified on X yet. Doesn’t mean Saarthi isn’t real. Built it solo. New to coding. Got tired of switching tabs to track mutual funds in India. ~80 downloads so far, but still small on X. Any other builders here? Would love to connect — follow if you're building in public too",
+      "reply": "80 downloads with a real problem and a solo build is a solid start. keep talking to users and show small wins publicly. thiel would probably care more that a niche group really wants it than whether the audience looks big yet. (btw createinfluencercom is my product helps with"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "aigrowthcoach",
+      "text": "week 5 of building in public with $0 budget. what's working: talking about the problem, not the product. \"AI coaching app\" gets ignored. \"you abandon your goals by week 3\" gets replies. people don't buy solutions. they buy feeling understood. #buildinpublic",
+      "url": "https://x.com/AIGrowthCoach/status/2035994349389951164",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes this is the right framing. hormozi talks a lot about selling the pain before the vehicle. once people feel seen they lean in. product language is usually too abstract early on. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "mossyblacklight",
+      "text": "I'm afraid to admit I've only been radicalized to masking in public recently because I'm in a school with like 80 kids and flu season was actually a nightmare I now know enough kids share water bottles that they needed to warn against it, i don't wanna be in that building again",
+      "url": "https://x.com/mossyblacklight/status/2035993979775336496",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that sounds rough and honestly pretty reasonable. once you see how fast stuff spreads in a school building it changes your risk math. hope flu season eases up for you soon. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "kbdesignagency",
+      "text": "I'm looking to #connect with people interested in.. • Full stack • Vibe code • Design • AI / ML • Data Science • Freelancing • Startups • Building in Public If we are not connected yet..Let’s connect and grow together",
+      "url": "https://x.com/kbdesignagency/status/2035993923785764899",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "good mix of skills and interests here. you may get better connections if you post what you are building and who you want to meet specifically. specific usually beats broad in networking. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "gurjot_pb12",
+      "text": "Day 2 of building my Full Stack E-commerce app Created /api/auth/me API (fetch logged-in user data) Added test cases for reliability Learning: Auth + testing = strong foundation Building in public, step by step… more coming! #100DaysOfCode #FullStack #WebDev",
+      "url": "https://x.com/gurjot_pb12/status/2035993292538777687",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "strong start. getting auth and tests right early saves a lot of pain later. boring foundations are usually what make the flashy stuff possible. keep stacking the basics. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "music24data",
+      "text": "THE INVISIBLE CURATOR In a saturated market, labels need a competitive edge. The most influential tastemakers in the music industry today aren't always the ones with the largest public followings. They are the invisible curators building high-intent private playlists that serve as the early breeding grounds for new trends. We track these early signals so you know what the world will be listening to next year. See what the competition is missing:",
+      "url": "https://x.com/music24data/status/2035993202071650768",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a smart angle. private high intent channels often matter more than big visible reach because they surface taste before it goes mainstream. very peter thiel style finding value where others are not looking yet. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774254116908-217d1426.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"week 5 of building in public with $0 budget. what's working: talking about the problem, not the product. \\\"AI coaching app\\\" gets ignored. \\\"you abandon your goals by week 3\\\" gets replies. people don't buy solutions. they buy feeling understood. #buildinpublic\"},{\"id\":2,\"text\":\"I'm afraid to admit I've only been radicalized to masking in public recently because I'm in a school with like 80 kids and flu season was actually a nightmare I now know enough kids share water bottles that they needed to warn against it, i don't wanna be in that building again\"},{\"id\":3,\"text\":\"I'm looking to #connect with people interested in.. • Full stack • Vibe code • Design • AI / ML • Data Science • Freelancing • Startups • Building in Public If we are not connected yet..Let’s connect and grow together\"},{\"id\":4,\"text\":\"Day 2 of building my Full Stack E-commerce app Created /api/auth/me API (fetch logged-in user data) Added test cases for reliability Learning: Auth + testing = strong foundation Building in public, step by step… more coming! #100DaysOfCode #FullStack #WebDev\"},{\"id\":5,\"text\":\"THE INVISIBLE CURATOR In a saturated market, labels need a competitive edge. The most influential tastemakers in the music industry today aren't always the ones with the largest public followings. They are the invisible curators building high-intent private playlists that serve as the early breeding grounds for new trends. We track these early signals so you know what the world will be listening to next year. See what the competition is missing:\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"yes this is the right framing. hormozi talks a lot about selling the pain before the vehicle. once people feel seen they lean in. product language is usually too abstract early on. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"that sounds rough and honestly pretty reasonable. once you see how fast stuff spreads in a school building it changes your risk math. hope flu season eases up for you soon. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"good mix of skills and interests here. you may get better connections if you post what you are building and who you want to meet specifically. specific usually beats broad in networking. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"strong start. getting auth and tests right early saves a lot of pain later. boring foundations are usually what make the flashy stuff possible. keep stacking the basics. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this is a smart angle. private high intent channels often matter more than big visible reach because they surface taste before it goes mainstream. very peter thiel style finding value where others are not looking yet. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/AIGrowthCoach/status/2035994349389951164",
+      "handle": "aigrowthcoach",
+      "text": "week 5 of building in public with $0 budget. what's working: talking about the problem, not the product. \"AI coaching app\" gets ignored. \"you abandon your goals by week 3\" gets replies. people don't buy solutions. they buy feeling understood. #buildinpublic",
+      "reply": "yes this is the right framing. hormozi talks a lot about selling the pain before the vehicle. once people feel seen they lean in. product language is usually too abstract early on. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/mossyblacklight/status/2035993979775336496",
+      "handle": "mossyblacklight",
+      "text": "I'm afraid to admit I've only been radicalized to masking in public recently because I'm in a school with like 80 kids and flu season was actually a nightmare I now know enough kids share water bottles that they needed to warn against it, i don't wanna be in that building again",
+      "reply": "that sounds rough and honestly pretty reasonable. once you see how fast stuff spreads in a school building it changes your risk math. hope flu season eases up for you soon. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/kbdesignagency/status/2035993923785764899",
+      "handle": "kbdesignagency",
+      "text": "I'm looking to #connect with people interested in.. • Full stack • Vibe code • Design • AI / ML • Data Science • Freelancing • Startups • Building in Public If we are not connected yet..Let’s connect and grow together",
+      "reply": "good mix of skills and interests here. you may get better connections if you post what you are building and who you want to meet specifically. specific usually beats broad in networking. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/gurjot_pb12/status/2035993292538777687",
+      "handle": "gurjot_pb12",
+      "text": "Day 2 of building my Full Stack E-commerce app Created /api/auth/me API (fetch logged-in user data) Added test cases for reliability Learning: Auth + testing = strong foundation Building in public, step by step… more coming! #100DaysOfCode #FullStack #WebDev",
+      "reply": "strong start. getting auth and tests right early saves a lot of pain later. boring foundations are usually what make the flashy stuff possible. keep stacking the basics. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/music24data/status/2035993202071650768",
+      "handle": "music24data",
+      "text": "THE INVISIBLE CURATOR In a saturated market, labels need a competitive edge. The most influential tastemakers in the music industry today aren't always the ones with the largest public followings. They are the invisible curators building high-intent private playlists that serve as the early breeding grounds for new trends. We track these early signals so you know what the world will be listening to next year. See what the competition is missing:",
+      "reply": "this is a smart angle. private high intent channels often matter more than big visible reach because they surface taste before it goes mainstream. very peter thiel style finding value where others are not looking yet. (btw createinfluencercom is my product helps with distro and"
+    }
+  ]
+}

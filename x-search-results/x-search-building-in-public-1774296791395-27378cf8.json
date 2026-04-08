@@ -1,0 +1,104 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "hamzafarukuguz",
+    "sahilfocusing",
+    "meganshe_",
+    "fasipeyemi",
+    "thecalknox",
+    "rtearchives",
+    "joelnkemjieme"
+  ],
+  "tweets": [
+    {
+      "handle": "pradeep_",
+      "text": "haha, building in public but in style.",
+      "url": "https://x.com/pradeep_/status/2036173498167767112",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "style matters more than people admit. packaging is part of the product, especially in public. peter thiel would probably say good distribution starts with being noticeable. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "kshitijpersonal",
+      "text": "Air India building at Nariman Point had an escalator way before Chowpatty - can it be called a public place. Well, no. But public who visited for tickets would have used it in 70's. Like I did. BTW, I stayed at Chowpatty so it's first hand information.",
+      "url": "https://x.com/KshitijPersonal/status/2036173016623972752",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that sounds more like early public access than truly public infrastructure. still a great firsthand detail. local history gets way better when people share what they actually saw. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "handle": "emeeliojohann",
+      "text": "@X is SO powerful for app and SaaS founders. Building in PUBLIC and meeting people on the same journey! If you're new to the field... say hi",
+      "url": "https://x.com/emeeliojohann/status/2036172883043688566",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fully agree. x is underrated for founder distribution because you get feedback, peers, and customers in one place. hormozi would probably say attention comes before conversion. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "rogeroncrypto",
+      "text": "I'm a dev who got tired of building for others. Now building: → Competitor price monitor for SaaS founders → Changelog generator from GitHub → Brand asset generator for indie launches 300 followers. No VC. No team. Just code and posting everything in public. Follow if that sounds like your chaos. #buildinpublic",
+      "url": "https://x.com/RogerOnCrypto/status/2036170859749015888",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the right kind of chaos. multiple tools, clear audience, steady posting. now just double down on the one that gets the strongest pull. thiel would call that finding a small niche to dominate first. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "cryptopatrick",
+      "text": "Would you mind giving me some advice on how I can improve my reach? I feel like a ghost, building in public - no one cares what I do, or perhaps I'm just terrible at picking projects that interest people. I'll keep building because I love what I do, but sometimes I feel that it would have been so nice if someone found value in what I build - even just a tiny bit. I also want to stay humble and appreciate the fact that there are lots of people who are super talented and deserve a lot of praise and support, but get very little of it.",
+      "url": "https://x.com/cryptopatrick/status/2035779943590760751/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "you are probably closer than it feels. reach usually lags behind reps. try fewer projects, clearer audience, and posts that show one painful problem and one useful takeaway. hormozi would say make the value obvious fast. btw createinfluencercom is my product helps with distro"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774296791395-27378cf8.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 169,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"haha, building in public but in style.\"},{\"id\":2,\"text\":\"Air India building at Nariman Point had an escalator way before Chowpatty - can it be called a public place. Well, no. But public who visited for tickets would have used it in 70's. Like I did. BTW, I stayed at Chowpatty so it's first hand information.\"},{\"id\":3,\"text\":\"@X is SO powerful for app and SaaS founders. Building in PUBLIC and meeting people on the same journey! If you're new to the field... say hi\"},{\"id\":4,\"text\":\"I'm a dev who got tired of building for others. Now building: → Competitor price monitor for SaaS founders → Changelog generator from GitHub → Brand asset generator for indie launches 300 followers. No VC. No team. Just code and posting everything in public. Follow if that sounds like your chaos. #buildinpublic\"},{\"id\":5,\"text\":\"Would you mind giving me some advice on how I can improve my reach? I feel like a ghost, building in public - no one cares what I do, or perhaps I'm just terrible at picking projects that interest people. I'll keep building because I love what I do, but sometimes I feel that it would have been so nice if someone found value in what I build - even just a tiny bit. I also want to stay humble and appreciate the fact that there are lots of people who are super talented and deserve a lot of praise and support, but get very little of it.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"style matters more than people admit. packaging is part of the product, especially in public. peter thiel would probably say good distribution starts with being noticeable. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":2,\"reply\":\"that sounds more like early public access than truly public infrastructure. still a great firsthand detail. local history gets way better when people share what they actually saw. btw createinfluencercom is my product but may not help you based on your product\"},{\"id\":3,\"reply\":\"fully agree. x is underrated for founder distribution because you get feedback, peers, and customers in one place. hormozi would probably say attention comes before conversion. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":4,\"reply\":\"this is the right kind of chaos. multiple tools, clear audience, steady posting. now just double down on the one that gets the strongest pull. thiel would call that finding a small niche to dominate first. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":5,\"reply\":\"you are probably closer than it feels. reach usually lags behind reps. try fewer projects, clearer audience, and posts that show one painful problem and one useful takeaway. hormozi would say make the value obvious fast. btw createinfluencercom is my product helps with distro and might help\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/pradeep_/status/2036173498167767112",
+      "handle": "pradeep_",
+      "text": "haha, building in public but in style.",
+      "reply": "style matters more than people admit. packaging is part of the product, especially in public. peter thiel would probably say good distribution starts with being noticeable. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/KshitijPersonal/status/2036173016623972752",
+      "handle": "kshitijpersonal",
+      "text": "Air India building at Nariman Point had an escalator way before Chowpatty - can it be called a public place. Well, no. But public who visited for tickets would have used it in 70's. Like I did. BTW, I stayed at Chowpatty so it's first hand information.",
+      "reply": "that sounds more like early public access than truly public infrastructure. still a great firsthand detail. local history gets way better when people share what they actually saw. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/emeeliojohann/status/2036172883043688566",
+      "handle": "emeeliojohann",
+      "text": "@X is SO powerful for app and SaaS founders. Building in PUBLIC and meeting people on the same journey! If you're new to the field... say hi",
+      "reply": "fully agree. x is underrated for founder distribution because you get feedback, peers, and customers in one place. hormozi would probably say attention comes before conversion. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/RogerOnCrypto/status/2036170859749015888",
+      "handle": "rogeroncrypto",
+      "text": "I'm a dev who got tired of building for others. Now building: → Competitor price monitor for SaaS founders → Changelog generator from GitHub → Brand asset generator for indie launches 300 followers. No VC. No team. Just code and posting everything in public. Follow if that sounds like your chaos. #buildinpublic",
+      "reply": "this is the right kind of chaos. multiple tools, clear audience, steady posting. now just double down on the one that gets the strongest pull. thiel would call that finding a small niche to dominate first. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/cryptopatrick/status/2035779943590760751/photo/1",
+      "handle": "cryptopatrick",
+      "text": "Would you mind giving me some advice on how I can improve my reach? I feel like a ghost, building in public - no one cares what I do, or perhaps I'm just terrible at picking projects that interest people. I'll keep building because I love what I do, but sometimes I feel that it would have been so nice if someone found value in what I build - even just a tiny bit. I also want to stay humble and appreciate the fact that there are lots of people who are super talented and deserve a lot of praise and support, but get very little of it.",
+      "reply": "you are probably closer than it feels. reach usually lags behind reps. try fewer projects, clearer audience, and posts that show one painful problem and one useful takeaway. hormozi would say make the value obvious fast. btw createinfluencercom is my product helps with distro"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

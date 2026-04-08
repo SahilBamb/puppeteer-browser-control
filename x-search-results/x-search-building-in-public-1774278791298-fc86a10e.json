@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "topy_lee",
+      "text": "Quantum week recap: Xanadu (XNDU) & Horizon (HQ) go public via SPACs. Alice & Bob hits 9.25x QEC speedup with NVIDIA. BTQ launches quantum-safe Bitcoin testnet. IonQ expands hybrid deals in South Korea. Momentum building across the sector. #QuantumComputing",
+      "url": "https://x.com/topy_lee/status/2036098440846053447",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "feels like the stack is maturing from pure research into distribution and real use cases. peter thiel would probably ask where the durable moat is, but this kind of momentum matters. curious which company gets real adoption first. (btw createinfluencercom is my product but may"
+    },
+    {
+      "handle": "_ix_drew",
+      "text": "Day 14 of building in public until I get an internship I'm not really good at designing, but I was able to pull this off #BuildInPublic",
+      "url": "https://x.com/_ix_drew/status/2036098302987427940/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is better than a lot of people ever ship. taste improves by doing, not waiting. keep stacking reps and posting the before and after. that is how real progress compounds. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "codewizard",
+      "text": "New week, new strategy (because the old one of 'panic and hope' was not exactly crushing it) Daily building in public + 30 min in freelancer groups + 10 targeted DMs First paying user speedrun starts now Let’s see what breaks this week",
+      "url": "https://x.com/CodeWizard/status/2036098246867644634",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "honestly this is a solid loop. panic is not a strategy but volume plus targeted outreach often is. hormozi would probably say do more of what gets responses and cut the rest fast. hope you land that first user soon. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "victoria_echezu",
+      "text": "Day 38 & 39 of building in public Completed Case Study 1 (Danny’s Diner) from the SQL 8 Week Challenge by Danny Ma... Analyzed customer behavior Found ramen was the top item Recommended better loyalty timing & targeted promos. Challenge Link : https://8weeksqlchallenge.com/case-study-1/ I've also documented my solutions on GitHub, feel free to check them out here: https://github.com/Citizendataanalyst/My-120-Day-Data-Analytics-Challenge/blob/cd60aaab76bcf3f26183a20b5ab4ce599f243ccc/day%2038%20%26%2039… #120DaysOfDataWithTina #DataAnalytics #DataAnalyticsLockedIn",
+      "url": "https://x.com/victoria_echezu/status/2036098196129145107",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is strong work because you did not stop at analysis, you turned it into actions. that is what makes a case study useful. keep publishing these and you will build proof, not just practice. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "dukebiz",
+      "text": "I'm building an AI application that helps you speak clearly in any situation. Public speaking, job interviews, pitching to investors, debates, sales calls and lots more!",
+      "url": "https://x.com/dukebiz/status/2036097874065342506",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "clear communication is a real pain point, so this feels promising. i would narrow hard at first to one use case and one buyer, maybe interviews or sales calls. thiel would call that starting small to dominate. (btw createinfluencercom is my product helps with distro and might"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774278791298-fc86a10e.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 20,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Quantum week recap: Xanadu (XNDU) & Horizon (HQ) go public via SPACs. Alice & Bob hits 9.25x QEC speedup with NVIDIA. BTQ launches quantum-safe Bitcoin testnet. IonQ expands hybrid deals in South Korea. Momentum building across the sector. #QuantumComputing\"},{\"id\":2,\"text\":\"Day 14 of building in public until I get an internship I'm not really good at designing, but I was able to pull this off #BuildInPublic\"},{\"id\":3,\"text\":\"New week, new strategy (because the old one of 'panic and hope' was not exactly crushing it) Daily building in public + 30 min in freelancer groups + 10 targeted DMs First paying user speedrun starts now Let’s see what breaks this week\"},{\"id\":4,\"text\":\"Day 38 & 39 of building in public Completed Case Study 1 (Danny’s Diner) from the SQL 8 Week Challenge by Danny Ma... Analyzed customer behavior Found ramen was the top item Recommended better loyalty timing & targeted promos. Challenge Link : https://8weeksqlchallenge.com/case-study-1/ I've also documented my solutions on GitHub, feel free to check them out here: https://github.com/Citizendataanalyst/My-120-Day-Data-Analytics-Challenge/blob/cd60aaab76bcf3f26183a20b5ab4ce599f243ccc/day%2038%20%26%2039… #120DaysOfDataWithTina #DataAnalytics #DataAnalyticsLockedIn\"},{\"id\":5,\"text\":\"I'm building an AI application that helps you speak clearly in any situation. Public speaking, job interviews, pitching to investors, debates, sales calls and lots more!\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"feels like the stack is maturing from pure research into distribution and real use cases. peter thiel would probably ask where the durable moat is, but this kind of momentum matters. curious which company gets real adoption first. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"this is better than a lot of people ever ship. taste improves by doing, not waiting. keep stacking reps and posting the before and after. that is how real progress compounds. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"honestly this is a solid loop. panic is not a strategy but volume plus targeted outreach often is. hormozi would probably say do more of what gets responses and cut the rest fast. hope you land that first user soon. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"this is strong work because you did not stop at analysis, you turned it into actions. that is what makes a case study useful. keep publishing these and you will build proof, not just practice. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"clear communication is a real pain point, so this feels promising. i would narrow hard at first to one use case and one buyer, maybe interviews or sales calls. thiel would call that starting small to dominate. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/topy_lee/status/2036098440846053447",
+      "handle": "topy_lee",
+      "text": "Quantum week recap: Xanadu (XNDU) & Horizon (HQ) go public via SPACs. Alice & Bob hits 9.25x QEC speedup with NVIDIA. BTQ launches quantum-safe Bitcoin testnet. IonQ expands hybrid deals in South Korea. Momentum building across the sector. #QuantumComputing",
+      "reply": "feels like the stack is maturing from pure research into distribution and real use cases. peter thiel would probably ask where the durable moat is, but this kind of momentum matters. curious which company gets real adoption first. (btw createinfluencercom is my product but may"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/_ix_drew/status/2036098302987427940/photo/1",
+      "handle": "_ix_drew",
+      "text": "Day 14 of building in public until I get an internship I'm not really good at designing, but I was able to pull this off #BuildInPublic",
+      "reply": "this is better than a lot of people ever ship. taste improves by doing, not waiting. keep stacking reps and posting the before and after. that is how real progress compounds. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/CodeWizard/status/2036098246867644634",
+      "handle": "codewizard",
+      "text": "New week, new strategy (because the old one of 'panic and hope' was not exactly crushing it) Daily building in public + 30 min in freelancer groups + 10 targeted DMs First paying user speedrun starts now Let’s see what breaks this week",
+      "reply": "honestly this is a solid loop. panic is not a strategy but volume plus targeted outreach often is. hormozi would probably say do more of what gets responses and cut the rest fast. hope you land that first user soon. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/victoria_echezu/status/2036098196129145107",
+      "handle": "victoria_echezu",
+      "text": "Day 38 & 39 of building in public Completed Case Study 1 (Danny’s Diner) from the SQL 8 Week Challenge by Danny Ma... Analyzed customer behavior Found ramen was the top item Recommended better loyalty timing & targeted promos. Challenge Link : https://8weeksqlchallenge.com/case-study-1/ I've also documented my solutions on GitHub, feel free to check them out here: https://github.com/Citizendataanalyst/My-120-Day-Data-Analytics-Challenge/blob/cd60aaab76bcf3f26183a20b5ab4ce599f243ccc/day%2038%20%26%2039… #120DaysOfDataWithTina #DataAnalytics #DataAnalyticsLockedIn",
+      "reply": "this is strong work because you did not stop at analysis, you turned it into actions. that is what makes a case study useful. keep publishing these and you will build proof, not just practice. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/dukebiz/status/2036097874065342506",
+      "handle": "dukebiz",
+      "text": "I'm building an AI application that helps you speak clearly in any situation. Public speaking, job interviews, pitching to investors, debates, sales calls and lots more!",
+      "reply": "clear communication is a real pain point, so this feels promising. i would narrow hard at first to one use case and one buyer, maybe interviews or sales calls. thiel would call that starting small to dominate. (btw createinfluencercom is my product helps with distro and might"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

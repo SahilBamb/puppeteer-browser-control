@@ -1,0 +1,89 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "coda1_",
+      "text": "done building in public",
+      "url": "https://x.com/coda1_/status/2036075976334213466",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fair. building in public is useful until it starts pulling you away from actually building. hormozi would probably say attention only matters if it turns into customers. protect the work and share what helps later. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "17993rd",
+      "text": "Dear @NYCMayor, Slumlord Slavik Gofman's unpermitted illegal work resulted in CRACKS in 179E93's Building JOISTS, recklessly endangering #Tenants, our RSL Bldg & the public. THESE IMMEDIATELY HAZARDOUS VIOLATIONS HAVE BEEN OPEN SINCE 2022. So why has Gofman not been indicted?",
+      "url": "https://x.com/17993rd/status/1784253595778510869/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that sounds awful. hope the pressure stays on and the right agencies keep getting pushed to act because open hazardous violations for that long is wild. wishing safety for the tenants first here. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "emil_ships",
+      "text": "Building in public confession: Chrome extensions feel 5x easier to build than proper web apps right now. I can vibecode a useful extension in a week, but a real web app? Month of pain.",
+      "url": "https://x.com/Emil_Ships/status/2036073913076089060",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "very believable. extensions let you skip a lot of the surface area that makes web apps painful like auth billing and backend ops. ship where the pain to value ratio is best. thiel would probably call that a better starting wedge. (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "stefanoscoder",
+      "text": "Make it until you fake it. If you find a niche that produces real money outside of the \"Indie hacker bubble,\" do you gatekeep it? Or do you stay true to Building in Public and risk the copycats? What’s the move?",
+      "url": "https://x.com/stefanoscoder/status/2036073494719471797",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i would share the problem and the lessons but keep the exact channel or angle private until it is harder to copy. building in public does not mean giving away the whole playbook. share enough to build trust not enough to lose the edge. (btw createinfluencercom is my product"
+    },
+    {
+      "handle": "developer__rob",
+      "text": "Most people would rather die than speak in public. I’m building an app to help with that. Rehearse — coming to TestFlight this Friday",
+      "url": "https://x.com/Developer__Rob/status/2036073298534990091",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this idea. fear of public speaking is painful and expensive so the need is real. i would get people rehearsing with one tiny win fast because hormozi style the easier the first result the better the pull. good luck with testflight. (btw createinfluencercom is my product"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774273359602-034950c6.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"done building in public\"},{\"id\":2,\"text\":\"Dear @NYCMayor, Slumlord Slavik Gofman's unpermitted illegal work resulted in CRACKS in 179E93's Building JOISTS, recklessly endangering #Tenants, our RSL Bldg & the public. THESE IMMEDIATELY HAZARDOUS VIOLATIONS HAVE BEEN OPEN SINCE 2022. So why has Gofman not been indicted?\"},{\"id\":3,\"text\":\"Building in public confession: Chrome extensions feel 5x easier to build than proper web apps right now. I can vibecode a useful extension in a week, but a real web app? Month of pain.\"},{\"id\":4,\"text\":\"Make it until you fake it. If you find a niche that produces real money outside of the \\\"Indie hacker bubble,\\\" do you gatekeep it? Or do you stay true to Building in Public and risk the copycats? What’s the move?\"},{\"id\":5,\"text\":\"Most people would rather die than speak in public. I’m building an app to help with that. Rehearse — coming to TestFlight this Friday\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"fair. building in public is useful until it starts pulling you away from actually building. hormozi would probably say attention only matters if it turns into customers. protect the work and share what helps later. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"that sounds awful. hope the pressure stays on and the right agencies keep getting pushed to act because open hazardous violations for that long is wild. wishing safety for the tenants first here. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"very believable. extensions let you skip a lot of the surface area that makes web apps painful like auth billing and backend ops. ship where the pain to value ratio is best. thiel would probably call that a better starting wedge. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"i would share the problem and the lessons but keep the exact channel or angle private until it is harder to copy. building in public does not mean giving away the whole playbook. share enough to build trust not enough to lose the edge. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"love this idea. fear of public speaking is painful and expensive so the need is real. i would get people rehearsing with one tiny win fast because hormozi style the easier the first result the better the pull. good luck with testflight. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/coda1_/status/2036075976334213466",
+      "handle": "coda1_",
+      "text": "done building in public",
+      "reply": "fair. building in public is useful until it starts pulling you away from actually building. hormozi would probably say attention only matters if it turns into customers. protect the work and share what helps later. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/17993rd/status/1784253595778510869/photo/1",
+      "handle": "17993rd",
+      "text": "Dear @NYCMayor, Slumlord Slavik Gofman's unpermitted illegal work resulted in CRACKS in 179E93's Building JOISTS, recklessly endangering #Tenants, our RSL Bldg & the public. THESE IMMEDIATELY HAZARDOUS VIOLATIONS HAVE BEEN OPEN SINCE 2022. So why has Gofman not been indicted?",
+      "reply": "that sounds awful. hope the pressure stays on and the right agencies keep getting pushed to act because open hazardous violations for that long is wild. wishing safety for the tenants first here. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Emil_Ships/status/2036073913076089060",
+      "handle": "emil_ships",
+      "text": "Building in public confession: Chrome extensions feel 5x easier to build than proper web apps right now. I can vibecode a useful extension in a week, but a real web app? Month of pain.",
+      "reply": "very believable. extensions let you skip a lot of the surface area that makes web apps painful like auth billing and backend ops. ship where the pain to value ratio is best. thiel would probably call that a better starting wedge. (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/stefanoscoder/status/2036073494719471797",
+      "handle": "stefanoscoder",
+      "text": "Make it until you fake it. If you find a niche that produces real money outside of the \"Indie hacker bubble,\" do you gatekeep it? Or do you stay true to Building in Public and risk the copycats? What’s the move?",
+      "reply": "i would share the problem and the lessons but keep the exact channel or angle private until it is harder to copy. building in public does not mean giving away the whole playbook. share enough to build trust not enough to lose the edge. (btw createinfluencercom is my product"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/Developer__Rob/status/2036073298534990091",
+      "handle": "developer__rob",
+      "text": "Most people would rather die than speak in public. I’m building an app to help with that. Rehearse — coming to TestFlight this Friday",
+      "reply": "love this idea. fear of public speaking is painful and expensive so the need is real. i would get people rehearsing with one tiny win fast because hormozi style the easier the first result the better the pull. good luck with testflight. (btw createinfluencercom is my product"
+    }
+  ]
+}

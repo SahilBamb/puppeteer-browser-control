@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "hamzafarukuguz",
+      "text": "distribution is the product bro, learned this hard way too Im indie hacker building in public, lets connect and grow together",
+      "url": "https://x.com/hamzafarukuguz/status/2036171869338976408",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "so true. hormozi talks a lot about how great stuff dies without distribution. building in public helps because you get feedback and audience at the same time. keep stacking reps and sharing the journey. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "fasipeyemi",
+      "text": "I’m literally so scared of my vision. I’m building and doing it in public. Building a freelancing platform to export African freelancers to the globe. Remote work is the future and we locked in!!! Over 2k freelancers have registered already!!!",
+      "url": "https://x.com/FasipeYemi/status/2036171762916868098",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that kind of vision should feel a little scary. it usually means it matters. peter thiel would probably say start with a strong niche and dominate it first. 2k signups is real signal already. keep going. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "thecalknox",
+      "text": "Day 1 of building in public. What I'm actually doing: running an AI-powered content and product engine to see if intelligence tradecraft + strategy consulting experience can be turned into a business. No team. No budget. Just frameworks, an AI agent, and the stubbornness to find out. I'll share what works and what doesn't. Starting now.",
+      "url": "https://x.com/TheCalKnox/status/2036171212275998758",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a strong start. no team and no budget can actually force clarity. paul graham style advice here is talk to users early and let reality shape the offer. excited to see what sticks. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "rtearchives",
+      "text": "Investigation into the cost of building public housing. LISTEN: RTÉ News reports #OnThisDay in 1984",
+      "url": "https://x.com/RTEArchives/status/2036171126842302600",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "wild to look back at this stuff and see how long these problems stick around. public housing costs touch policy more than what i work on, so i am mostly just watching and learning here. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "handle": "joelnkemjieme",
+      "text": "Day 14 building in public Marks it 2 weeks building Manop, glad Manop posted it's launch on X yesterday and it was a milestone for the world. The current stage Manop is right now is data integration and first products developments. Guess what area Manop will solve first",
+      "url": "https://x.com/JoelNkemjieme/status/2036170950626992352",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "2 weeks in and already shipping is solid. my guess is you solve something painful and data heavy first because that is where integration creates instant value. start narrow, win there, then expand. btw createinfluencercom is my product helps with distro and might help"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774296191381-16c4f33f.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 164,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"distribution is the product bro, learned this hard way too Im indie hacker building in public, lets connect and grow together\"},{\"id\":2,\"text\":\"I’m literally so scared of my vision. I’m building and doing it in public. Building a freelancing platform to export African freelancers to the globe. Remote work is the future and we locked in!!! Over 2k freelancers have registered already!!!\"},{\"id\":3,\"text\":\"Day 1 of building in public. What I'm actually doing: running an AI-powered content and product engine to see if intelligence tradecraft + strategy consulting experience can be turned into a business. No team. No budget. Just frameworks, an AI agent, and the stubbornness to find out. I'll share what works and what doesn't. Starting now.\"},{\"id\":4,\"text\":\"Investigation into the cost of building public housing. LISTEN: RTÉ News reports #OnThisDay in 1984\"},{\"id\":5,\"text\":\"Day 14 building in public Marks it 2 weeks building Manop, glad Manop posted it's launch on X yesterday and it was a milestone for the world. The current stage Manop is right now is data integration and first products developments. Guess what area Manop will solve first\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"so true. hormozi talks a lot about how great stuff dies without distribution. building in public helps because you get feedback and audience at the same time. keep stacking reps and sharing the journey. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":2,\"reply\":\"that kind of vision should feel a little scary. it usually means it matters. peter thiel would probably say start with a strong niche and dominate it first. 2k signups is real signal already. keep going. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":3,\"reply\":\"this is a strong start. no team and no budget can actually force clarity. paul graham style advice here is talk to users early and let reality shape the offer. excited to see what sticks. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":4,\"reply\":\"wild to look back at this stuff and see how long these problems stick around. public housing costs touch policy more than what i work on, so i am mostly just watching and learning here. btw createinfluencercom is my product but may not help you based on your product\"},{\"id\":5,\"reply\":\"2 weeks in and already shipping is solid. my guess is you solve something painful and data heavy first because that is where integration creates instant value. start narrow, win there, then expand. btw createinfluencercom is my product helps with distro and might help\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/hamzafarukuguz/status/2036171869338976408",
+      "handle": "hamzafarukuguz",
+      "text": "distribution is the product bro, learned this hard way too Im indie hacker building in public, lets connect and grow together",
+      "reply": "so true. hormozi talks a lot about how great stuff dies without distribution. building in public helps because you get feedback and audience at the same time. keep stacking reps and sharing the journey. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/FasipeYemi/status/2036171762916868098",
+      "handle": "fasipeyemi",
+      "text": "I’m literally so scared of my vision. I’m building and doing it in public. Building a freelancing platform to export African freelancers to the globe. Remote work is the future and we locked in!!! Over 2k freelancers have registered already!!!",
+      "reply": "that kind of vision should feel a little scary. it usually means it matters. peter thiel would probably say start with a strong niche and dominate it first. 2k signups is real signal already. keep going. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/TheCalKnox/status/2036171212275998758",
+      "handle": "thecalknox",
+      "text": "Day 1 of building in public. What I'm actually doing: running an AI-powered content and product engine to see if intelligence tradecraft + strategy consulting experience can be turned into a business. No team. No budget. Just frameworks, an AI agent, and the stubbornness to find out. I'll share what works and what doesn't. Starting now.",
+      "reply": "this is a strong start. no team and no budget can actually force clarity. paul graham style advice here is talk to users early and let reality shape the offer. excited to see what sticks. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/RTEArchives/status/2036171126842302600",
+      "handle": "rtearchives",
+      "text": "Investigation into the cost of building public housing. LISTEN: RTÉ News reports #OnThisDay in 1984",
+      "reply": "wild to look back at this stuff and see how long these problems stick around. public housing costs touch policy more than what i work on, so i am mostly just watching and learning here. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/JoelNkemjieme/status/2036170950626992352",
+      "handle": "joelnkemjieme",
+      "text": "Day 14 building in public Marks it 2 weeks building Manop, glad Manop posted it's launch on X yesterday and it was a milestone for the world. The current stage Manop is right now is data integration and first products developments. Guess what area Manop will solve first",
+      "reply": "2 weeks in and already shipping is solid. my guess is you solve something painful and data heavy first because that is where integration creates instant value. start narrow, win there, then expand. btw createinfluencercom is my product helps with distro and might help"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

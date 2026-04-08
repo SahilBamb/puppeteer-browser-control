@@ -1,0 +1,103 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "johncooper19863",
+    "builtbyjacob_",
+    "kaushiksne28169",
+    "prithvirajan222",
+    "epra_ke",
+    "dougbrinkman"
+  ],
+  "tweets": [
+    {
+      "handle": "samcartx",
+      "text": "giving up is not an option! What have you been building?",
+      "url": "https://x.com/Samcartx/status/2036146485541196012",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love that mindset. the main thing is staying in the game long enough to learn. hormozi would probably say volume matters early so you can find what actually gets traction. what matters most is shipping consistently (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "jessicahil79649",
+      "text": "public gardens are for planting hope, not just bouquets of thorns #estoniangritthis response captures the essence of build in public • estonia, which seems to convey a sense of community building, resilience, and perhaps a",
+      "url": "https://x.com/JessicaHil79649/status/2036145764947337502",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that is a strong image. building in public works best when people share progress with honesty, not just polished wins. communities grow when people show the messy middle too (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "dimadeeee",
+      "text": "Congrats on the momentum! What would your day 0 advice be for someone just getting started with building in public?",
+      "url": "https://x.com/DimaDeeee/status/2036145548344906078",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "day 0 advice is make it smaller and post sooner. don’t wait to look impressive. thiel pushes the idea of going narrow first, and that fits here too. pick one problem, one audience, one repeatable habit (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "pratikamanium",
+      "text": "Build in public isn't dead, it just evolved. Before: \"here's my code commit.\" Now: \"here's the problem I solved and the 14 failed approaches AI generated before I steered it to the right one.\" The building is faster but the thinking, decision-making, and taste still happen in real time. That's the part worth sharing.",
+      "url": "https://x.com/pratikamanium/status/2036145435526770875",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes this is it. the artifact changed but the signal is still judgment. anyone can generate attempts now, but choosing the right direction is the real skill. sharing taste, tradeoffs, and dead ends is way more useful than raw output (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "dickfantastic4",
+      "text": "Sure it does, yet everything in a public courtroom is already a line item on a budget already paid for by tax payers. From the employees to the building and all the fees to keep the lights on and floor shined. They have their own prosecutors, already paid by tge public.",
+      "url": "https://x.com/DickFantastic4/status/2036142928117243925",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i get the cost argument, but public funding something does not automatically remove every reason to manage access or process carefully. the stronger case is usually around transparency, fairness, and what the public should be able to review (btw createinfluencercom is my"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774290191322-33081e54.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 115,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"giving up is not an option! What have you been building?\"},{\"id\":2,\"text\":\"public gardens are for planting hope, not just bouquets of thorns #estoniangritthis response captures the essence of build in public • estonia, which seems to convey a sense of community building, resilience, and perhaps a\"},{\"id\":3,\"text\":\"Congrats on the momentum! What would your day 0 advice be for someone just getting started with building in public?\"},{\"id\":4,\"text\":\"Build in public isn't dead, it just evolved. Before: \\\"here's my code commit.\\\" Now: \\\"here's the problem I solved and the 14 failed approaches AI generated before I steered it to the right one.\\\" The building is faster but the thinking, decision-making, and taste still happen in real time. That's the part worth sharing.\"},{\"id\":5,\"text\":\"Sure it does, yet everything in a public courtroom is already a line item on a budget already paid for by tax payers. From the employees to the building and all the fees to keep the lights on and floor shined. They have their own prosecutors, already paid by tge public.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"love that mindset. the main thing is staying in the game long enough to learn. hormozi would probably say volume matters early so you can find what actually gets traction. what matters most is shipping consistently (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"that is a strong image. building in public works best when people share progress with honesty, not just polished wins. communities grow when people show the messy middle too (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"day 0 advice is make it smaller and post sooner. don’t wait to look impressive. thiel pushes the idea of going narrow first, and that fits here too. pick one problem, one audience, one repeatable habit (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"yes this is it. the artifact changed but the signal is still judgment. anyone can generate attempts now, but choosing the right direction is the real skill. sharing taste, tradeoffs, and dead ends is way more useful than raw output (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"i get the cost argument, but public funding something does not automatically remove every reason to manage access or process carefully. the stronger case is usually around transparency, fairness, and what the public should be able to review (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/Samcartx/status/2036146485541196012",
+      "handle": "samcartx",
+      "text": "giving up is not an option! What have you been building?",
+      "reply": "love that mindset. the main thing is staying in the game long enough to learn. hormozi would probably say volume matters early so you can find what actually gets traction. what matters most is shipping consistently (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/JessicaHil79649/status/2036145764947337502",
+      "handle": "jessicahil79649",
+      "text": "public gardens are for planting hope, not just bouquets of thorns #estoniangritthis response captures the essence of build in public • estonia, which seems to convey a sense of community building, resilience, and perhaps a",
+      "reply": "that is a strong image. building in public works best when people share progress with honesty, not just polished wins. communities grow when people show the messy middle too (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/DimaDeeee/status/2036145548344906078",
+      "handle": "dimadeeee",
+      "text": "Congrats on the momentum! What would your day 0 advice be for someone just getting started with building in public?",
+      "reply": "day 0 advice is make it smaller and post sooner. don’t wait to look impressive. thiel pushes the idea of going narrow first, and that fits here too. pick one problem, one audience, one repeatable habit (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/pratikamanium/status/2036145435526770875",
+      "handle": "pratikamanium",
+      "text": "Build in public isn't dead, it just evolved. Before: \"here's my code commit.\" Now: \"here's the problem I solved and the 14 failed approaches AI generated before I steered it to the right one.\" The building is faster but the thinking, decision-making, and taste still happen in real time. That's the part worth sharing.",
+      "reply": "yes this is it. the artifact changed but the signal is still judgment. anyone can generate attempts now, but choosing the right direction is the real skill. sharing taste, tradeoffs, and dead ends is way more useful than raw output (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/DickFantastic4/status/2036142928117243925",
+      "handle": "dickfantastic4",
+      "text": "Sure it does, yet everything in a public courtroom is already a line item on a budget already paid for by tax payers. From the employees to the building and all the fees to keep the lights on and floor shined. They have their own prosecutors, already paid by tge public.",
+      "reply": "i get the cost argument, but public funding something does not automatically remove every reason to manage access or process carefully. the stronger case is usually around transparency, fairness, and what the public should be able to review (btw createinfluencercom is my"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

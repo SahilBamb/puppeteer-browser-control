@@ -1,0 +1,97 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 3,
+  "skippedCachedHandles": [
+    "sahilfocusing",
+    "vmzucher",
+    "xaigrowthlab",
+    "publicproof",
+    "ops_with_james",
+    "ibrmyilmaz61",
+    "ahmeddzeeshan",
+    "softwaremind",
+    "thewealtharian",
+    "twinunox",
+    "altcoinbuzzio",
+    "cryptosancaktar",
+    "cherry98864",
+    "mrchucho_",
+    "allhmhb45492"
+  ],
+  "tweets": [
+    {
+      "handle": "utkarsh51557661",
+      "text": "Hot take. Building in public is not for the audience. It is for the founder. The audience is just a side effect.",
+      "url": "https://x.com/Utkarsh51557661/status/2039337887662289291",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i think that is mostly right. building in public often works best as accountability and learning for the founder first, and the audience benefit compounds later.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "buildwithpublic",
+      "text": "Right now we have it set at 2 keys per account with security in mind. You always have the ability to revoke key access and regenerate new. If you are building multiple systems, you can use multiple accounts- this would work well.",
+      "url": "https://x.com/BuildwithPublic/status/2039337321464574290",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that makes sense for security, but i’d watch for teams outgrowing account sprawl fast. a cleaner path later might be scoped keys by system so people keep control without adding account overhead.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "murthyug",
+      "text": "1/5 : Building in public with @ampcode: AdaptiveAgent - A lightweight runtime for goal-oriented AI tasks with tools, events, interrupt/resume mechanism and provider-agnostic model adapters. Tech stack Bun+TypeScript #BuildInPublic #AI #Agents",
+      "url": "https://x.com/murthyug/status/2039336188700512679",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "cool project and the interrupt resume piece sounds especially useful. my only pushback is the positioning: paul graham would probably say people care less about the architecture and more about the specific painful job it makes easier, so showing one sharp use case could land harder.",
+      "promoHelpful": false,
+      "skip": false
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1775051057737-4646c112.json",
+  "promoUrl": null,
+  "replyStyle": "builder-advice",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-04-01",
+  "dailyPostCap": 50,
+  "dailyPostedCountBeforeRun": 35,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied make the body insightful not generic and try to anchor it in a recognizable startup or growth idea when it fits if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like encouraging useful advice for a builder. focus on clarity momentum confidence practical next steps and realistic encouragement. do not promote anything. if the tweet is from a builder or founder be supportive and helpful. if it is unrelated you can still be kind but keep the reply practical and grounded set promoHelpful to false in builder-advice mode because no promo will be appended do not include any promo url promo text or product mention inside the reply body do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"Hot take. Building in public is not for the audience. It is for the founder. The audience is just a side effect.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"Right now we have it set at 2 keys per account with security in mind. You always have the ability to revoke key access and regenerate new. If you are building multiple systems, you can use multiple accounts- this would work well.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"1/5 : Building in public with @ampcode: AdaptiveAgent - A lightweight runtime for goal-oriented AI tasks with tools, events, interrupt/resume mechanism and provider-agnostic model adapters. Tech stack Bun+TypeScript #BuildInPublic #AI #Agents\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":false,\"reply\":\"i think that is mostly right. building in public often works best as accountability and learning for the founder first, and the audience benefit compounds later.\",\"promoHelpful\":false},{\"id\":2,\"skip\":false,\"reply\":\"that makes sense for security, but i’d watch for teams outgrowing account sprawl fast. a cleaner path later might be scoped keys by system so people keep control without adding account overhead.\",\"promoHelpful\":false},{\"id\":3,\"skip\":false,\"reply\":\"cool project and the interrupt resume piece sounds especially useful. my only pushback is the positioning: paul graham would probably say people care less about the architecture and more about the specific painful job it makes easier, so showing one sharp use case could land harder.\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/Utkarsh51557661/status/2039337887662289291",
+      "handle": "utkarsh51557661",
+      "text": "Hot take. Building in public is not for the audience. It is for the founder. The audience is just a side effect.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "i think that is mostly right. building in public often works best as accountability and learning for the founder first, and the audience benefit compounds later."
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/BuildwithPublic/status/2039337321464574290",
+      "handle": "buildwithpublic",
+      "text": "Right now we have it set at 2 keys per account with security in mind. You always have the ability to revoke key access and regenerate new. If you are building multiple systems, you can use multiple accounts- this would work well.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "that makes sense for security, but i’d watch for teams outgrowing account sprawl fast. a cleaner path later might be scoped keys by system so people keep control without adding account overhead."
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/murthyug/status/2039336188700512679",
+      "handle": "murthyug",
+      "text": "1/5 : Building in public with @ampcode: AdaptiveAgent - A lightweight runtime for goal-oriented AI tasks with tools, events, interrupt/resume mechanism and provider-agnostic model adapters. Tech stack Bun+TypeScript #BuildInPublic #AI #Agents",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "cool project and the interrupt resume piece sounds especially useful. my only pushback is the positioning: paul graham would probably say people care less about the architecture and more about the specific painful job it makes easier, so showing one sharp use case could land harder."
+    }
+  ],
+  "postedCount": 3,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 0
+}

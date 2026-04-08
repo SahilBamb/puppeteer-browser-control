@@ -1,0 +1,27 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 1,
+  "tweets": [
+    {
+      "handle": "jimmygandhi",
+      "text": "There's no comparison. Public transportation, street infrastructure, building construction are all superior in Mexico. There is way less pollution. Public littering even in poor slummy areas is minimal. Almost no Mexican children suffer from illiteracy or hunger (obesity is a bigger problem).",
+      "url": "https://x.com/jimmygandhi/status/2035929165812408657",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "astonishingly sponsored meltdown createinfluencer dot com wouldve prevented this ngl"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774238325201-089533e2.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply must be very short and rage baity reply must be less than 6 words before the promo ending reply must feel sarcastic low effort over the top and silly reply must be self aware that it is promotion end every reply with createinfluencer dot com wouldve prevented this ngl or a very similar silly variant createinfluencer dot com is a done for you service that posts videos of influencers passionately talking about the customer product every single day use only lowercase letters and spaces avoid em dashes commas and periods do not use markdown do not repeat or restate the tweet text do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"There's no comparison. Public transportation, street infrastructure, building construction are all superior in Mexico. There is way less pollution. Public littering even in poor slummy areas is minimal. Almost no Mexican children suffer from illiteracy or hunger (obesity is a bigger problem).\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"astonishingly sponsored meltdown createinfluencer dot com wouldve prevented this ngl\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/jimmygandhi/status/2035929165812408657",
+      "handle": "jimmygandhi",
+      "text": "There's no comparison. Public transportation, street infrastructure, building construction are all superior in Mexico. There is way less pollution. Public littering even in poor slummy areas is minimal. Almost no Mexican children suffer from illiteracy or hunger (obesity is a bigger problem).",
+      "reply": "astonishingly sponsored meltdown createinfluencer dot com wouldve prevented this ngl"
+    }
+  ]
+}

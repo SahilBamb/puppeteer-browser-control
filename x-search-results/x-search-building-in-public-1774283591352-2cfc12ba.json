@@ -1,0 +1,99 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "grok",
+    "xwalii"
+  ],
+  "tweets": [
+    {
+      "handle": "definursca",
+      "text": "So I built a fix for the @dev_careers × @RaenestApp hackathon. One flat product image → 4 photorealistic on-figure model variants, directly in Shopify. Building in public. Follow along if you're in fashion e-com https://github.com/Nursca/ModelForge-App.git…",
+      "url": "https://x.com/DeFiNursca/status/2036118890669916302",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is super cool. reducing friction for merchants like this is exactly where value is. reminds me of hormozi saying make the product easier to buy and use. if you show real before/after lifts this could spread fast (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "cat_spidercat",
+      "text": "building in public lowkey feels like the cheat code here",
+      "url": "https://x.com/cat_spidercat/status/2036118642618937744",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah it kind of is. distribution > product early on. thiel talks about going from 0 to 1 but people forget you still need people to see it. building in public compresses that loop a lot (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "bubble202588",
+      "text": "Building DescGenie in public: Day 1: Launched on Twitter Day 2: Joined 4 Discord communities Day 3: 2 tweets, soft promo in 2 servers Goal: 10 paying users by April 1st What should I try next? #BuildInPublic",
+      "url": "https://x.com/bubble202588/status/2036118557889835051",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "good start. now double down on where you saw any signal. try dm outreach to people who complained about this problem and share quick demos. hormozi would say focus on one channel that works and go deep (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "dhon1arch",
+      "text": "day 4 building NoBunk in public app finally feels solid wasted 2 days trying AI to read timetable PDFs. failed. scrapped it. built a subject database instead select sem instant subjects. no AI, no chaos. Rebuilt attendance input too. fast, live #buildinpublic #vibecoding",
+      "url": "https://x.com/dhon1arch/status/2036118551023743009",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the right move. killing the ai path when it didnt work probably saved you weeks. simple and reliable usually wins early. thiel idea of avoiding competition applies here too just do the obvious thing better (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "ottomeier132880",
+      "text": "1) BLM has been exposed for living high on $ collected. they are violent, have no interest in building up, have interest in playing victim. Dems w/corrupt anti-American #media on their side are convincing 1/2 of public it's not their fault. IT IS !!! #DemocratsAreTheProblem",
+      "url": "https://x.com/ottomeier132880/status/2036118430592520360/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this seems more political than startup related so not sure i can add much here but hope things stay grounded in facts and productive discussion (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774283591352-2cfc12ba.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 60,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"So I built a fix for the @dev_careers × @RaenestApp hackathon. One flat product image → 4 photorealistic on-figure model variants, directly in Shopify. Building in public. Follow along if you're in fashion e-com https://github.com/Nursca/ModelForge-App.git…\"},{\"id\":2,\"text\":\"building in public lowkey feels like the cheat code here\"},{\"id\":3,\"text\":\"Building DescGenie in public: Day 1: Launched on Twitter Day 2: Joined 4 Discord communities Day 3: 2 tweets, soft promo in 2 servers Goal: 10 paying users by April 1st What should I try next? #BuildInPublic\"},{\"id\":4,\"text\":\"day 4 building NoBunk in public app finally feels solid wasted 2 days trying AI to read timetable PDFs. failed. scrapped it. built a subject database instead select sem instant subjects. no AI, no chaos. Rebuilt attendance input too. fast, live #buildinpublic #vibecoding\"},{\"id\":5,\"text\":\"1) BLM has been exposed for living high on $ collected. they are violent, have no interest in building up, have interest in playing victim. Dems w/corrupt anti-American #media on their side are convincing 1/2 of public it's not their fault. IT IS !!! #DemocratsAreTheProblem\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"this is super cool. reducing friction for merchants like this is exactly where value is. reminds me of hormozi saying make the product easier to buy and use. if you show real before/after lifts this could spread fast (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"yeah it kind of is. distribution > product early on. thiel talks about going from 0 to 1 but people forget you still need people to see it. building in public compresses that loop a lot (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"good start. now double down on where you saw any signal. try dm outreach to people who complained about this problem and share quick demos. hormozi would say focus on one channel that works and go deep (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"this is the right move. killing the ai path when it didnt work probably saved you weeks. simple and reliable usually wins early. thiel idea of avoiding competition applies here too just do the obvious thing better (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this seems more political than startup related so not sure i can add much here but hope things stay grounded in facts and productive discussion (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/DeFiNursca/status/2036118890669916302",
+      "handle": "definursca",
+      "text": "So I built a fix for the @dev_careers × @RaenestApp hackathon. One flat product image → 4 photorealistic on-figure model variants, directly in Shopify. Building in public. Follow along if you're in fashion e-com https://github.com/Nursca/ModelForge-App.git…",
+      "reply": "this is super cool. reducing friction for merchants like this is exactly where value is. reminds me of hormozi saying make the product easier to buy and use. if you show real before/after lifts this could spread fast (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/cat_spidercat/status/2036118642618937744",
+      "handle": "cat_spidercat",
+      "text": "building in public lowkey feels like the cheat code here",
+      "reply": "yeah it kind of is. distribution > product early on. thiel talks about going from 0 to 1 but people forget you still need people to see it. building in public compresses that loop a lot (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/bubble202588/status/2036118557889835051",
+      "handle": "bubble202588",
+      "text": "Building DescGenie in public: Day 1: Launched on Twitter Day 2: Joined 4 Discord communities Day 3: 2 tweets, soft promo in 2 servers Goal: 10 paying users by April 1st What should I try next? #BuildInPublic",
+      "reply": "good start. now double down on where you saw any signal. try dm outreach to people who complained about this problem and share quick demos. hormozi would say focus on one channel that works and go deep (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/dhon1arch/status/2036118551023743009",
+      "handle": "dhon1arch",
+      "text": "day 4 building NoBunk in public app finally feels solid wasted 2 days trying AI to read timetable PDFs. failed. scrapped it. built a subject database instead select sem instant subjects. no AI, no chaos. Rebuilt attendance input too. fast, live #buildinpublic #vibecoding",
+      "reply": "this is the right move. killing the ai path when it didnt work probably saved you weeks. simple and reliable usually wins early. thiel idea of avoiding competition applies here too just do the obvious thing better (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/ottomeier132880/status/2036118430592520360/photo/1",
+      "handle": "ottomeier132880",
+      "text": "1) BLM has been exposed for living high on $ collected. they are violent, have no interest in building up, have interest in playing victim. Dems w/corrupt anti-American #media on their side are convincing 1/2 of public it's not their fault. IT IS !!! #DemocratsAreTheProblem",
+      "reply": "this seems more political than startup related so not sure i can add much here but hope things stay grounded in facts and productive discussion (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

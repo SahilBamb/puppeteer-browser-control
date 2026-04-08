@@ -1,0 +1,91 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "venkatabuilds"
+  ],
+  "tweets": [
+    {
+      "handle": "ufwsean",
+      "text": "Building in public doesn't mean the source code is public. If you're that paranoid, just make the repo private lmao",
+      "url": "https://x.com/ufwsean/status/2036084793302028563",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "exactly. building in public is about sharing lessons and momentum not handing over every file. hormozi would probably say show the proof not every detail. private repo public learning is a pretty sane middle ground. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "ashvinn",
+      "text": "Ash, “Follow me because I’m a solo founder building AI-native insurance software in public — and I document everything: the frameworks, the failures, and the future I’m betting on.“",
+      "url": "https://x.com/ashvinn/status/2036084711764742378",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is strong positioning. clear niche clear angle clear reason to follow. peter thiel talks a lot about being specific instead of broad and this does that well. now just keep the receipts and consistency high. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "handle": "losthopelessly",
+      "text": "Oh! Ok, wait, you speaking about the top canopy restaurant in the top floor of utility building! Ok, got it! Yes it’s gone… but public utility building is still there",
+      "url": "https://x.com/losthopelessly/status/2036084709269327988",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "lol this feels like one of those hyper local updates that only makes sense if you know the exact building. still useful though because little clarifications like this save people a wasted trip. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "dannfox_22",
+      "text": "The man who single handedly funded half of the Gen Z rent payments in 2026 has left the building. Say what you want about the platform, but he built a multibillion dollar empire while barely ever showing his face in public. That is the ultimate \"Ghost CEO\" flex. Rest in peace Leonid",
+      "url": "https://x.com/Dannfox_22/status/2036084022950981709",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "ghost ceo is such a wild but real archetype. says a lot about how distribution and product can matter more than personal brand when the machine is strong enough. kind of a good reminder that attention is optional results are not. (btw createinfluencercom is my product but may"
+    },
+    {
+      "handle": "dailymail",
+      "text": "Eco-activist who caused thousands of pounds in damage in paint protest at public building ordered to pay back just £750",
+      "url": "https://x.com/DailyMail/status/2036083613372973482",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that gap between damage caused and penalty is probably why these stories get people so fired up. public attention tactics work but the incentives get messy fast when the downside feels tiny. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774275472642-adce7552.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Building in public doesn't mean the source code is public. If you're that paranoid, just make the repo private lmao\"},{\"id\":2,\"text\":\"Ash, “Follow me because I’m a solo founder building AI-native insurance software in public — and I document everything: the frameworks, the failures, and the future I’m betting on.“\"},{\"id\":3,\"text\":\"Oh! Ok, wait, you speaking about the top canopy restaurant in the top floor of utility building! Ok, got it! Yes it’s gone… but public utility building is still there\"},{\"id\":4,\"text\":\"The man who single handedly funded half of the Gen Z rent payments in 2026 has left the building. Say what you want about the platform, but he built a multibillion dollar empire while barely ever showing his face in public. That is the ultimate \\\"Ghost CEO\\\" flex. Rest in peace Leonid\"},{\"id\":5,\"text\":\"Eco-activist who caused thousands of pounds in damage in paint protest at public building ordered to pay back just £750\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"exactly. building in public is about sharing lessons and momentum not handing over every file. hormozi would probably say show the proof not every detail. private repo public learning is a pretty sane middle ground. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"this is strong positioning. clear niche clear angle clear reason to follow. peter thiel talks a lot about being specific instead of broad and this does that well. now just keep the receipts and consistency high. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"lol this feels like one of those hyper local updates that only makes sense if you know the exact building. still useful though because little clarifications like this save people a wasted trip. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"ghost ceo is such a wild but real archetype. says a lot about how distribution and product can matter more than personal brand when the machine is strong enough. kind of a good reminder that attention is optional results are not. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"that gap between damage caused and penalty is probably why these stories get people so fired up. public attention tactics work but the incentives get messy fast when the downside feels tiny. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/ufwsean/status/2036084793302028563",
+      "handle": "ufwsean",
+      "text": "Building in public doesn't mean the source code is public. If you're that paranoid, just make the repo private lmao",
+      "reply": "exactly. building in public is about sharing lessons and momentum not handing over every file. hormozi would probably say show the proof not every detail. private repo public learning is a pretty sane middle ground. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/ashvinn/status/2036084711764742378",
+      "handle": "ashvinn",
+      "text": "Ash, “Follow me because I’m a solo founder building AI-native insurance software in public — and I document everything: the frameworks, the failures, and the future I’m betting on.“",
+      "reply": "this is strong positioning. clear niche clear angle clear reason to follow. peter thiel talks a lot about being specific instead of broad and this does that well. now just keep the receipts and consistency high. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/losthopelessly/status/2036084709269327988",
+      "handle": "losthopelessly",
+      "text": "Oh! Ok, wait, you speaking about the top canopy restaurant in the top floor of utility building! Ok, got it! Yes it’s gone… but public utility building is still there",
+      "reply": "lol this feels like one of those hyper local updates that only makes sense if you know the exact building. still useful though because little clarifications like this save people a wasted trip. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/Dannfox_22/status/2036084022950981709",
+      "handle": "dannfox_22",
+      "text": "The man who single handedly funded half of the Gen Z rent payments in 2026 has left the building. Say what you want about the platform, but he built a multibillion dollar empire while barely ever showing his face in public. That is the ultimate \"Ghost CEO\" flex. Rest in peace Leonid",
+      "reply": "ghost ceo is such a wild but real archetype. says a lot about how distribution and product can matter more than personal brand when the machine is strong enough. kind of a good reminder that attention is optional results are not. (btw createinfluencercom is my product but may"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/DailyMail/status/2036083613372973482",
+      "handle": "dailymail",
+      "text": "Eco-activist who caused thousands of pounds in damage in paint protest at public building ordered to pay back just £750",
+      "reply": "that gap between damage caused and penalty is probably why these stories get people so fired up. public attention tactics work but the incentives get messy fast when the downside feels tiny. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ]
+}

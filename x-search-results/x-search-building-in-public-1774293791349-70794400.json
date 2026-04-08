@@ -1,0 +1,103 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "grok",
+    "gururamp30",
+    "strategiclenshq",
+    "roymorwaz",
+    "gibbodive",
+    "sam___bone"
+  ],
+  "tweets": [
+    {
+      "handle": "khaliqhussainnn",
+      "text": "for sure but I think it’s evolving, not dead. AI just speeds up building but distribution, story, and trust still take time, and that’s where build in public still wins. If anything, sharing the journey matters even more now. how you’re approaching it???",
+      "url": "https://x.com/KhaliqHussainnn/status/2036160486996169013",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah i think that is right. ai compresses the product side, so the edge shifts even more to trust and attention. hormozi would probably say the best product does not win if no one knows it exists. sharing the path still compounds. (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "smooodyt",
+      "text": "Feels like a tradeoff between deep work and building in public. Still figuring out the right balance",
+      "url": "https://x.com/smooodyt/status/2036159775428452805",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah that balance is hard. deep work builds the thing, public work builds demand. peter thiel talks a lot about doing what is hard and rare, but people still need to hear the story. maybe batch the sharing so it does not steal the maker time. (btw createinfluencercom is my"
+    },
+    {
+      "handle": "0xgrimwood",
+      "text": "Amazing week with some amazing people! Nothing more fun than building space ships! @__RedRabbit__",
+      "url": "https://x.com/0xgrimwood/status/2036159746382745888",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this energy. being around sharp people on a real mission is hard to beat. a lot of big things start with small teams having a very intense week like this. hope you all keep the momentum going. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "bearifiedco",
+      "text": "One person. One billion dollar vision. A team of AI bears. Building @BearifiedCo live and in public. Every agent. Every product. Every day. This is the bear market we chose. #WorldBearDay #BearifiedCo",
+      "url": "https://x.com/BearifiedCo/status/2036157665357836533/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is fun branding and honestly consistency like this matters more than people think. building in public works when people can follow the story over time, not just the launch. daily proof builds trust. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "luc100k",
+      "text": "You get extra yield while trading perps. Super low fees. Priority access to IPOs before public trading. And you can even exchange BP tokens for equity. Yet some people still ask why the token is not worth $50 billion at launch. Grow up. In the real world, building wealth takes time, investment, patience, and vision. Only for those who deserve it. Are you with me. LFG!",
+      "url": "https://x.com/Luc100k/status/2036157341956178248/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fair point. a lot of people want instant outcomes without respecting how long real value takes to build. markets can price hype fast but durable trust usually takes longer. patience is underrated when the fundamentals are still being built. (btw createinfluencercom is my"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774293791349-70794400.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 144,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"for sure but I think it’s evolving, not dead. AI just speeds up building but distribution, story, and trust still take time, and that’s where build in public still wins. If anything, sharing the journey matters even more now. how you’re approaching it???\"},{\"id\":2,\"text\":\"Feels like a tradeoff between deep work and building in public. Still figuring out the right balance\"},{\"id\":3,\"text\":\"Amazing week with some amazing people! Nothing more fun than building space ships! @__RedRabbit__\"},{\"id\":4,\"text\":\"One person. One billion dollar vision. A team of AI bears. Building @BearifiedCo live and in public. Every agent. Every product. Every day. This is the bear market we chose. #WorldBearDay #BearifiedCo\"},{\"id\":5,\"text\":\"You get extra yield while trading perps. Super low fees. Priority access to IPOs before public trading. And you can even exchange BP tokens for equity. Yet some people still ask why the token is not worth $50 billion at launch. Grow up. In the real world, building wealth takes time, investment, patience, and vision. Only for those who deserve it. Are you with me. LFG!\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"yeah i think that is right. ai compresses the product side, so the edge shifts even more to trust and attention. hormozi would probably say the best product does not win if no one knows it exists. sharing the path still compounds. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"yeah that balance is hard. deep work builds the thing, public work builds demand. peter thiel talks a lot about doing what is hard and rare, but people still need to hear the story. maybe batch the sharing so it does not steal the maker time. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"love this energy. being around sharp people on a real mission is hard to beat. a lot of big things start with small teams having a very intense week like this. hope you all keep the momentum going. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"this is fun branding and honestly consistency like this matters more than people think. building in public works when people can follow the story over time, not just the launch. daily proof builds trust. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"fair point. a lot of people want instant outcomes without respecting how long real value takes to build. markets can price hype fast but durable trust usually takes longer. patience is underrated when the fundamentals are still being built. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/KhaliqHussainnn/status/2036160486996169013",
+      "handle": "khaliqhussainnn",
+      "text": "for sure but I think it’s evolving, not dead. AI just speeds up building but distribution, story, and trust still take time, and that’s where build in public still wins. If anything, sharing the journey matters even more now. how you’re approaching it???",
+      "reply": "yeah i think that is right. ai compresses the product side, so the edge shifts even more to trust and attention. hormozi would probably say the best product does not win if no one knows it exists. sharing the path still compounds. (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/smooodyt/status/2036159775428452805",
+      "handle": "smooodyt",
+      "text": "Feels like a tradeoff between deep work and building in public. Still figuring out the right balance",
+      "reply": "yeah that balance is hard. deep work builds the thing, public work builds demand. peter thiel talks a lot about doing what is hard and rare, but people still need to hear the story. maybe batch the sharing so it does not steal the maker time. (btw createinfluencercom is my"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/0xgrimwood/status/2036159746382745888",
+      "handle": "0xgrimwood",
+      "text": "Amazing week with some amazing people! Nothing more fun than building space ships! @__RedRabbit__",
+      "reply": "love this energy. being around sharp people on a real mission is hard to beat. a lot of big things start with small teams having a very intense week like this. hope you all keep the momentum going. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/BearifiedCo/status/2036157665357836533/photo/1",
+      "handle": "bearifiedco",
+      "text": "One person. One billion dollar vision. A team of AI bears. Building @BearifiedCo live and in public. Every agent. Every product. Every day. This is the bear market we chose. #WorldBearDay #BearifiedCo",
+      "reply": "this is fun branding and honestly consistency like this matters more than people think. building in public works when people can follow the story over time, not just the launch. daily proof builds trust. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/Luc100k/status/2036157341956178248/photo/1",
+      "handle": "luc100k",
+      "text": "You get extra yield while trading perps. Super low fees. Priority access to IPOs before public trading. And you can even exchange BP tokens for equity. Yet some people still ask why the token is not worth $50 billion at launch. Grow up. In the real world, building wealth takes time, investment, patience, and vision. Only for those who deserve it. Are you with me. LFG!",
+      "reply": "fair point. a lot of people want instant outcomes without respecting how long real value takes to build. markets can price hype fast but durable trust usually takes longer. patience is underrated when the fundamentals are still being built. (btw createinfluencercom is my"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

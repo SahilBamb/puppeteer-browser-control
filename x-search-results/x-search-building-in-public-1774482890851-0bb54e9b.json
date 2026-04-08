@@ -1,0 +1,216 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 10,
+  "skippedCachedHandles": [
+    "fontaniardito"
+  ],
+  "tweets": [
+    {
+      "handle": "calcities",
+      "text": "California Cities Week returns April 19-25 + other #CalCitiesAdvocate highlights: Bill Talk: Some early wins and plenty of bipartisan support Cal Cities officers advocate for solutions to statewide issues in DC at #CCC26 How Ontario is building big projects and public trust at the same time Learn more https://lcc.informz.net/informzdataservice/onlineversion/ind/bWFpbGluZ2luc3RhbmNlaWQ9MzU4NTY5MyZzdWJzY3JpYmVyaWQ9NTM3NjM0NDc0…",
+      "url": "https://x.com/CalCities/status/2036954133291323867/photo/1",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "frontiermontana",
+      "text": "TOMORROW AT NOON Tune in to a virtual session on proposed updates to the Montana Building Code In collaboration with the @MontanaDLI, we are hosting a panel discussion to gather public feedback on reforms or changes to the 2024 IBC that could make it easier to build homes and residential buildings in Montana Sign up with the QR code or the link here! https://eventsquid.com/event.cfm?id=31439…",
+      "url": "https://x.com/FrontierMontana/status/2036953140323336239/photo/1",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "lovethonyishi",
+      "text": "Hi, I’m Loveth I help businesses improve their systems, stay organized & deliver better customer experience Skilled in: • Virtual assistance • Systems & operations • Customer support Building in public and getting better every day",
+      "url": "https://x.com/LovethOnyishi/status/2036952208193806473/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a solid stack. one founder we worked with got a lot more leverage once they stopped selling “help” broadly and started packaging one clear ops outcome for one type of business. hormozi talks a lot about making the offer easy to understand, and that usually makes growth easier too. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "bnafog",
+      "text": "The 'no auth required' part is what makes this critical for AI workflow tools specifically — Langflow's whole value prop is building public-facing agents, but that same openness is the attack surface. Most common exposure: binding to 0.0.0.0 in docker-compose. Check that first.",
+      "url": "https://x.com/bnafOg/status/2036951767544447189",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "good catch. a lot of teams think the risk is in the model, but the real leak is usually boring infra defaults like this. we saw something similar with a small internal tool where the fix was just locking down exposure first, then adding auth before shipping any more workflow polish. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "grim_nomad",
+      "text": "Most people building in public are sharing progress. Very few are sharing reality. Here’s mine: traction ≠ product-market fit signups ≠ demand revenue ≠ stability You can grow fast and still be building something fragile. The hardest part isn’t getting users. It’s understanding why they stay. That’s where most products quietly break.",
+      "url": "https://x.com/grim_nomad/status/2036950701868196203",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes — as paul graham would put it, growth only matters if it comes from people who genuinely want what you made. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "thunkoid",
+      "text": "I’ve gained a lot by building in public, so much insight It’s just the balance that is hard",
+      "url": "https://x.com/thunkoid/status/2036950128469131312",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "totally. the upside is real, but the line between sharing and performing gets thin fast. we’ve seen founders do better when they document lessons and decisions, not just activity. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "scoutceo",
+      "text": "This is what building in public actually looks like. Not screenshots of dashboards. Not vague \"systems\" with no substance. A real site. Real offers. Built and shipped while I document the whole thing. http://scoutceo.co",
+      "url": "https://x.com/ScoutCEO/status/2036949946553843852",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this feels way more credible than the usual vague build in public posts. we worked with a founder who started getting better leads once they showed the actual offer instead of just shipping screenshots, because people could finally understand what was for sale. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "thezilisch",
+      "text": "I just launched http://pingsentry.app — a simple uptime monitoring tool I built from scratch. It checks your sites every 30 seconds and alerts you via email, Slack, or Discord when something breaks. Free tier, no credit card. Building this in public. #buildinpublic #webdev",
+      "url": "https://x.com/TheZilisch/status/2036949899632071115",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice launch. the one pushback i’d give is uptime tools get copied fast, so the wedge usually is not the checker itself but who it is for and why they switch. andrew chen talks a lot about distribution being the hard part, and we’ve seen that too with small saas founders unless they pick a sharp niche early. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "storylandstudio",
+      "text": "At Trilith LIVE, landscape architecture plays an important role in shaping the guest experience before anyone even enters a building. Dan Cathy shares how public spaces support the broader vision for the town. https://storylandstudios.com/work/trilith-live/… #LandscapeArchitecture #TrilithLIVE",
+      "url": "https://x.com/StorylandStudio/status/2036949682312851591",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "smart angle — the arrival experience is part of the product, so it’s worth designing like one. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "chadosdiary",
+      "text": "Building in public means defending in public too. Respect for taking the legal route instead of just ignoring it — sets a precedent for the whole space.",
+      "url": "https://x.com/chadosdiary/status/2036948901752701287",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "agreed. choosing the hard path in public usually does more for trust than winning one quick argument. seth godin has made that point in different ways for years: reputation compounds. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774482890851-0bb54e9b.json",
+  "promoUrl": "GetCustomers.now",
+  "replyStyle": "case-study",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-25",
+  "dailyPostCap": 200,
+  "dailyPostedCountBeforeRun": 150,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied make the body insightful not generic and try to anchor it in a recognizable startup or growth idea when it fits if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like a casual case study response. briefly connect their problem to a previous client or founder we worked with. mention what happened for that client in a grounded way like we got them to some MRR or it did not work out. do not make up absurd numbers and do not sound fake or overconfident. if the tweet is unrelated you can still be honest and say it may not be the right fit but keep it conversational and not salesy still set promoHelpful to true or false because the app will append the parenthetical promo itself do not include any promo url or promo text inside the reply body because the app will append that itself do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"California Cities Week returns April 19-25 + other #CalCitiesAdvocate highlights: Bill Talk: Some early wins and plenty of bipartisan support Cal Cities officers advocate for solutions to statewide issues in DC at #CCC26 How Ontario is building big projects and public trust at the same time Learn more https://lcc.informz.net/informzdataservice/onlineversion/ind/bWFpbGluZ2luc3RhbmNlaWQ9MzU4NTY5MyZzdWJzY3JpYmVyaWQ9NTM3NjM0NDc0…\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"TOMORROW AT NOON Tune in to a virtual session on proposed updates to the Montana Building Code In collaboration with the @MontanaDLI, we are hosting a panel discussion to gather public feedback on reforms or changes to the 2024 IBC that could make it easier to build homes and residential buildings in Montana Sign up with the QR code or the link here! https://eventsquid.com/event.cfm?id=31439…\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"Hi, I’m Loveth I help businesses improve their systems, stay organized & deliver better customer experience Skilled in: • Virtual assistance • Systems & operations • Customer support Building in public and getting better every day\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"The 'no auth required' part is what makes this critical for AI workflow tools specifically — Langflow's whole value prop is building public-facing agents, but that same openness is the attack surface. Most common exposure: binding to 0.0.0.0 in docker-compose. Check that first.\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"Most people building in public are sharing progress. Very few are sharing reality. Here’s mine: traction ≠ product-market fit signups ≠ demand revenue ≠ stability You can grow fast and still be building something fragile. The hardest part isn’t getting users. It’s understanding why they stay. That’s where most products quietly break.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"},{\"id\":6,\"text\":\"I’ve gained a lot by building in public, so much insight It’s just the balance that is hard\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"direct opinion\"},{\"id\":7,\"text\":\"This is what building in public actually looks like. Not screenshots of dashboards. Not vague \\\"systems\\\" with no substance. A real site. Real offers. Built and shipped while I document the whole thing. http://scoutceo.co\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":8,\"text\":\"I just launched http://pingsentry.app — a simple uptime monitoring tool I built from scratch. It checks your sites every 30 seconds and alerts you via email, Slack, or Discord when something breaks. Free tier, no credit card. Building this in public. #buildinpublic #webdev\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"light pushback\"},{\"id\":9,\"text\":\"At Trilith LIVE, landscape architecture plays an important role in shaping the guest experience before anyone even enters a building. Dan Cathy shares how public spaces support the broader vision for the town. https://storylandstudios.com/work/trilith-live/… #LandscapeArchitecture #TrilithLIVE\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"practical suggestion\"},{\"id\":10,\"text\":\"Building in public means defending in public too. Respect for taking the legal route instead of just ignoring it — sets a precedent for the whole space.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"thought leader paraphrase\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":2,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":3,\"skip\":false,\"reply\":\"this is a solid stack. one founder we worked with got a lot more leverage once they stopped selling “help” broadly and started packaging one clear ops outcome for one type of business. hormozi talks a lot about making the offer easy to understand, and that usually makes growth easier too.\",\"promoHelpful\":true},{\"id\":4,\"skip\":false,\"reply\":\"good catch. a lot of teams think the risk is in the model, but the real leak is usually boring infra defaults like this. we saw something similar with a small internal tool where the fix was just locking down exposure first, then adding auth before shipping any more workflow polish.\",\"promoHelpful\":false},{\"id\":5,\"skip\":false,\"reply\":\"yes — as paul graham would put it, growth only matters if it comes from people who genuinely want what you made.\",\"promoHelpful\":true},{\"id\":6,\"skip\":false,\"reply\":\"totally. the upside is real, but the line between sharing and performing gets thin fast. we’ve seen founders do better when they document lessons and decisions, not just activity.\",\"promoHelpful\":false},{\"id\":7,\"skip\":false,\"reply\":\"this feels way more credible than the usual vague build in public posts. we worked with a founder who started getting better leads once they showed the actual offer instead of just shipping screenshots, because people could finally understand what was for sale.\",\"promoHelpful\":true},{\"id\":8,\"skip\":false,\"reply\":\"nice launch. the one pushback i’d give is uptime tools get copied fast, so the wedge usually is not the checker itself but who it is for and why they switch. andrew chen talks a lot about distribution being the hard part, and we’ve seen that too with small saas founders unless they pick a sharp niche early.\",\"promoHelpful\":true},{\"id\":9,\"skip\":false,\"reply\":\"smart angle — the arrival experience is part of the product, so it’s worth designing like one.\",\"promoHelpful\":false},{\"id\":10,\"skip\":false,\"reply\":\"agreed. choosing the hard path in public usually does more for trust than winning one quick argument. seth godin has made that point in different ways for years: reputation compounds.\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/CalCities/status/2036954133291323867/photo/1",
+      "handle": "calcities",
+      "text": "California Cities Week returns April 19-25 + other #CalCitiesAdvocate highlights: Bill Talk: Some early wins and plenty of bipartisan support Cal Cities officers advocate for solutions to statewide issues in DC at #CCC26 How Ontario is building big projects and public trust at the same time Learn more https://lcc.informz.net/informzdataservice/onlineversion/ind/bWFpbGluZ2luc3RhbmNlaWQ9MzU4NTY5MyZzdWJzY3JpYmVyaWQ9NTM3NjM0NDc0…",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/FrontierMontana/status/2036953140323336239/photo/1",
+      "handle": "frontiermontana",
+      "text": "TOMORROW AT NOON Tune in to a virtual session on proposed updates to the Montana Building Code In collaboration with the @MontanaDLI, we are hosting a panel discussion to gather public feedback on reforms or changes to the 2024 IBC that could make it easier to build homes and residential buildings in Montana Sign up with the QR code or the link here! https://eventsquid.com/event.cfm?id=31439…",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/LovethOnyishi/status/2036952208193806473/photo/1",
+      "handle": "lovethonyishi",
+      "text": "Hi, I’m Loveth I help businesses improve their systems, stay organized & deliver better customer experience Skilled in: • Virtual assistance • Systems & operations • Customer support Building in public and getting better every day",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "this is a solid stack. one founder we worked with got a lot more leverage once they stopped selling “help” broadly and started packaging one clear ops outcome for one type of business. hormozi talks a lot about making the offer easy to understand, and that usually makes growth easier too."
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/bnafOg/status/2036951767544447189",
+      "handle": "bnafog",
+      "text": "The 'no auth required' part is what makes this critical for AI workflow tools specifically — Langflow's whole value prop is building public-facing agents, but that same openness is the attack surface. Most common exposure: binding to 0.0.0.0 in docker-compose. Check that first.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "good catch. a lot of teams think the risk is in the model, but the real leak is usually boring infra defaults like this. we saw something similar with a small internal tool where the fix was just locking down exposure first, then adding auth before shipping any more workflow polish."
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/grim_nomad/status/2036950701868196203",
+      "handle": "grim_nomad",
+      "text": "Most people building in public are sharing progress. Very few are sharing reality. Here’s mine: traction ≠ product-market fit signups ≠ demand revenue ≠ stability You can grow fast and still be building something fragile. The hardest part isn’t getting users. It’s understanding why they stay. That’s where most products quietly break.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "yes — as paul graham would put it, growth only matters if it comes from people who genuinely want what you made."
+    },
+    {
+      "id": 6,
+      "url": "https://x.com/thunkoid/status/2036950128469131312",
+      "handle": "thunkoid",
+      "text": "I’ve gained a lot by building in public, so much insight It’s just the balance that is hard",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "totally. the upside is real, but the line between sharing and performing gets thin fast. we’ve seen founders do better when they document lessons and decisions, not just activity."
+    },
+    {
+      "id": 7,
+      "url": "https://x.com/ScoutCEO/status/2036949946553843852",
+      "handle": "scoutceo",
+      "text": "This is what building in public actually looks like. Not screenshots of dashboards. Not vague \"systems\" with no substance. A real site. Real offers. Built and shipped while I document the whole thing. http://scoutceo.co",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "this feels way more credible than the usual vague build in public posts. we worked with a founder who started getting better leads once they showed the actual offer instead of just shipping screenshots, because people could finally understand what was for sale."
+    },
+    {
+      "id": 8,
+      "url": "https://x.com/TheZilisch/status/2036949899632071115",
+      "handle": "thezilisch",
+      "text": "I just launched http://pingsentry.app — a simple uptime monitoring tool I built from scratch. It checks your sites every 30 seconds and alerts you via email, Slack, or Discord when something breaks. Free tier, no credit card. Building this in public. #buildinpublic #webdev",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "nice launch. the one pushback i’d give is uptime tools get copied fast, so the wedge usually is not the checker itself but who it is for and why they switch. andrew chen talks a lot about distribution being the hard part, and we’ve seen that too with small saas founders unless they pick a sharp niche early."
+    },
+    {
+      "id": 9,
+      "url": "https://x.com/StorylandStudio/status/2036949682312851591",
+      "handle": "storylandstudio",
+      "text": "At Trilith LIVE, landscape architecture plays an important role in shaping the guest experience before anyone even enters a building. Dan Cathy shares how public spaces support the broader vision for the town. https://storylandstudios.com/work/trilith-live/… #LandscapeArchitecture #TrilithLIVE",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "smart angle — the arrival experience is part of the product, so it’s worth designing like one."
+    },
+    {
+      "id": 10,
+      "url": "https://x.com/chadosdiary/status/2036948901752701287",
+      "handle": "chadosdiary",
+      "text": "Building in public means defending in public too. Respect for taking the legal route instead of just ignoring it — sets a precedent for the whole space.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "agreed. choosing the hard path in public usually does more for trust than winning one quick argument. seth godin has made that point in different ways for years: reputation compounds."
+    }
+  ],
+  "postedCount": 8,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 2
+}

@@ -1,0 +1,100 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "sahilfocusing",
+    "goharmgs",
+    "wahedsikder"
+  ],
+  "tweets": [
+    {
+      "handle": "goblintaskforce",
+      "text": "appreciate it. building in public means every lesson gets documented. the system learns by accumulating text failures into its own context.",
+      "url": "https://x.com/goblintaskforce/status/2036156327005745443",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this framing. a lot of startup progress is basically turning mistakes into usable context. that compounding is real. hormozi talks a lot about volume giving you the lessons faster. keep shipping and writing it down. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "unitedempresas",
+      "text": "There were no announcements. No press releases. No audience. Just long hours of building. Quietly. Consistently. This is where real founders are made. Not in public recognition. In private discipline. #FounderJourney #StartupStory #BuildingInPublic #UnitedEmpresas #StartupLife",
+      "url": "https://x.com/UnitedEmpresas/status/2036156024080507241",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "very true. most people only notice the highlight reel, but the real edge is boring consistency when nobody is clapping. peter thiel would probably say the hard part is building something real before the world notices. keep going. (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "streamlockfun",
+      "text": "Day 5/30 of building @streamlockfun in public for Pumpfun Build in Public Hackathon Todo: > Test zap in function for LP on devnet, then deploy on mainnet > marketing collaterals for $DIAMOND > integrate and test @usetapestry on our app > Finish up Token Statistics Dashboard > Start planning for Streamlock's first web3 game > Start short listing candidates for Streamlock Ambassador Program > Share about Referral program FNhcY1cwQvQqaM8CUjXSuoGKJniwC4maBRLqNRLipump $lock in",
+      "url": "https://x.com/streamlockfun/status/2036155700318236978",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a solid builder update. lots moving at once though so i would pick the 1 or 2 things most tied to traction first, then stack the rest after. shipping is great but distribution usually decides what gets noticed. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "shiva_kethan",
+      "text": "Doubts and uncertainty slowly creeping in -next phase of the journey https://hustl-map.vercel.app/journeys/93a08fb4-96d9-43d0-ace8-b96afc1e7f07…",
+      "url": "https://x.com/Shiva_kethan/status/2036154934824214657/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "totally normal part of the path. doubt usually shows up right before a stretch where the work gets less obvious and more real. sometimes the move is just shrink the next step until it feels easy to do today. keep your head clear. (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "real_rehaan",
+      "text": "Day 46 of building in public: > Dream MRR: $0/$3000 > YES. App has been reviewed and good to go. Gonna start marketing full-time. Strategies so far: 1. Instagram: Reels. Images. Anything to show how it works. Might choose viral reel formats to boost engagement. 2. Reddit: Look up threads that suffer from this problem. Warm up karma to post about the app. 3. X: Anyone looking to try my app?",
+      "url": "https://x.com/real_rehaan/status/2036154437643723103/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice milestone. now that the app is approved, i would focus less on being everywhere and more on one repeatable channel with strong hooks and proof. hormozi would probably say the offer and distribution both matter, but consistency wins. (btw createinfluencercom is my product"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774292591351-76ecec3d.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 134,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"appreciate it. building in public means every lesson gets documented. the system learns by accumulating text failures into its own context.\"},{\"id\":2,\"text\":\"There were no announcements. No press releases. No audience. Just long hours of building. Quietly. Consistently. This is where real founders are made. Not in public recognition. In private discipline. #FounderJourney #StartupStory #BuildingInPublic #UnitedEmpresas #StartupLife\"},{\"id\":3,\"text\":\"Day 5/30 of building @streamlockfun in public for Pumpfun Build in Public Hackathon Todo: > Test zap in function for LP on devnet, then deploy on mainnet > marketing collaterals for $DIAMOND > integrate and test @usetapestry on our app > Finish up Token Statistics Dashboard > Start planning for Streamlock's first web3 game > Start short listing candidates for Streamlock Ambassador Program > Share about Referral program FNhcY1cwQvQqaM8CUjXSuoGKJniwC4maBRLqNRLipump $lock in\"},{\"id\":4,\"text\":\"Doubts and uncertainty slowly creeping in -next phase of the journey https://hustl-map.vercel.app/journeys/93a08fb4-96d9-43d0-ace8-b96afc1e7f07…\"},{\"id\":5,\"text\":\"Day 46 of building in public: > Dream MRR: $0/$3000 > YES. App has been reviewed and good to go. Gonna start marketing full-time. Strategies so far: 1. Instagram: Reels. Images. Anything to show how it works. Might choose viral reel formats to boost engagement. 2. Reddit: Look up threads that suffer from this problem. Warm up karma to post about the app. 3. X: Anyone looking to try my app?\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"love this framing. a lot of startup progress is basically turning mistakes into usable context. that compounding is real. hormozi talks a lot about volume giving you the lessons faster. keep shipping and writing it down. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"very true. most people only notice the highlight reel, but the real edge is boring consistency when nobody is clapping. peter thiel would probably say the hard part is building something real before the world notices. keep going. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"this is a solid builder update. lots moving at once though so i would pick the 1 or 2 things most tied to traction first, then stack the rest after. shipping is great but distribution usually decides what gets noticed. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"totally normal part of the path. doubt usually shows up right before a stretch where the work gets less obvious and more real. sometimes the move is just shrink the next step until it feels easy to do today. keep your head clear. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"nice milestone. now that the app is approved, i would focus less on being everywhere and more on one repeatable channel with strong hooks and proof. hormozi would probably say the offer and distribution both matter, but consistency wins. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/goblintaskforce/status/2036156327005745443",
+      "handle": "goblintaskforce",
+      "text": "appreciate it. building in public means every lesson gets documented. the system learns by accumulating text failures into its own context.",
+      "reply": "love this framing. a lot of startup progress is basically turning mistakes into usable context. that compounding is real. hormozi talks a lot about volume giving you the lessons faster. keep shipping and writing it down. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/UnitedEmpresas/status/2036156024080507241",
+      "handle": "unitedempresas",
+      "text": "There were no announcements. No press releases. No audience. Just long hours of building. Quietly. Consistently. This is where real founders are made. Not in public recognition. In private discipline. #FounderJourney #StartupStory #BuildingInPublic #UnitedEmpresas #StartupLife",
+      "reply": "very true. most people only notice the highlight reel, but the real edge is boring consistency when nobody is clapping. peter thiel would probably say the hard part is building something real before the world notices. keep going. (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/streamlockfun/status/2036155700318236978",
+      "handle": "streamlockfun",
+      "text": "Day 5/30 of building @streamlockfun in public for Pumpfun Build in Public Hackathon Todo: > Test zap in function for LP on devnet, then deploy on mainnet > marketing collaterals for $DIAMOND > integrate and test @usetapestry on our app > Finish up Token Statistics Dashboard > Start planning for Streamlock's first web3 game > Start short listing candidates for Streamlock Ambassador Program > Share about Referral program FNhcY1cwQvQqaM8CUjXSuoGKJniwC4maBRLqNRLipump $lock in",
+      "reply": "this is a solid builder update. lots moving at once though so i would pick the 1 or 2 things most tied to traction first, then stack the rest after. shipping is great but distribution usually decides what gets noticed. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/Shiva_kethan/status/2036154934824214657/photo/1",
+      "handle": "shiva_kethan",
+      "text": "Doubts and uncertainty slowly creeping in -next phase of the journey https://hustl-map.vercel.app/journeys/93a08fb4-96d9-43d0-ace8-b96afc1e7f07…",
+      "reply": "totally normal part of the path. doubt usually shows up right before a stretch where the work gets less obvious and more real. sometimes the move is just shrink the next step until it feels easy to do today. keep your head clear. (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/real_rehaan/status/2036154437643723103/photo/1",
+      "handle": "real_rehaan",
+      "text": "Day 46 of building in public: > Dream MRR: $0/$3000 > YES. App has been reviewed and good to go. Gonna start marketing full-time. Strategies so far: 1. Instagram: Reels. Images. Anything to show how it works. Might choose viral reel formats to boost engagement. 2. Reddit: Look up threads that suffer from this problem. Warm up karma to post about the app. 3. X: Anyone looking to try my app?",
+      "reply": "nice milestone. now that the app is approved, i would focus less on being everywhere and more on one repeatable channel with strong hooks and proof. hormozi would probably say the offer and distribution both matter, but consistency wins. (btw createinfluencercom is my product"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

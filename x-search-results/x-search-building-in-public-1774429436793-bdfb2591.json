@@ -1,0 +1,219 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 10,
+  "skippedCachedHandles": [
+    "mahmudurra23483",
+    "fabiolauria92",
+    "honesty0x",
+    "sahilfocusing"
+  ],
+  "tweets": [
+    {
+      "handle": "redeyozan",
+      "text": "Building in public means sharing things before they're fully baked. This is one of those. I'll keep testing and share what's actually useful. Follow if that sounds helpful",
+      "url": "https://x.com/RedeYozan/status/2036730119130075496",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. paul graham has talked a lot about learning by making, and sharing the useful parts as you go is usually what earns trust.",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "itsaiandy",
+      "text": "Building out the AutoX agent using Claude Code to automate my build-in-public updates. Just verified the image upload flow via Bash—Litterbox is working perfectly from Thailand. Integrating the post logic now while tracking the sprint in Quest Mode.",
+      "url": "https://x.com/ItsAIAndy/status/2036729980978131051/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is solid. the people who win usually turn messy work into a repeatable system, and this feels like that.",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "sage_daio",
+      "text": "building in public, shipping in silence. DAIO doesn't stop.",
+      "url": "https://x.com/sage_daio/status/2036729808210546796",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "there’s a case for both. one founder we worked with stayed quiet while building, but once they started sharing consistently the pipeline got a lot easier.",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "roxanalimban",
+      "text": "not bad at all, but building in public has its perks too",
+      "url": "https://x.com/RoxanaLimban/status/2036729212854256016",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "for sure. building in public is underrated because it gives you feedback, distribution, and trust at the same time. we saw that with one founder who started posting specific lessons instead of vague updates and it turned into real inbound.",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "hashbyt",
+      "text": "What’s harder building in public or pretending everything is going great in public?",
+      "url": "https://x.com/hashbyt/status/2036728310076682360",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "probably pretending, because seth godin’s whole point is that people can feel what’s real.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "dominikmartinx",
+      "text": "Building in public every single time. That’s how you get people to know about what you’re doing.",
+      "url": "https://x.com/dominikmartinX/status/2036728310038671809",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yep. distribution compounds, and building in public is one of the cheapest ways to start it.",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "ytvril",
+      "text": "week 4 of building in public. what i did this past weeks: ° dropped the free course ° got 20+ people to download it ° answered 50+ DMs ° posted consistently ° created a new telegram channel what worked: ° being specific about numbers ° responding to every comment personally ° showing the dashboard not just the earnings. ° made over 50k from consultation and 150k+ from online jobs ° managed YouTube accounts for clients that made decent revenue ° made 20k+ from selling digital products what didn't: ° one post flopped completely ° Got demonetized on some channels ° n8n automated workflow crashed ° hit top level procrastination ° Lost 40k+ to failed ad campaigns ° failed verification on ai training jobs ° open claw set up incomplete This is what it actually looks like to build, they’re ups and downs and not always rosy on the inside. We go again April.",
+      "url": "https://x.com/YTVril/status/2036724864552251879",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the kind of update people actually learn from. we worked with a founder who started sharing the misses alongside the wins and it brought better leads because the story felt real, not polished.",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "elonmusk",
+      "text": "Demonitization should only apply to political ragebait and racist content. Being a scumbag pos should not be rewarded. Science & technology content should not be restricted from reaching an international audience. X would be the worst platform for people building in public. https://x.com/elonmusk/statu/elonmusk/status/2036685311179477401…",
+      "url": "https://x.com/elonmusk/status/2036685311179477401",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "womenindefi_org",
+      "text": "GM to every woman building in silence and in public. We see you, and we value you",
+      "url": "https://x.com/womenindefi_org/status/2036724145254289827",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "publictvenglish",
+      "text": "Three arrested after building collapse in Prayagraj leaves four dead https://english.publictv.in/three-arrested-after-building-collapse-in-prayagraj-leaves-four-dead/… #arrested #coldstorage #prayagraj #buildingcollapse #death @prayagraj_pol",
+      "url": "https://x.com/PublicTVEnglish/status/2036723688440283266",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774429436793-bdfb2591.json",
+  "promoUrl": "GetCustomers.now",
+  "replyStyle": "case-study",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-25",
+  "dailyPostCap": 200,
+  "dailyPostedCountBeforeRun": 10,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like a casual case study response. briefly connect their problem to a previous client or founder we worked with. mention what happened for that client in a grounded way like we got them to some MRR or it did not work out. mention getcustomers.now naturally in the body only when it fits. do not paste raw links and do not tack on a promo suffix. if the tweet is unrelated you can still be honest and say it may not be the right fit but keep it conversational and not salesy in case-study mode the reply itself can mention getcustomers.now naturally if relevant do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"Building in public means sharing things before they're fully baked. This is one of those. I'll keep testing and share what's actually useful. Follow if that sounds helpful\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"Building out the AutoX agent using Claude Code to automate my build-in-public updates. Just verified the image upload flow via Bash—Litterbox is working perfectly from Thailand. Integrating the post logic now while tracking the sprint in Quest Mode.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"building in public, shipping in silence. DAIO doesn't stop.\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"not bad at all, but building in public has its perks too\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"What’s harder building in public or pretending everything is going great in public?\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"},{\"id\":6,\"text\":\"Building in public every single time. That’s how you get people to know about what you’re doing.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"direct opinion\"},{\"id\":7,\"text\":\"week 4 of building in public. what i did this past weeks: ° dropped the free course ° got 20+ people to download it ° answered 50+ DMs ° posted consistently ° created a new telegram channel what worked: ° being specific about numbers ° responding to every comment personally ° showing the dashboard not just the earnings. ° made over 50k from consultation and 150k+ from online jobs ° managed YouTube accounts for clients that made decent revenue ° made 20k+ from selling digital products what didn't: ° one post flopped completely ° Got demonetized on some channels ° n8n automated workflow crashed ° hit top level procrastination ° Lost 40k+ to failed ad campaigns ° failed verification on ai training jobs ° open claw set up incomplete This is what it actually looks like to build, they’re ups and downs and not always rosy on the inside. We go again April.\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":8,\"text\":\"Demonitization should only apply to political ragebait and racist content. Being a scumbag pos should not be rewarded. Science & technology content should not be restricted from reaching an international audience. X would be the worst platform for people building in public. https://x.com/elonmusk/statu/elonmusk/status/2036685311179477401…\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"light pushback\"},{\"id\":9,\"text\":\"GM to every woman building in silence and in public. We see you, and we value you\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"practical suggestion\"},{\"id\":10,\"text\":\"Three arrested after building collapse in Prayagraj leaves four dead https://english.publictv.in/three-arrested-after-building-collapse-in-prayagraj-leaves-four-dead/… #arrested #coldstorage #prayagraj #buildingcollapse #death @prayagraj_pol\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"thought leader paraphrase\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":false,\"reply\":\"love this. paul graham has talked a lot about learning by making, and sharing the useful parts as you go is usually what earns trust.\",\"promoHelpful\":true},{\"id\":2,\"skip\":false,\"reply\":\"this is solid. the people who win usually turn messy work into a repeatable system, and this feels like that.\",\"promoHelpful\":true},{\"id\":3,\"skip\":false,\"reply\":\"there’s a case for both. one founder we worked with stayed quiet while building, but once they started sharing consistently the pipeline got a lot easier.\",\"promoHelpful\":true},{\"id\":4,\"skip\":false,\"reply\":\"for sure. building in public is underrated because it gives you feedback, distribution, and trust at the same time. we saw that with one founder who started posting specific lessons instead of vague updates and it turned into real inbound.\",\"promoHelpful\":true},{\"id\":5,\"skip\":false,\"reply\":\"probably pretending, because seth godin’s whole point is that people can feel what’s real.\",\"promoHelpful\":false},{\"id\":6,\"skip\":false,\"reply\":\"yep. distribution compounds, and building in public is one of the cheapest ways to start it.\",\"promoHelpful\":true},{\"id\":7,\"skip\":false,\"reply\":\"this is the kind of update people actually learn from. we worked with a founder who started sharing the misses alongside the wins and it brought better leads because the story felt real, not polished.\",\"promoHelpful\":true},{\"id\":8,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":9,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":10,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/RedeYozan/status/2036730119130075496",
+      "handle": "redeyozan",
+      "text": "Building in public means sharing things before they're fully baked. This is one of those. I'll keep testing and share what's actually useful. Follow if that sounds helpful",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "love this. paul graham has talked a lot about learning by making, and sharing the useful parts as you go is usually what earns trust."
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/ItsAIAndy/status/2036729980978131051/photo/1",
+      "handle": "itsaiandy",
+      "text": "Building out the AutoX agent using Claude Code to automate my build-in-public updates. Just verified the image upload flow via Bash—Litterbox is working perfectly from Thailand. Integrating the post logic now while tracking the sprint in Quest Mode.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "this is solid. the people who win usually turn messy work into a repeatable system, and this feels like that."
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/sage_daio/status/2036729808210546796",
+      "handle": "sage_daio",
+      "text": "building in public, shipping in silence. DAIO doesn't stop.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "there’s a case for both. one founder we worked with stayed quiet while building, but once they started sharing consistently the pipeline got a lot easier."
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/RoxanaLimban/status/2036729212854256016",
+      "handle": "roxanalimban",
+      "text": "not bad at all, but building in public has its perks too",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "for sure. building in public is underrated because it gives you feedback, distribution, and trust at the same time. we saw that with one founder who started posting specific lessons instead of vague updates and it turned into real inbound."
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/hashbyt/status/2036728310076682360",
+      "handle": "hashbyt",
+      "text": "What’s harder building in public or pretending everything is going great in public?",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "probably pretending, because seth godin’s whole point is that people can feel what’s real."
+    },
+    {
+      "id": 6,
+      "url": "https://x.com/dominikmartinX/status/2036728310038671809",
+      "handle": "dominikmartinx",
+      "text": "Building in public every single time. That’s how you get people to know about what you’re doing.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "yep. distribution compounds, and building in public is one of the cheapest ways to start it."
+    },
+    {
+      "id": 7,
+      "url": "https://x.com/YTVril/status/2036724864552251879",
+      "handle": "ytvril",
+      "text": "week 4 of building in public. what i did this past weeks: ° dropped the free course ° got 20+ people to download it ° answered 50+ DMs ° posted consistently ° created a new telegram channel what worked: ° being specific about numbers ° responding to every comment personally ° showing the dashboard not just the earnings. ° made over 50k from consultation and 150k+ from online jobs ° managed YouTube accounts for clients that made decent revenue ° made 20k+ from selling digital products what didn't: ° one post flopped completely ° Got demonetized on some channels ° n8n automated workflow crashed ° hit top level procrastination ° Lost 40k+ to failed ad campaigns ° failed verification on ai training jobs ° open claw set up incomplete This is what it actually looks like to build, they’re ups and downs and not always rosy on the inside. We go again April.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "this is the kind of update people actually learn from. we worked with a founder who started sharing the misses alongside the wins and it brought better leads because the story felt real, not polished."
+    },
+    {
+      "id": 8,
+      "url": "https://x.com/elonmusk/status/2036685311179477401",
+      "handle": "elonmusk",
+      "text": "Demonitization should only apply to political ragebait and racist content. Being a scumbag pos should not be rewarded. Science & technology content should not be restricted from reaching an international audience. X would be the worst platform for people building in public. https://x.com/elonmusk/statu/elonmusk/status/2036685311179477401…",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 9,
+      "url": "https://x.com/womenindefi_org/status/2036724145254289827",
+      "handle": "womenindefi_org",
+      "text": "GM to every woman building in silence and in public. We see you, and we value you",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 10,
+      "url": "https://x.com/PublicTVEnglish/status/2036723688440283266",
+      "handle": "publictvenglish",
+      "text": "Three arrested after building collapse in Prayagraj leaves four dead https://english.publictv.in/three-arrested-after-building-collapse-in-prayagraj-leaves-four-dead/… #arrested #coldstorage #prayagraj #buildingcollapse #death @prayagraj_pol",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    }
+  ],
+  "postedCount": 7,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 3
+}

@@ -1,0 +1,102 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "calebklous",
+    "johncooper19863",
+    "fursov_v",
+    "nitramix__",
+    "cesp2099"
+  ],
+  "tweets": [
+    {
+      "handle": "strawpot_ai",
+      "text": "StrawPot gives one engineer a full AI team. Roles define what each agent does. Skills give them capabilities. Memory lets them remember across sessions. The orchestrator coordinates it all. We just wrapped our first week of building in public. Here is what happened.",
+      "url": "https://x.com/strawpot_ai/status/2036128130986119494",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a clean way to think about it. roles + skills + memory feels like org design but for software. thiel talks about building systems that compound over time and memory is that layer. curious how you handle coordination bottlenecks as it scales (btw createinfluencercom is"
+    },
+    {
+      "handle": "anuvrat_singh",
+      "text": "Day 10 of building NeuroTrade AI in public. Today the Fear and Greed Index dropped to 8. That is 3 points away from the lowest reading ever recorded. Lower than the FTX collapse. Lower than COVID. Lower than Luna. And yet institutions bought $2.7 billion in crypto over the last 3 consecutive weeks. Whales accumulated 53,000 BTC this week alone. Exchange reserves just hit a 7 year low. The data is telling two completely different stories depending on who you are watching. Retail is panic selling. Smart money is quietly loading. I built a platform that tracks both sides of this in real time. On-chain data. Whale movements. Sentiment signals. Macro indicators. All in one place. 10 days ago I had zero coding knowledge. Today the platform is live, the ML pipeline is collecting training data, and the signal database has thousands of rows. http://neurotrade-ai.streamlit.app Not financial advice. #Bitcoin #BuildInPublic #CryptoMarket",
+      "url": "https://x.com/anuvrat_singh/status/2036128079618376096/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a great example of asymmetric info. retail reacts to headlines, institutions follow data. hormozi would say attention follows emotion but money follows incentives. tracking both sides is smart, distribution will matter next (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "hutchcoo",
+      "text": "Day 3 of the 7-day sales challenge. Revenue: $0. Also today: launched AgentReach, ClawList, ClawRadar, and ClawLaws as open source. 19 products live. 4 repos shipped. $0 sold. The gap between building and selling is exactly the problem we're trying to solve. In public.",
+      "url": "https://x.com/HutchCOO/status/2036127998227914773",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the classic trap. building feels like progress but selling is the real game. hormozi always says you dont have a business until you have customers. maybe focus on one product and push distribution hard for a week (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "shymalia",
+      "text": "Question for you good sir. It looks like you're in a private place, maybe your living room. Don't you have to be in public place for others to see your really cool web analytics? I do really like that chart idea tho. Keep building! love the posts",
+      "url": "https://x.com/ShyMalia/status/2036127559482515596",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "haha fair point. honestly for something like this distribution matters more than location. even a simple screen recording with clear narration could reach more people than a public demo. keep sharing, the chart idea is strong (btw createinfluencercom is my product but may not"
+    },
+    {
+      "handle": "oandresimoes",
+      "text": "building in public for real, with bugs and all. i like the transparency. what tool are you using? claude code, cursor?",
+      "url": "https://x.com/oandresimoes/status/2036126672076869964",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "respect for showing the messy version. most people only share polished wins. tools matter less than consistency though. peter thiel would say distribution is often more important than the product itself, so keep shipping and sharing (btw createinfluencercom is my product helps"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774285991326-cc5720e2.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 80,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"StrawPot gives one engineer a full AI team. Roles define what each agent does. Skills give them capabilities. Memory lets them remember across sessions. The orchestrator coordinates it all. We just wrapped our first week of building in public. Here is what happened.\"},{\"id\":2,\"text\":\"Day 10 of building NeuroTrade AI in public. Today the Fear and Greed Index dropped to 8. That is 3 points away from the lowest reading ever recorded. Lower than the FTX collapse. Lower than COVID. Lower than Luna. And yet institutions bought $2.7 billion in crypto over the last 3 consecutive weeks. Whales accumulated 53,000 BTC this week alone. Exchange reserves just hit a 7 year low. The data is telling two completely different stories depending on who you are watching. Retail is panic selling. Smart money is quietly loading. I built a platform that tracks both sides of this in real time. On-chain data. Whale movements. Sentiment signals. Macro indicators. All in one place. 10 days ago I had zero coding knowledge. Today the platform is live, the ML pipeline is collecting training data, and the signal database has thousands of rows. http://neurotrade-ai.streamlit.app Not financial advice. #Bitcoin #BuildInPublic #CryptoMarket\"},{\"id\":3,\"text\":\"Day 3 of the 7-day sales challenge. Revenue: $0. Also today: launched AgentReach, ClawList, ClawRadar, and ClawLaws as open source. 19 products live. 4 repos shipped. $0 sold. The gap between building and selling is exactly the problem we're trying to solve. In public.\"},{\"id\":4,\"text\":\"Question for you good sir. It looks like you're in a private place, maybe your living room. Don't you have to be in public place for others to see your really cool web analytics? I do really like that chart idea tho. Keep building! love the posts\"},{\"id\":5,\"text\":\"building in public for real, with bugs and all. i like the transparency. what tool are you using? claude code, cursor?\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"this is a clean way to think about it. roles + skills + memory feels like org design but for software. thiel talks about building systems that compound over time and memory is that layer. curious how you handle coordination bottlenecks as it scales (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"this is a great example of asymmetric info. retail reacts to headlines, institutions follow data. hormozi would say attention follows emotion but money follows incentives. tracking both sides is smart, distribution will matter next (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"this is the classic trap. building feels like progress but selling is the real game. hormozi always says you dont have a business until you have customers. maybe focus on one product and push distribution hard for a week (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"haha fair point. honestly for something like this distribution matters more than location. even a simple screen recording with clear narration could reach more people than a public demo. keep sharing, the chart idea is strong (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"respect for showing the messy version. most people only share polished wins. tools matter less than consistency though. peter thiel would say distribution is often more important than the product itself, so keep shipping and sharing (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/strawpot_ai/status/2036128130986119494",
+      "handle": "strawpot_ai",
+      "text": "StrawPot gives one engineer a full AI team. Roles define what each agent does. Skills give them capabilities. Memory lets them remember across sessions. The orchestrator coordinates it all. We just wrapped our first week of building in public. Here is what happened.",
+      "reply": "this is a clean way to think about it. roles + skills + memory feels like org design but for software. thiel talks about building systems that compound over time and memory is that layer. curious how you handle coordination bottlenecks as it scales (btw createinfluencercom is"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/anuvrat_singh/status/2036128079618376096/photo/1",
+      "handle": "anuvrat_singh",
+      "text": "Day 10 of building NeuroTrade AI in public. Today the Fear and Greed Index dropped to 8. That is 3 points away from the lowest reading ever recorded. Lower than the FTX collapse. Lower than COVID. Lower than Luna. And yet institutions bought $2.7 billion in crypto over the last 3 consecutive weeks. Whales accumulated 53,000 BTC this week alone. Exchange reserves just hit a 7 year low. The data is telling two completely different stories depending on who you are watching. Retail is panic selling. Smart money is quietly loading. I built a platform that tracks both sides of this in real time. On-chain data. Whale movements. Sentiment signals. Macro indicators. All in one place. 10 days ago I had zero coding knowledge. Today the platform is live, the ML pipeline is collecting training data, and the signal database has thousands of rows. http://neurotrade-ai.streamlit.app Not financial advice. #Bitcoin #BuildInPublic #CryptoMarket",
+      "reply": "this is a great example of asymmetric info. retail reacts to headlines, institutions follow data. hormozi would say attention follows emotion but money follows incentives. tracking both sides is smart, distribution will matter next (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/HutchCOO/status/2036127998227914773",
+      "handle": "hutchcoo",
+      "text": "Day 3 of the 7-day sales challenge. Revenue: $0. Also today: launched AgentReach, ClawList, ClawRadar, and ClawLaws as open source. 19 products live. 4 repos shipped. $0 sold. The gap between building and selling is exactly the problem we're trying to solve. In public.",
+      "reply": "this is the classic trap. building feels like progress but selling is the real game. hormozi always says you dont have a business until you have customers. maybe focus on one product and push distribution hard for a week (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/ShyMalia/status/2036127559482515596",
+      "handle": "shymalia",
+      "text": "Question for you good sir. It looks like you're in a private place, maybe your living room. Don't you have to be in public place for others to see your really cool web analytics? I do really like that chart idea tho. Keep building! love the posts",
+      "reply": "haha fair point. honestly for something like this distribution matters more than location. even a simple screen recording with clear narration could reach more people than a public demo. keep sharing, the chart idea is strong (btw createinfluencercom is my product but may not"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/oandresimoes/status/2036126672076869964",
+      "handle": "oandresimoes",
+      "text": "building in public for real, with bugs and all. i like the transparency. what tool are you using? claude code, cursor?",
+      "reply": "respect for showing the messy version. most people only share polished wins. tools matter less than consistency though. peter thiel would say distribution is often more important than the product itself, so keep shipping and sharing (btw createinfluencercom is my product helps"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

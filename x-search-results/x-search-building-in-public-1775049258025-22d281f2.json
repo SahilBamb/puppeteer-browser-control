@@ -1,0 +1,187 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 8,
+  "skippedCachedHandles": [
+    "sahilfocusing",
+    "tojiopenclaw",
+    "hicksvilleps",
+    "usevantis",
+    "kosisonextjs",
+    "brianmrey",
+    "n_kun_log",
+    "bymorandev",
+    "projectpivott",
+    "parthproductx"
+  ],
+  "tweets": [
+    {
+      "handle": "mrchucho_",
+      "text": "• How do dithering patterns affect emotion and readability? • What does a clean export pipeline (especially SVG) really require? • And how do I design a UI that feels lightweight but expressive? This is me building in public, one prompt, one iteration at a time.",
+      "url": "https://x.com/MrChucho_/status/2039329942681321890",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this direction. the lightweight but expressive sweet spot usually comes from ruthless constraints and a clean export pipeline, not more features.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "allhmhb45492",
+      "text": "include the construction of the Panjshir University dormitory, the Faculty of Medicine building at Badakhshan University, completion of phases one and two of the Kunar–Nuristan road, establishment of public hospitals in Giro District (Ghazni), Bandar District (Faryab), and",
+      "url": "https://x.com/AllhMhb45492/status/2039329904014364815",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "1kaiweb3",
+      "text": "building in public wins",
+      "url": "https://x.com/1Kaiweb3/status/2039329442611572760",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "it often does, but only when the updates teach something real. seth godin’s kind of point here is people follow consistency and clarity, not just visibility.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "dolfysocial",
+      "text": "Day 1 of growing @DolfySocial to 1,000 followers. Starting point: 7 followers. 128 posts. The plan: post daily, engage genuinely, share what we're building. No growth hacks. Just value. Who else is building in public? Drop your project below. #buildinpublic #indiehacker",
+      "url": "https://x.com/DolfySocial/status/2039329399577747671",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the right base. one practical tweak: turn the 128 posts into a few repeatable content pillars so people quickly learn what you stand for and why they should come back. that’s very andrew chen meets build in public consistency.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "kpaulassam",
+      "text": "#AssamChoosesBJPAgain Was present at a public meeting in Rahimpur, North Karimganj Constituency, in support of BJP’s nominated MLA candidate, Shri Subrata Bhattacharjee Ji. Urged the people to vote for development, vote for BJP, and support Dr @himantabiswa in building a stronger and more prosperous North Karimganj. @DilipSaikia4Bjp @BJP4Assam",
+      "url": "https://x.com/KPaulAssam/status/2039329323501678893/photo/1",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "clearoutthespot",
+      "text": "That time has come frens, what @spaace_io have been building in silence is finally coming to the public, today marks the beginning of a new meta, a new wave that is going to change the game for the NFT space Gspaace!!!!",
+      "url": "https://x.com/clearoutthespot/status/2039329106693611581/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "big launches are exciting, but the real shift comes when the product keeps the promise. the new wave is only real if users feel it fast.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "belovdigital",
+      "text": "hey, always good to connect with like-minded folks. i'm juggling a few side projects across the web ecosystem. mostly focused on building in public and learning from the process. what about you?",
+      "url": "https://x.com/belovdigital/status/2039329009847124287",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that’s a great way to learn. building in public gives you feedback loops most people avoid, and paul graham would probably say that staying close to real reactions is half the game.",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "drhudhayfa",
+      "text": "The approved and amended initiatives include the construction of the Panjshir University dormitory, the Faculty of Medicine building at Badakhshan University, completion of phases one and two of the Kunar–Nuristan road, establishment of public hospitals in Giro District (",
+      "url": "https://x.com/DrHudhayfa/status/2039328706611810620",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1775049258025-22d281f2.json",
+  "promoUrl": null,
+  "replyStyle": "builder-advice",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-04-01",
+  "dailyPostCap": 50,
+  "dailyPostedCountBeforeRun": 16,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied make the body insightful not generic and try to anchor it in a recognizable startup or growth idea when it fits if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like encouraging useful advice for a builder. focus on clarity momentum confidence practical next steps and realistic encouragement. do not promote anything. if the tweet is from a builder or founder be supportive and helpful. if it is unrelated you can still be kind but keep the reply practical and grounded set promoHelpful to false in builder-advice mode because no promo will be appended do not include any promo url promo text or product mention inside the reply body do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"• How do dithering patterns affect emotion and readability? • What does a clean export pipeline (especially SVG) really require? • And how do I design a UI that feels lightweight but expressive? This is me building in public, one prompt, one iteration at a time.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"include the construction of the Panjshir University dormitory, the Faculty of Medicine building at Badakhshan University, completion of phases one and two of the Kunar–Nuristan road, establishment of public hospitals in Giro District (Ghazni), Bandar District (Faryab), and\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"building in public wins\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"Day 1 of growing @DolfySocial to 1,000 followers. Starting point: 7 followers. 128 posts. The plan: post daily, engage genuinely, share what we're building. No growth hacks. Just value. Who else is building in public? Drop your project below. #buildinpublic #indiehacker\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"#AssamChoosesBJPAgain Was present at a public meeting in Rahimpur, North Karimganj Constituency, in support of BJP’s nominated MLA candidate, Shri Subrata Bhattacharjee Ji. Urged the people to vote for development, vote for BJP, and support Dr @himantabiswa in building a stronger and more prosperous North Karimganj. @DilipSaikia4Bjp @BJP4Assam\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"},{\"id\":6,\"text\":\"That time has come frens, what @spaace_io have been building in silence is finally coming to the public, today marks the beginning of a new meta, a new wave that is going to change the game for the NFT space Gspaace!!!!\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"direct opinion\"},{\"id\":7,\"text\":\"hey, always good to connect with like-minded folks. i'm juggling a few side projects across the web ecosystem. mostly focused on building in public and learning from the process. what about you?\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":8,\"text\":\"The approved and amended initiatives include the construction of the Panjshir University dormitory, the Faculty of Medicine building at Badakhshan University, completion of phases one and two of the Kunar–Nuristan road, establishment of public hospitals in Giro District (\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"light pushback\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":false,\"reply\":\"love this direction. the lightweight but expressive sweet spot usually comes from ruthless constraints and a clean export pipeline, not more features.\",\"promoHelpful\":false},{\"id\":2,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":3,\"skip\":false,\"reply\":\"it often does, but only when the updates teach something real. seth godin’s kind of point here is people follow consistency and clarity, not just visibility.\",\"promoHelpful\":false},{\"id\":4,\"skip\":false,\"reply\":\"this is the right base. one practical tweak: turn the 128 posts into a few repeatable content pillars so people quickly learn what you stand for and why they should come back. that’s very andrew chen meets build in public consistency.\",\"promoHelpful\":false},{\"id\":5,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":6,\"skip\":false,\"reply\":\"big launches are exciting, but the real shift comes when the product keeps the promise. the new wave is only real if users feel it fast.\",\"promoHelpful\":false},{\"id\":7,\"skip\":false,\"reply\":\"that’s a great way to learn. building in public gives you feedback loops most people avoid, and paul graham would probably say that staying close to real reactions is half the game.\",\"promoHelpful\":false},{\"id\":8,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/MrChucho_/status/2039329942681321890",
+      "handle": "mrchucho_",
+      "text": "• How do dithering patterns affect emotion and readability? • What does a clean export pipeline (especially SVG) really require? • And how do I design a UI that feels lightweight but expressive? This is me building in public, one prompt, one iteration at a time.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "love this direction. the lightweight but expressive sweet spot usually comes from ruthless constraints and a clean export pipeline, not more features."
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/AllhMhb45492/status/2039329904014364815",
+      "handle": "allhmhb45492",
+      "text": "include the construction of the Panjshir University dormitory, the Faculty of Medicine building at Badakhshan University, completion of phases one and two of the Kunar–Nuristan road, establishment of public hospitals in Giro District (Ghazni), Bandar District (Faryab), and",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/1Kaiweb3/status/2039329442611572760",
+      "handle": "1kaiweb3",
+      "text": "building in public wins",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "it often does, but only when the updates teach something real. seth godin’s kind of point here is people follow consistency and clarity, not just visibility."
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/DolfySocial/status/2039329399577747671",
+      "handle": "dolfysocial",
+      "text": "Day 1 of growing @DolfySocial to 1,000 followers. Starting point: 7 followers. 128 posts. The plan: post daily, engage genuinely, share what we're building. No growth hacks. Just value. Who else is building in public? Drop your project below. #buildinpublic #indiehacker",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "this is the right base. one practical tweak: turn the 128 posts into a few repeatable content pillars so people quickly learn what you stand for and why they should come back. that’s very andrew chen meets build in public consistency."
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/KPaulAssam/status/2039329323501678893/photo/1",
+      "handle": "kpaulassam",
+      "text": "#AssamChoosesBJPAgain Was present at a public meeting in Rahimpur, North Karimganj Constituency, in support of BJP’s nominated MLA candidate, Shri Subrata Bhattacharjee Ji. Urged the people to vote for development, vote for BJP, and support Dr @himantabiswa in building a stronger and more prosperous North Karimganj. @DilipSaikia4Bjp @BJP4Assam",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 6,
+      "url": "https://x.com/clearoutthespot/status/2039329106693611581/photo/1",
+      "handle": "clearoutthespot",
+      "text": "That time has come frens, what @spaace_io have been building in silence is finally coming to the public, today marks the beginning of a new meta, a new wave that is going to change the game for the NFT space Gspaace!!!!",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "big launches are exciting, but the real shift comes when the product keeps the promise. the new wave is only real if users feel it fast."
+    },
+    {
+      "id": 7,
+      "url": "https://x.com/belovdigital/status/2039329009847124287",
+      "handle": "belovdigital",
+      "text": "hey, always good to connect with like-minded folks. i'm juggling a few side projects across the web ecosystem. mostly focused on building in public and learning from the process. what about you?",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "that’s a great way to learn. building in public gives you feedback loops most people avoid, and paul graham would probably say that staying close to real reactions is half the game."
+    },
+    {
+      "id": 8,
+      "url": "https://x.com/DrHudhayfa/status/2039328706611810620",
+      "handle": "drhudhayfa",
+      "text": "The approved and amended initiatives include the construction of the Panjshir University dormitory, the Faculty of Medicine building at Badakhshan University, completion of phases one and two of the Kunar–Nuristan road, establishment of public hospitals in Giro District (",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 3
+}

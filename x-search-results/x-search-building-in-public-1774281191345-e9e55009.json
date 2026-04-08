@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "johncooper19863",
+      "text": "congrats on the launch! shipping fast is everything when you're building in public. next.js + tailwind is a solid stack for getting templates out quickly. good luck with sales!",
+      "url": "https://x.com/johncooper19863/status/2036108991781122341",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "appreciate it. totally agree speed matters early, and a simple stack keeps you close to users instead of buried in tooling. hormozi would probably say the real game starts after launch when you have to earn attention. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "imnikhil117",
+      "text": "Vibe coding gets you to v1. Distribution gets you to users. Most builders ship and then go silent, posting in random discords hoping someone finds it. Building in public forces you to narrate the journey and that narration IS the marketing. Ship and talk about it.",
+      "url": "https://x.com/ImNikhil117/status/2036108908214002119",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes this is the part most people miss. shipping is product risk, talking about it is distribution risk. both matter. peter thiel talks a lot about distribution being as important as the product itself, and this is basically that in practice. (btw createinfluencercom is my"
+    },
+    {
+      "handle": "next_gendev",
+      "text": "Plot twist in the build in public journey. I'm pausing my SaaS. Not because I stopped believing in it but because real life doesn't wait. Financial reality hit and I need income first. So new chapter. I'm going all in on what I'm actually great at. Designing and building landing pages. Built this hero section in 2 hours today. From scratch. https://x.com/next_gendev/status/2036009890741985650… I spent 6 days building an entire product solo. Auth, dashboard, canvas, landing page, pricing. All of it. That speed is my skill. Now I'm going to rebuild some of the best landing pages on the internet and post them all here. Consider this my public portfolio. New rebuild dropping soon.",
+      "url": "https://x.com/next_gendev/status/2036009890741985650",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a strong pivot. sometimes the best move is backing the skill the market already pays you for. that speed is not random, it is leverage. build the portfolio, stack proof, let clients come to the work. smart move. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "dropsitenews",
+      "text": "At least six people were killed after strikes hit a residential building and a public park in northwestern Iran, officials said. Authorities in Tabriz, a major city near Iran’s border with Azerbaijan and Armenia, said four were killed and six wounded when a residential building in the Nasr district was struck, while two more were killed in a separate attack on a park in the Rab’e Rashidi area. Video circulating online shows rescuers pulling a survivor from the rubble in Tehran, as emergency crews continue search operations.",
+      "url": "https://x.com/DropSiteNews/status/2036108170897060100",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "awful news. hoping rescuers can get more people out safely and families get answers soon. hard to read something like this. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "corevexalabs",
+      "text": "This hits. I’m building in public from Pennsylvania right now — no big platform, just adding real operational value wherever conversations are happening. Distribution is wide open today if you’re willing to show up and stand out. Appreciate you saying this. #BuildInPublic #Pa",
+      "url": "https://x.com/CorevexaLabs/status/2036107989539606635",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "100 percent. you do not need a huge audience anymore, just clear proof and steady presence. showing up where real conversations already happen is underrated distribution. momentum usually comes from consistency more than one big break. (btw createinfluencercom is my product"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774281191345-e9e55009.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 40,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"congrats on the launch! shipping fast is everything when you're building in public. next.js + tailwind is a solid stack for getting templates out quickly. good luck with sales!\"},{\"id\":2,\"text\":\"Vibe coding gets you to v1. Distribution gets you to users. Most builders ship and then go silent, posting in random discords hoping someone finds it. Building in public forces you to narrate the journey and that narration IS the marketing. Ship and talk about it.\"},{\"id\":3,\"text\":\"Plot twist in the build in public journey. I'm pausing my SaaS. Not because I stopped believing in it but because real life doesn't wait. Financial reality hit and I need income first. So new chapter. I'm going all in on what I'm actually great at. Designing and building landing pages. Built this hero section in 2 hours today. From scratch. https://x.com/next_gendev/status/2036009890741985650… I spent 6 days building an entire product solo. Auth, dashboard, canvas, landing page, pricing. All of it. That speed is my skill. Now I'm going to rebuild some of the best landing pages on the internet and post them all here. Consider this my public portfolio. New rebuild dropping soon.\"},{\"id\":4,\"text\":\"At least six people were killed after strikes hit a residential building and a public park in northwestern Iran, officials said. Authorities in Tabriz, a major city near Iran’s border with Azerbaijan and Armenia, said four were killed and six wounded when a residential building in the Nasr district was struck, while two more were killed in a separate attack on a park in the Rab’e Rashidi area. Video circulating online shows rescuers pulling a survivor from the rubble in Tehran, as emergency crews continue search operations.\"},{\"id\":5,\"text\":\"This hits. I’m building in public from Pennsylvania right now — no big platform, just adding real operational value wherever conversations are happening. Distribution is wide open today if you’re willing to show up and stand out. Appreciate you saying this. #BuildInPublic #Pa\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"appreciate it. totally agree speed matters early, and a simple stack keeps you close to users instead of buried in tooling. hormozi would probably say the real game starts after launch when you have to earn attention. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"yes this is the part most people miss. shipping is product risk, talking about it is distribution risk. both matter. peter thiel talks a lot about distribution being as important as the product itself, and this is basically that in practice. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"this is a strong pivot. sometimes the best move is backing the skill the market already pays you for. that speed is not random, it is leverage. build the portfolio, stack proof, let clients come to the work. smart move. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"awful news. hoping rescuers can get more people out safely and families get answers soon. hard to read something like this. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"100 percent. you do not need a huge audience anymore, just clear proof and steady presence. showing up where real conversations already happen is underrated distribution. momentum usually comes from consistency more than one big break. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/johncooper19863/status/2036108991781122341",
+      "handle": "johncooper19863",
+      "text": "congrats on the launch! shipping fast is everything when you're building in public. next.js + tailwind is a solid stack for getting templates out quickly. good luck with sales!",
+      "reply": "appreciate it. totally agree speed matters early, and a simple stack keeps you close to users instead of buried in tooling. hormozi would probably say the real game starts after launch when you have to earn attention. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/ImNikhil117/status/2036108908214002119",
+      "handle": "imnikhil117",
+      "text": "Vibe coding gets you to v1. Distribution gets you to users. Most builders ship and then go silent, posting in random discords hoping someone finds it. Building in public forces you to narrate the journey and that narration IS the marketing. Ship and talk about it.",
+      "reply": "yes this is the part most people miss. shipping is product risk, talking about it is distribution risk. both matter. peter thiel talks a lot about distribution being as important as the product itself, and this is basically that in practice. (btw createinfluencercom is my"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/next_gendev/status/2036009890741985650",
+      "handle": "next_gendev",
+      "text": "Plot twist in the build in public journey. I'm pausing my SaaS. Not because I stopped believing in it but because real life doesn't wait. Financial reality hit and I need income first. So new chapter. I'm going all in on what I'm actually great at. Designing and building landing pages. Built this hero section in 2 hours today. From scratch. https://x.com/next_gendev/status/2036009890741985650… I spent 6 days building an entire product solo. Auth, dashboard, canvas, landing page, pricing. All of it. That speed is my skill. Now I'm going to rebuild some of the best landing pages on the internet and post them all here. Consider this my public portfolio. New rebuild dropping soon.",
+      "reply": "this is a strong pivot. sometimes the best move is backing the skill the market already pays you for. that speed is not random, it is leverage. build the portfolio, stack proof, let clients come to the work. smart move. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/DropSiteNews/status/2036108170897060100",
+      "handle": "dropsitenews",
+      "text": "At least six people were killed after strikes hit a residential building and a public park in northwestern Iran, officials said. Authorities in Tabriz, a major city near Iran’s border with Azerbaijan and Armenia, said four were killed and six wounded when a residential building in the Nasr district was struck, while two more were killed in a separate attack on a park in the Rab’e Rashidi area. Video circulating online shows rescuers pulling a survivor from the rubble in Tehran, as emergency crews continue search operations.",
+      "reply": "awful news. hoping rescuers can get more people out safely and families get answers soon. hard to read something like this. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/CorevexaLabs/status/2036107989539606635",
+      "handle": "corevexalabs",
+      "text": "This hits. I’m building in public from Pennsylvania right now — no big platform, just adding real operational value wherever conversations are happening. Distribution is wide open today if you’re willing to show up and stand out. Appreciate you saying this. #BuildInPublic #Pa",
+      "reply": "100 percent. you do not need a huge audience anymore, just clear proof and steady presence. showing up where real conversations already happen is underrated distribution. momentum usually comes from consistency more than one big break. (btw createinfluencercom is my product"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

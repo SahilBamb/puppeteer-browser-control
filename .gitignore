@@ -1,0 +1,8 @@
+node_modules
+shot.png
+data/
+.DS_Store
+__pycache__/
+downloads/
+google-local-results/
+*.mp4

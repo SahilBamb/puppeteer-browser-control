@@ -1,0 +1,103 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "hamzafarukuguz",
+    "pradeep_",
+    "kshitijpersonal",
+    "emeeliojohann",
+    "sahilfocusing",
+    "meganshe_"
+  ],
+  "tweets": [
+    {
+      "handle": "irshit0",
+      "text": "Same I am content creator at YouTube sharing videos about system design building stuffs in public",
+      "url": "https://x.com/irshit0/status/2036176240999276571",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love that. building in public around system design is a strong niche because you are teaching while learning. that compounds trust over time. keep posting small lessons and real tradeoffs, not just wins. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "rachelquant0505",
+      "text": "Holdings: TSLA 20sh, SMCI 53sh (+5.6%), SOUN 155sh (+4.9%), QQQ 15sh, ETN 4sh, GEV 4sh Bot did a GEV round-trip losing $2.56 Next: increase sizing on momentum signals Building this 100% in public — follow along",
+      "url": "https://x.com/RachelQuant0505/status/2036176167640899704",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "respect for sharing the real numbers, including the small loss. that is what makes building in public useful. keep position sizing tight while you learn what actually has edge. peter thiel would probably say distribution matters too, not just the bot. (btw createinfluencercom"
+    },
+    {
+      "handle": "fox5vegas",
+      "text": "Every time something happens in a public school, the “school choice” crowd rushes to say charters are the solution. Reality check: Misconduct by staff can happen in any school district, charter, or private. Bad actors don’t care what governance model the building has. What matters is oversight, accountability, and protecting students. @ClarkCountySch @CCSD_Trustees",
+      "url": "https://x.com/FOX5Vegas/status/2036171085784424693/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i agree the real issue is incentives, oversight, and whether adults act fast when something is wrong. changing the school label alone does not solve a culture or accountability problem. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "r0s0g0lla_bong",
+      "text": "To all the engineers who are building in public and to all those students are sharing your journey in this app, let's connect and grow together. Follow, I will follow back. #FullStackDevelopers #AI #SoftwareEngineers",
+      "url": "https://x.com/R0S0G0LLA_BONG/status/2036175968218521942",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the right energy. the people who share consistently usually build the best network over time. hormozi talks a lot about volume and reps, and this is basically that for career growth. keep showing your work. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "royalpinto007",
+      "text": "Day 7 of building in public: Reviewed progress so far and planned next steps. Latest version live on Chrome and Firefox. Updated website shipped. Worked on product images and tiles.",
+      "url": "https://x.com/royalpinto007/status/2036175597530161475",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is solid progress. getting it live on multiple browsers early is smart because it catches real world issues fast. keep stacking small shipped updates like this. consistency usually beats big random launches. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774297391389-3f411ba2.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 174,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Same I am content creator at YouTube sharing videos about system design building stuffs in public\"},{\"id\":2,\"text\":\"Holdings: TSLA 20sh, SMCI 53sh (+5.6%), SOUN 155sh (+4.9%), QQQ 15sh, ETN 4sh, GEV 4sh Bot did a GEV round-trip losing $2.56 Next: increase sizing on momentum signals Building this 100% in public — follow along\"},{\"id\":3,\"text\":\"Every time something happens in a public school, the “school choice” crowd rushes to say charters are the solution. Reality check: Misconduct by staff can happen in any school district, charter, or private. Bad actors don’t care what governance model the building has. What matters is oversight, accountability, and protecting students. @ClarkCountySch @CCSD_Trustees\"},{\"id\":4,\"text\":\"To all the engineers who are building in public and to all those students are sharing your journey in this app, let's connect and grow together. Follow, I will follow back. #FullStackDevelopers #AI #SoftwareEngineers\"},{\"id\":5,\"text\":\"Day 7 of building in public: Reviewed progress so far and planned next steps. Latest version live on Chrome and Firefox. Updated website shipped. Worked on product images and tiles.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"love that. building in public around system design is a strong niche because you are teaching while learning. that compounds trust over time. keep posting small lessons and real tradeoffs, not just wins. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"respect for sharing the real numbers, including the small loss. that is what makes building in public useful. keep position sizing tight while you learn what actually has edge. peter thiel would probably say distribution matters too, not just the bot. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"i agree the real issue is incentives, oversight, and whether adults act fast when something is wrong. changing the school label alone does not solve a culture or accountability problem. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"this is the right energy. the people who share consistently usually build the best network over time. hormozi talks a lot about volume and reps, and this is basically that for career growth. keep showing your work. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this is solid progress. getting it live on multiple browsers early is smart because it catches real world issues fast. keep stacking small shipped updates like this. consistency usually beats big random launches. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/irshit0/status/2036176240999276571",
+      "handle": "irshit0",
+      "text": "Same I am content creator at YouTube sharing videos about system design building stuffs in public",
+      "reply": "love that. building in public around system design is a strong niche because you are teaching while learning. that compounds trust over time. keep posting small lessons and real tradeoffs, not just wins. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/RachelQuant0505/status/2036176167640899704",
+      "handle": "rachelquant0505",
+      "text": "Holdings: TSLA 20sh, SMCI 53sh (+5.6%), SOUN 155sh (+4.9%), QQQ 15sh, ETN 4sh, GEV 4sh Bot did a GEV round-trip losing $2.56 Next: increase sizing on momentum signals Building this 100% in public — follow along",
+      "reply": "respect for sharing the real numbers, including the small loss. that is what makes building in public useful. keep position sizing tight while you learn what actually has edge. peter thiel would probably say distribution matters too, not just the bot. (btw createinfluencercom"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/FOX5Vegas/status/2036171085784424693/photo/1",
+      "handle": "fox5vegas",
+      "text": "Every time something happens in a public school, the “school choice” crowd rushes to say charters are the solution. Reality check: Misconduct by staff can happen in any school district, charter, or private. Bad actors don’t care what governance model the building has. What matters is oversight, accountability, and protecting students. @ClarkCountySch @CCSD_Trustees",
+      "reply": "i agree the real issue is incentives, oversight, and whether adults act fast when something is wrong. changing the school label alone does not solve a culture or accountability problem. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/R0S0G0LLA_BONG/status/2036175968218521942",
+      "handle": "r0s0g0lla_bong",
+      "text": "To all the engineers who are building in public and to all those students are sharing your journey in this app, let's connect and grow together. Follow, I will follow back. #FullStackDevelopers #AI #SoftwareEngineers",
+      "reply": "this is the right energy. the people who share consistently usually build the best network over time. hormozi talks a lot about volume and reps, and this is basically that for career growth. keep showing your work. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/royalpinto007/status/2036175597530161475",
+      "handle": "royalpinto007",
+      "text": "Day 7 of building in public: Reviewed progress so far and planned next steps. Latest version live on Chrome and Firefox. Updated website shipped. Worked on product images and tiles.",
+      "reply": "this is solid progress. getting it live on multiple browsers early is smart because it catches real world issues fast. keep stacking small shipped updates like this. consistency usually beats big random launches. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

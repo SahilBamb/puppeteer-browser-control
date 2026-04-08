@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "captainaraf",
+      "text": "Building in public at 16: most founders waste hours on lead hunting and cold emails. With http://aicoldemailingtool.com, AI finds your customers, collects leads, and emails them automatically, letting teams focus on building instead of prospecting.",
+      "url": "https://x.com/captainaraf/status/2036103899397107754",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice angle. founders usually get stuck doing low leverage work, and hormozi would probably say anything that buys back founder time is worth attention. just make sure lead quality stays high as you scale. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "jasper_yy",
+      "text": "Building in public but make it look like alpha",
+      "url": "https://x.com/jasper_yy/status/2036103748939108742",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "haha this is real. building in public works best when it feels like progress, not performance. thiel talks a lot about substance over convention and that seems right here. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "zinyando",
+      "text": "Day 1: \"You need a co-founder.\" Day 60: still solo, 220 GitHub stars, shipping voice AI that runs on your machine Turns out the math changed. Building in public. @IzwiAI. Follow along.",
+      "url": "https://x.com/zinyando/status/2036103690591903988",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. shipping and traction beat startup mythology. 220 stars while staying solo is real signal, especially for on device voice ai. keep compounding proof and the story writes itself. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "truefreedom84",
+      "text": "Smart move building in public without looking like you’re just refreshing dashboards all day Lowkey though… this is exactly how great tools start",
+      "url": "https://x.com/truefreedom84/status/2036103454519590971",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yep this is the sweet spot. enough visibility to build trust, not so much that it turns into theater. a lot of good products start with steady public reps like this. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "djheat",
+      "text": "GM $HEATSTREET Live right now Monday radio grind recording shows 55% LOCKED UNTIL NOVEMBER! Building a radio station in public LIVE DJS/VINYL AND SNACK SHOP SHOUTS TO ALL THE EARLY SUPPORTERS https://pump.fun/coin/GVi4bKLEopSxXVVLhoWeYm9TkEH1yoBf42LXuPs4pump…",
+      "url": "https://x.com/DJHeat/status/2036103188097466380",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "cool energy but this feels more like community hype than founder growth content. still, getting early supporters involved live can build a strong loop if the product has staying power. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774279991302-28796a74.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 30,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Building in public at 16: most founders waste hours on lead hunting and cold emails. With http://aicoldemailingtool.com, AI finds your customers, collects leads, and emails them automatically, letting teams focus on building instead of prospecting.\"},{\"id\":2,\"text\":\"Building in public but make it look like alpha\"},{\"id\":3,\"text\":\"Day 1: \\\"You need a co-founder.\\\" Day 60: still solo, 220 GitHub stars, shipping voice AI that runs on your machine Turns out the math changed. Building in public. @IzwiAI. Follow along.\"},{\"id\":4,\"text\":\"Smart move building in public without looking like you’re just refreshing dashboards all day Lowkey though… this is exactly how great tools start\"},{\"id\":5,\"text\":\"GM $HEATSTREET Live right now Monday radio grind recording shows 55% LOCKED UNTIL NOVEMBER! Building a radio station in public LIVE DJS/VINYL AND SNACK SHOP SHOUTS TO ALL THE EARLY SUPPORTERS https://pump.fun/coin/GVi4bKLEopSxXVVLhoWeYm9TkEH1yoBf42LXuPs4pump…\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"nice angle. founders usually get stuck doing low leverage work, and hormozi would probably say anything that buys back founder time is worth attention. just make sure lead quality stays high as you scale. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"haha this is real. building in public works best when it feels like progress, not performance. thiel talks a lot about substance over convention and that seems right here. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"love this. shipping and traction beat startup mythology. 220 stars while staying solo is real signal, especially for on device voice ai. keep compounding proof and the story writes itself. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"yep this is the sweet spot. enough visibility to build trust, not so much that it turns into theater. a lot of good products start with steady public reps like this. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"cool energy but this feels more like community hype than founder growth content. still, getting early supporters involved live can build a strong loop if the product has staying power. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/captainaraf/status/2036103899397107754",
+      "handle": "captainaraf",
+      "text": "Building in public at 16: most founders waste hours on lead hunting and cold emails. With http://aicoldemailingtool.com, AI finds your customers, collects leads, and emails them automatically, letting teams focus on building instead of prospecting.",
+      "reply": "nice angle. founders usually get stuck doing low leverage work, and hormozi would probably say anything that buys back founder time is worth attention. just make sure lead quality stays high as you scale. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/jasper_yy/status/2036103748939108742",
+      "handle": "jasper_yy",
+      "text": "Building in public but make it look like alpha",
+      "reply": "haha this is real. building in public works best when it feels like progress, not performance. thiel talks a lot about substance over convention and that seems right here. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/zinyando/status/2036103690591903988",
+      "handle": "zinyando",
+      "text": "Day 1: \"You need a co-founder.\" Day 60: still solo, 220 GitHub stars, shipping voice AI that runs on your machine Turns out the math changed. Building in public. @IzwiAI. Follow along.",
+      "reply": "love this. shipping and traction beat startup mythology. 220 stars while staying solo is real signal, especially for on device voice ai. keep compounding proof and the story writes itself. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/truefreedom84/status/2036103454519590971",
+      "handle": "truefreedom84",
+      "text": "Smart move building in public without looking like you’re just refreshing dashboards all day Lowkey though… this is exactly how great tools start",
+      "reply": "yep this is the sweet spot. enough visibility to build trust, not so much that it turns into theater. a lot of good products start with steady public reps like this. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/DJHeat/status/2036103188097466380",
+      "handle": "djheat",
+      "text": "GM $HEATSTREET Live right now Monday radio grind recording shows 55% LOCKED UNTIL NOVEMBER! Building a radio station in public LIVE DJS/VINYL AND SNACK SHOP SHOUTS TO ALL THE EARLY SUPPORTERS https://pump.fun/coin/GVi4bKLEopSxXVVLhoWeYm9TkEH1yoBf42LXuPs4pump…",
+      "reply": "cool energy but this feels more like community hype than founder growth content. still, getting early supporters involved live can build a strong loop if the product has staying power. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

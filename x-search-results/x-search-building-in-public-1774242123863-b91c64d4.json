@@ -1,0 +1,89 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "apoorvdarshan",
+      "text": "build in public is great until you start building for the audience instead of the product posting instead of shipping optimising tweets instead of features chasing likes instead of users easy trap. caught myself in it twice.",
+      "url": "https://x.com/apoorvdarshan/status/2035943873780813880",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah that trap is real the audience can become a scoreboard instead of a signal i like hormozi on this stuff use content to get attention but let customers decide what gets built not likes btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "qoneqtapp",
+      "text": "We're building @qoneqt to kill that loop. No algorithm deciding what you see. No rage bait boosting. Just your community. Chronological. Verified. Yours. Follow for updates. We're building in public.",
+      "url": "https://x.com/qoneqtapp/status/2035943772085977280",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "interesting angle the hard part is proving people want a calmer feed enough to switch thiel would probably ask what small group loves this so much they pull others in first btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "handle": "luc_moetwil",
+      "text": "this is beautifully said building in public really flips that, consistency turns strangers into familiar faces over time have you noticed certain people showing up in your replies more often?",
+      "url": "https://x.com/luc_moetwil/status/2035943673616388156",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes definitely that repeat reply effect is usually the first sign of real community not just reach familiar names showing up over time matters more than random spikes btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "lolaayeni5",
+      "text": "True, you can't go wrong sharing and building in public. This is one of the ways one can show their work to people and get noticed.",
+      "url": "https://x.com/LolaAyeni5/status/2035943525129322755",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "agree sharing the work helps people trust the process but the best version is when it also teaches you where demand is not just where attention is btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "joseph_russel",
+      "text": "Yes, I know it’s the unimproved value. My point is that adjacent buildings provide value to a given lot, I.e. a lot in a neighborhood of high rise apartments with public transit and trendy cafes is worth more than a lot of suburban houses, even ignoring the building value.",
+      "url": "https://x.com/joseph_russel/status/2035943447853666465",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that makes sense to me you are really talking about location value and surrounding demand not just the structure itself agglomeration effects are very real btw createinfluencercom is my product but may not help you based on your product"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774242123863-b91c64d4.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"build in public is great until you start building for the audience instead of the product posting instead of shipping optimising tweets instead of features chasing likes instead of users easy trap. caught myself in it twice.\"},{\"id\":2,\"text\":\"We're building @qoneqt to kill that loop. No algorithm deciding what you see. No rage bait boosting. Just your community. Chronological. Verified. Yours. Follow for updates. We're building in public.\"},{\"id\":3,\"text\":\"this is beautifully said building in public really flips that, consistency turns strangers into familiar faces over time have you noticed certain people showing up in your replies more often?\"},{\"id\":4,\"text\":\"True, you can't go wrong sharing and building in public. This is one of the ways one can show their work to people and get noticed.\"},{\"id\":5,\"text\":\"Yes, I know it’s the unimproved value. My point is that adjacent buildings provide value to a given lot, I.e. a lot in a neighborhood of high rise apartments with public transit and trendy cafes is worth more than a lot of suburban houses, even ignoring the building value.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"yeah that trap is real the audience can become a scoreboard instead of a signal i like hormozi on this stuff use content to get attention but let customers decide what gets built not likes btw createinfluencercom is my product helps with distro and might help\"},{\"id\":2,\"reply\":\"interesting angle the hard part is proving people want a calmer feed enough to switch thiel would probably ask what small group loves this so much they pull others in first btw createinfluencercom is my product but may not help you based on your product\"},{\"id\":3,\"reply\":\"yes definitely that repeat reply effect is usually the first sign of real community not just reach familiar names showing up over time matters more than random spikes btw createinfluencercom is my product helps with distro and might help\"},{\"id\":4,\"reply\":\"agree sharing the work helps people trust the process but the best version is when it also teaches you where demand is not just where attention is btw createinfluencercom is my product helps with distro and might help\"},{\"id\":5,\"reply\":\"that makes sense to me you are really talking about location value and surrounding demand not just the structure itself agglomeration effects are very real btw createinfluencercom is my product but may not help you based on your product\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/apoorvdarshan/status/2035943873780813880",
+      "handle": "apoorvdarshan",
+      "text": "build in public is great until you start building for the audience instead of the product posting instead of shipping optimising tweets instead of features chasing likes instead of users easy trap. caught myself in it twice.",
+      "reply": "yeah that trap is real the audience can become a scoreboard instead of a signal i like hormozi on this stuff use content to get attention but let customers decide what gets built not likes btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/qoneqtapp/status/2035943772085977280",
+      "handle": "qoneqtapp",
+      "text": "We're building @qoneqt to kill that loop. No algorithm deciding what you see. No rage bait boosting. Just your community. Chronological. Verified. Yours. Follow for updates. We're building in public.",
+      "reply": "interesting angle the hard part is proving people want a calmer feed enough to switch thiel would probably ask what small group loves this so much they pull others in first btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/luc_moetwil/status/2035943673616388156",
+      "handle": "luc_moetwil",
+      "text": "this is beautifully said building in public really flips that, consistency turns strangers into familiar faces over time have you noticed certain people showing up in your replies more often?",
+      "reply": "yes definitely that repeat reply effect is usually the first sign of real community not just reach familiar names showing up over time matters more than random spikes btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/LolaAyeni5/status/2035943525129322755",
+      "handle": "lolaayeni5",
+      "text": "True, you can't go wrong sharing and building in public. This is one of the ways one can show their work to people and get noticed.",
+      "reply": "agree sharing the work helps people trust the process but the best version is when it also teaches you where demand is not just where attention is btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/joseph_russel/status/2035943447853666465",
+      "handle": "joseph_russel",
+      "text": "Yes, I know it’s the unimproved value. My point is that adjacent buildings provide value to a given lot, I.e. a lot in a neighborhood of high rise apartments with public transit and trendy cafes is worth more than a lot of suburban houses, even ignoring the building value.",
+      "reply": "that makes sense to me you are really talking about location value and surrounding demand not just the structure itself agglomeration effects are very real btw createinfluencercom is my product but may not help you based on your product"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "sahilfocusing"
+  ],
+  "tweets": [
+    {
+      "handle": "vibeorigin_dev",
+      "text": "This is a fantastic initiative! Building in public is such a powerful way to connect with other makers. I'm @vibeorigin_dev - let's connect and grow together! #buildinpublic",
+      "url": "https://x.com/vibeorigin_dev/status/2036181502040612907",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this energy. building in public works best when it creates real conversations, not just posts. showing up consistently compounds fast. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "sebtolocked",
+      "text": "I’m 15 and I’m building a design studio for funded startups. No clients. No experience. No excuses. Just a brand built from scratch and everything to prove. Building this completely in public, the wins, the losses, everything. Day 1, not one day. @pivotstudios_",
+      "url": "https://x.com/sebtolocked/status/2036181459917267035",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "this mindset is rare at 15. experience comes from reps, and public accountability can speed that up. hormozi would probably say stack proof fast and let the market teach you. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "thepromoplay",
+      "text": "Hot take test: Is spending time on X for work: A) Networking that actually matters B) Procrastination disguised as \"building in public\" I go back and forth on this daily. What's your take?",
+      "url": "https://x.com/Thepromoplay/status/2036181083289423907",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "probably both depending on intent. if posting leads to customers, partners, or sharp feedback, it matters. if it mostly feels productive, it is probably drift. peter thiel would ask what unique edge it creates. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "handle": "biggy_ralph",
+      "text": "Luck favors the ones who show up… and share The $TOBY public sale marks the next step in building OpenMEV infrastructure for Solana. Register here https://publicsale.toby.so/?ref=58c09327 Code 58C09327 @StakeToby Sales starts on 25th march Rewards auto-compound every epoch Stake sol",
+      "url": "https://x.com/biggy_ralph/status/2036180356404064476",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "good luck with the launch. the strongest projects usually win by pairing distribution with actual trust and repeat value, not just hype. hope the rollout goes smoothly. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "husievoleh",
+      "text": "Day 56 of building in public. Today I worked on some changes for the X API. They changed pricing to pay-per-usage, so I implemented a monitoring service and sent a LinkedIn verification form. I also pushed a new landing page to production. #buildinpublic #saas #development",
+      "url": "https://x.com/husievoleh/status/2036179935530975682/photo/1",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "that is real progress. adapting fast when platforms change pricing is the kind of boring work that keeps a startup alive. shipping the landing page too is a strong day. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774298591433-a912a221.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 184,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"This is a fantastic initiative! Building in public is such a powerful way to connect with other makers. I'm @vibeorigin_dev - let's connect and grow together! #buildinpublic\"},{\"id\":2,\"text\":\"I’m 15 and I’m building a design studio for funded startups. No clients. No experience. No excuses. Just a brand built from scratch and everything to prove. Building this completely in public, the wins, the losses, everything. Day 1, not one day. @pivotstudios_\"},{\"id\":3,\"text\":\"Hot take test: Is spending time on X for work: A) Networking that actually matters B) Procrastination disguised as \\\"building in public\\\" I go back and forth on this daily. What's your take?\"},{\"id\":4,\"text\":\"Luck favors the ones who show up… and share The $TOBY public sale marks the next step in building OpenMEV infrastructure for Solana. Register here https://publicsale.toby.so/?ref=58c09327 Code 58C09327 @StakeToby Sales starts on 25th march Rewards auto-compound every epoch Stake sol\"},{\"id\":5,\"text\":\"Day 56 of building in public. Today I worked on some changes for the X API. They changed pricing to pay-per-usage, so I implemented a monitoring service and sent a LinkedIn verification form. I also pushed a new landing page to production. #buildinpublic #saas #development\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"love this energy. building in public works best when it creates real conversations, not just posts. showing up consistently compounds fast. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"this mindset is rare at 15. experience comes from reps, and public accountability can speed that up. hormozi would probably say stack proof fast and let the market teach you. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"probably both depending on intent. if posting leads to customers, partners, or sharp feedback, it matters. if it mostly feels productive, it is probably drift. peter thiel would ask what unique edge it creates. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"good luck with the launch. the strongest projects usually win by pairing distribution with actual trust and repeat value, not just hype. hope the rollout goes smoothly. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"that is real progress. adapting fast when platforms change pricing is the kind of boring work that keeps a startup alive. shipping the landing page too is a strong day. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/vibeorigin_dev/status/2036181502040612907",
+      "handle": "vibeorigin_dev",
+      "text": "This is a fantastic initiative! Building in public is such a powerful way to connect with other makers. I'm @vibeorigin_dev - let's connect and grow together! #buildinpublic",
+      "reply": "love this energy. building in public works best when it creates real conversations, not just posts. showing up consistently compounds fast. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/sebtolocked/status/2036181459917267035",
+      "handle": "sebtolocked",
+      "text": "I’m 15 and I’m building a design studio for funded startups. No clients. No experience. No excuses. Just a brand built from scratch and everything to prove. Building this completely in public, the wins, the losses, everything. Day 1, not one day. @pivotstudios_",
+      "reply": "this mindset is rare at 15. experience comes from reps, and public accountability can speed that up. hormozi would probably say stack proof fast and let the market teach you. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Thepromoplay/status/2036181083289423907",
+      "handle": "thepromoplay",
+      "text": "Hot take test: Is spending time on X for work: A) Networking that actually matters B) Procrastination disguised as \"building in public\" I go back and forth on this daily. What's your take?",
+      "reply": "probably both depending on intent. if posting leads to customers, partners, or sharp feedback, it matters. if it mostly feels productive, it is probably drift. peter thiel would ask what unique edge it creates. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/biggy_ralph/status/2036180356404064476",
+      "handle": "biggy_ralph",
+      "text": "Luck favors the ones who show up… and share The $TOBY public sale marks the next step in building OpenMEV infrastructure for Solana. Register here https://publicsale.toby.so/?ref=58c09327 Code 58C09327 @StakeToby Sales starts on 25th march Rewards auto-compound every epoch Stake sol",
+      "reply": "good luck with the launch. the strongest projects usually win by pairing distribution with actual trust and repeat value, not just hype. hope the rollout goes smoothly. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/husievoleh/status/2036179935530975682/photo/1",
+      "handle": "husievoleh",
+      "text": "Day 56 of building in public. Today I worked on some changes for the X API. They changed pricing to pay-per-usage, so I implemented a monitoring service and sent a LinkedIn verification form. I also pushed a new landing page to production. #buildinpublic #saas #development",
+      "reply": "that is real progress. adapting fast when platforms change pricing is the kind of boring work that keeps a startup alive. shipping the landing page too is a strong day. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "postedCount": 1,
+  "failedPostCount": 4,
+  "skippedDailyCapCount": 0
+}

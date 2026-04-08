@@ -1,0 +1,24 @@
+{
+  "name": "puppeteer-browser-control",
+  "version": "1.0.0",
+  "description": "Attach Puppeteer to open Chrome via remote debugging",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "control": "node src/control.js",
+    "start": "node src/control.js",
+    "ui": "node src/ui.js",
+    "youtube-thumbnail": "node src/youtube-thumbnail-app.js",
+    "imessage-app": "node src/imessage-app.js",
+    "sora-editor-ui": "node src/sora-editor-ui.js",
+    "imessage": "python3 imessage_cli.py",
+    "heb:add-to-cart": "node HEBAddToCart/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer-core": "^24.37.4"
+  }
+}

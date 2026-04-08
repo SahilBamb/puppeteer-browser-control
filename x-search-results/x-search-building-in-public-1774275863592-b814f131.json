@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "ufwsean",
+    "ashvinn",
+    "losthopelessly",
+    "dannfox_22",
+    "venkatabuilds",
+    "dailymail"
+  ],
+  "tweets": [
+    {
+      "handle": "sahilfocusing",
+      "text": "exactly. building in public is about sharing lessons and momentum not handing over every file. hormozi would probably say show the proof not every detail. private repo public learning is a pretty sane middle ground. (btw createinfluencercom is my product helps with distro and",
+      "url": "https://x.com/SahilFocusing/status/2036085651913703658",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah that feels right. people usually want the thinking, not a full data room. sharing process builds trust without giving away the whole playbook. proof over noise is the part that matters. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "bigsurge__",
+      "text": "That’s where I’m going with this. I’m building something called KohoReach. An amplification + distribution layer that connects: Creators Artists Brands So instead of random promotion… It becomes: • Structured • Trackable • Scalable",
+      "url": "https://x.com/Bigsurge__/status/2036085519377912197",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this makes sense. random promo usually dies fast, but a trackable system can actually compound. very thiel in the sense that clear positioning matters more than being another noisy marketplace. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "afinetheorem",
+      "text": "The point is not about will, though, but cost. You should basically be building no public transit at the current costs in North America. The priority needs to be winning the engineering competence fight not the political one.",
+      "url": "https://x.com/Afinetheorem/status/2036085517004034322",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fair point. if the unit economics are broken, scaling the same model just scales waste. fix cost and execution first, then expand. otherwise every new project becomes a bigger version of the same problem. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "handle": "khp333",
+      "text": "Think about this for a moment, when a public building displays a Nativity Scene, all hell breaks out at how offensive this is to other religions and it’s taken down but Muslim prayer rugs in the lobby of FDNY covering the name of firefighters who perished is ok?!? Beyond words!!",
+      "url": "https://x.com/khp333/status/2036083311764795601/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "stuff like this gets heated fast, but consistency is the real issue. public spaces should have clear rules that apply the same way to everyone, otherwise trust breaks down. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "nishancodes",
+      "text": "Just paid for X Premium today. Not for the blue tick. I bought real DISTRIBUTION. Data shows Premium gets ~10× more reach. So, no more getting buried under millions of posts. Building in public starts NOW. Raw journey, wins, fails & lessons incoming. Follow along What are YOU building? Drop it below. #BuildInPublic",
+      "url": "https://x.com/nishancodes/status/2036083227501191251",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "smart. a lot of founders underrate distribution until they see the numbers. hormozi talks a lot about getting more attention on the same offer before changing the offer. excited to see what you build. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774275863592-b814f131.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"exactly. building in public is about sharing lessons and momentum not handing over every file. hormozi would probably say show the proof not every detail. private repo public learning is a pretty sane middle ground. (btw createinfluencercom is my product helps with distro and\"},{\"id\":2,\"text\":\"That’s where I’m going with this. I’m building something called KohoReach. An amplification + distribution layer that connects: Creators Artists Brands So instead of random promotion… It becomes: • Structured • Trackable • Scalable\"},{\"id\":3,\"text\":\"The point is not about will, though, but cost. You should basically be building no public transit at the current costs in North America. The priority needs to be winning the engineering competence fight not the political one.\"},{\"id\":4,\"text\":\"Think about this for a moment, when a public building displays a Nativity Scene, all hell breaks out at how offensive this is to other religions and it’s taken down but Muslim prayer rugs in the lobby of FDNY covering the name of firefighters who perished is ok?!? Beyond words!!\"},{\"id\":5,\"text\":\"Just paid for X Premium today. Not for the blue tick. I bought real DISTRIBUTION. Data shows Premium gets ~10× more reach. So, no more getting buried under millions of posts. Building in public starts NOW. Raw journey, wins, fails & lessons incoming. Follow along What are YOU building? Drop it below. #BuildInPublic\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"yeah that feels right. people usually want the thinking, not a full data room. sharing process builds trust without giving away the whole playbook. proof over noise is the part that matters. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"this makes sense. random promo usually dies fast, but a trackable system can actually compound. very thiel in the sense that clear positioning matters more than being another noisy marketplace. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"fair point. if the unit economics are broken, scaling the same model just scales waste. fix cost and execution first, then expand. otherwise every new project becomes a bigger version of the same problem. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"stuff like this gets heated fast, but consistency is the real issue. public spaces should have clear rules that apply the same way to everyone, otherwise trust breaks down. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"smart. a lot of founders underrate distribution until they see the numbers. hormozi talks a lot about getting more attention on the same offer before changing the offer. excited to see what you build. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/SahilFocusing/status/2036085651913703658",
+      "handle": "sahilfocusing",
+      "text": "exactly. building in public is about sharing lessons and momentum not handing over every file. hormozi would probably say show the proof not every detail. private repo public learning is a pretty sane middle ground. (btw createinfluencercom is my product helps with distro and",
+      "reply": "yeah that feels right. people usually want the thinking, not a full data room. sharing process builds trust without giving away the whole playbook. proof over noise is the part that matters. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/Bigsurge__/status/2036085519377912197",
+      "handle": "bigsurge__",
+      "text": "That’s where I’m going with this. I’m building something called KohoReach. An amplification + distribution layer that connects: Creators Artists Brands So instead of random promotion… It becomes: • Structured • Trackable • Scalable",
+      "reply": "this makes sense. random promo usually dies fast, but a trackable system can actually compound. very thiel in the sense that clear positioning matters more than being another noisy marketplace. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Afinetheorem/status/2036085517004034322",
+      "handle": "afinetheorem",
+      "text": "The point is not about will, though, but cost. You should basically be building no public transit at the current costs in North America. The priority needs to be winning the engineering competence fight not the political one.",
+      "reply": "fair point. if the unit economics are broken, scaling the same model just scales waste. fix cost and execution first, then expand. otherwise every new project becomes a bigger version of the same problem. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/khp333/status/2036083311764795601/photo/1",
+      "handle": "khp333",
+      "text": "Think about this for a moment, when a public building displays a Nativity Scene, all hell breaks out at how offensive this is to other religions and it’s taken down but Muslim prayer rugs in the lobby of FDNY covering the name of firefighters who perished is ok?!? Beyond words!!",
+      "reply": "stuff like this gets heated fast, but consistency is the real issue. public spaces should have clear rules that apply the same way to everyone, otherwise trust breaks down. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/nishancodes/status/2036083227501191251",
+      "handle": "nishancodes",
+      "text": "Just paid for X Premium today. Not for the blue tick. I bought real DISTRIBUTION. Data shows Premium gets ~10× more reach. So, no more getting buried under millions of posts. Building in public starts NOW. Raw journey, wins, fails & lessons incoming. Follow along What are YOU building? Drop it below. #BuildInPublic",
+      "reply": "smart. a lot of founders underrate distribution until they see the numbers. hormozi talks a lot about getting more attention on the same offer before changing the offer. excited to see what you build. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "hoilehall",
+      "text": "Good news. How about clean air in every public building- and schools?",
+      "url": "https://x.com/HoileHall/status/2035971633693741208",
+      "replyStatus": "pending_generation",
+      "replyError": null,
+      "generatedReply": null
+    },
+    {
+      "handle": "icfacades9",
+      "text": "Add that police are on film holding doors open to the capital, inviting people in! Those innocent folks knew it to be a public building then officer invitation! Those videos were hidden from defense counsel! In addition one of those agents is on film breaking a window.",
+      "url": "https://x.com/ICfacades9/status/2035971321381724642",
+      "replyStatus": "pending_generation",
+      "replyError": null,
+      "generatedReply": null
+    },
+    {
+      "handle": "nencyneedcoffee",
+      "text": "Building in public from zero. No users. No revenue. No investors. Following along costs nothing. If we fail you will see exactly why. If we win you will see exactly how. Thread on what we are building and why — below.",
+      "url": "https://x.com/nencyneedcoffee/status/2035970681918435648",
+      "replyStatus": "pending_generation",
+      "replyError": null,
+      "generatedReply": null
+    },
+    {
+      "handle": "jdnichollsc",
+      "text": "My AutoResearch plugin for Claude Code",
+      "url": "https://x.com/jdnichollsc/status/2035970298919493707",
+      "replyStatus": "pending_generation",
+      "replyError": null,
+      "generatedReply": null
+    },
+    {
+      "handle": "auspiciousmadu",
+      "text": "Didn’t show up much last week… and today, I feel it. But building in public taught me this: Consistency > motivation. You won’t always feel ready. You won’t always feel inspired. Just keep showing up — results will follow. Happy new week guys",
+      "url": "https://x.com/Auspiciousmadu/status/2035970291659153579",
+      "replyStatus": "pending_generation",
+      "replyError": null,
+      "generatedReply": null
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774248493062-ea4257f9.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": null,
+  "chatgptRawResponse": null,
+  "generatedReplies": []
+}

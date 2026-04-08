@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "robwoodgate_uk",
+      "text": "One thing that’s becoming clear building Arthur: the gap between an impressive agent and a useful one is mostly execution. Memory. Constraints. Judgment. Feedback loops. Reliability. That’s the standard we’re building against in public.",
+      "url": "https://x.com/robwoodgate_uk/status/2036096380062548167",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the hard part most people skip. flashy demos get attention but reliability gets retention. hormozi talks a lot about delivering the actual result, not just selling the dream. sounds like you are building the right layer first. (btw createinfluencercom is my product"
+    },
+    {
+      "handle": "prajwalraj23",
+      "text": "Looking to connect with like-minded builders who are passionate about: Building in Public Full Stack Development Startups & Entrepreneurship Tech & Innovation AI SaaS If you're on a similar journey, let’s connect",
+      "url": "https://x.com/prajwalraj23/status/2036095716729504090",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. the best builder circles usually come from shared momentum not just shared interests. building in public helps the right people find you over time. keep posting what you are learning and shipping. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "sathya149516",
+      "text": "is building in public just founder cosplay? be honest.",
+      "url": "https://x.com/sathya149516/status/2036095690317639786",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "sometimes yes honestly. but sometimes it is just distribution plus accountability. thiel would probably care more about whether it creates something valuable than whether it looks cool online. depends if the posting supports the work. (btw createinfluencercom is my product"
+    },
+    {
+      "handle": "majorbaguette",
+      "text": "If you're a freelancer, maker, or solopreneur who wastes time building forms: First 30 customers lock in $19/mo forever (vs $29 regular). Follow along if you want to watch a French soldier build his SaaS in public. Thread stays pinned. Numbers updated weekly.",
+      "url": "https://x.com/MajorBaguette/status/2036095632511750302",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "good angle. the weekly numbers make it real and the early pricing gives people a reason to act now. that combo of story plus proof usually works better than just saying coming soon. keep the updates honest and tight. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "kryptobeard13",
+      "text": "Ten days. We have stared at this countdown for weeks and it still does not feel real. Three years of building. Thousands of hours of testing. A provisional patent filed on March 13. And in ten days, the first public Release Candidate goes live. http://rc.xcoldpro.com",
+      "url": "https://x.com/KryptoBeard13/status/2036095626312880528/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that kind of long build usually creates the strongest launch energy because people can feel the weight behind it. the patent date and countdown make it concrete too. hope the release candidate teaches you fast and clean. (btw createinfluencercom is my product but may not help"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774278191333-89773111.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 15,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"One thing that’s becoming clear building Arthur: the gap between an impressive agent and a useful one is mostly execution. Memory. Constraints. Judgment. Feedback loops. Reliability. That’s the standard we’re building against in public.\"},{\"id\":2,\"text\":\"Looking to connect with like-minded builders who are passionate about: Building in Public Full Stack Development Startups & Entrepreneurship Tech & Innovation AI SaaS If you're on a similar journey, let’s connect\"},{\"id\":3,\"text\":\"is building in public just founder cosplay? be honest.\"},{\"id\":4,\"text\":\"If you're a freelancer, maker, or solopreneur who wastes time building forms: First 30 customers lock in $19/mo forever (vs $29 regular). Follow along if you want to watch a French soldier build his SaaS in public. Thread stays pinned. Numbers updated weekly.\"},{\"id\":5,\"text\":\"Ten days. We have stared at this countdown for weeks and it still does not feel real. Three years of building. Thousands of hours of testing. A provisional patent filed on March 13. And in ten days, the first public Release Candidate goes live. http://rc.xcoldpro.com\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"this is the hard part most people skip. flashy demos get attention but reliability gets retention. hormozi talks a lot about delivering the actual result, not just selling the dream. sounds like you are building the right layer first. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"love this. the best builder circles usually come from shared momentum not just shared interests. building in public helps the right people find you over time. keep posting what you are learning and shipping. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"sometimes yes honestly. but sometimes it is just distribution plus accountability. thiel would probably care more about whether it creates something valuable than whether it looks cool online. depends if the posting supports the work. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"good angle. the weekly numbers make it real and the early pricing gives people a reason to act now. that combo of story plus proof usually works better than just saying coming soon. keep the updates honest and tight. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"that kind of long build usually creates the strongest launch energy because people can feel the weight behind it. the patent date and countdown make it concrete too. hope the release candidate teaches you fast and clean. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/robwoodgate_uk/status/2036096380062548167",
+      "handle": "robwoodgate_uk",
+      "text": "One thing that’s becoming clear building Arthur: the gap between an impressive agent and a useful one is mostly execution. Memory. Constraints. Judgment. Feedback loops. Reliability. That’s the standard we’re building against in public.",
+      "reply": "this is the hard part most people skip. flashy demos get attention but reliability gets retention. hormozi talks a lot about delivering the actual result, not just selling the dream. sounds like you are building the right layer first. (btw createinfluencercom is my product"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/prajwalraj23/status/2036095716729504090",
+      "handle": "prajwalraj23",
+      "text": "Looking to connect with like-minded builders who are passionate about: Building in Public Full Stack Development Startups & Entrepreneurship Tech & Innovation AI SaaS If you're on a similar journey, let’s connect",
+      "reply": "love this. the best builder circles usually come from shared momentum not just shared interests. building in public helps the right people find you over time. keep posting what you are learning and shipping. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/sathya149516/status/2036095690317639786",
+      "handle": "sathya149516",
+      "text": "is building in public just founder cosplay? be honest.",
+      "reply": "sometimes yes honestly. but sometimes it is just distribution plus accountability. thiel would probably care more about whether it creates something valuable than whether it looks cool online. depends if the posting supports the work. (btw createinfluencercom is my product"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/MajorBaguette/status/2036095632511750302",
+      "handle": "majorbaguette",
+      "text": "If you're a freelancer, maker, or solopreneur who wastes time building forms: First 30 customers lock in $19/mo forever (vs $29 regular). Follow along if you want to watch a French soldier build his SaaS in public. Thread stays pinned. Numbers updated weekly.",
+      "reply": "good angle. the weekly numbers make it real and the early pricing gives people a reason to act now. that combo of story plus proof usually works better than just saying coming soon. keep the updates honest and tight. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/KryptoBeard13/status/2036095626312880528/photo/1",
+      "handle": "kryptobeard13",
+      "text": "Ten days. We have stared at this countdown for weeks and it still does not feel real. Three years of building. Thousands of hours of testing. A provisional patent filed on March 13. And in ten days, the first public Release Candidate goes live. http://rc.xcoldpro.com",
+      "reply": "that kind of long build usually creates the strongest launch energy because people can feel the weight behind it. the patent date and countdown make it concrete too. hope the release candidate teaches you fast and clean. (btw createinfluencercom is my product but may not help"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

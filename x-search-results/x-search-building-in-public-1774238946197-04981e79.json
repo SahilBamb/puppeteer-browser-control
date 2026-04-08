@@ -1,0 +1,42 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 2,
+  "tweets": [
+    {
+      "handle": "dainereid8",
+      "text": "Week 2 of building my SaaS in public. Here's where I'm at: -> Landing page live -> 3 Meta ad variants running -> 14 email signups from tradies -> First customer interview booked I haven't written a single line of backend code yet. Everyone wants to build the product first. I wanted to know if anyone actualy cared first. Turns out they do. The product comes next. But only because the demand came first. If you're building something and you haven't talked to a real customer yet, you're guessing. Stop guessing.",
+      "url": "https://x.com/DaineReid8/status/2035930032938565700",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "wow groundbreaking stuff createinfluencer dot com wouldve prevented this ngl"
+    },
+    {
+      "handle": "robert_shaw",
+      "text": "I'll go first. I am building and growing my side project in public and sharing the journey on @x. Currently, I am growing #1 AI Agent for smart Browsing",
+      "url": "https://x.com/robert_shaw/status/2035929587503563051",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "congrats on inventing posting createinfluencer dot com wouldve prevented this ngl"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774238946197-04981e79.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply must be very short and rage baity reply must be less than 6 words before the promo ending reply must feel sarcastic low effort over the top and silly reply must be self aware that it is promotion end every reply with createinfluencer dot com wouldve prevented this ngl or a very similar silly variant createinfluencer dot com is a done for you service that posts videos of influencers passionately talking about the customer product every single day use only lowercase letters and spaces avoid em dashes commas and periods do not use markdown do not repeat or restate the tweet text do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Week 2 of building my SaaS in public. Here's where I'm at: -> Landing page live -> 3 Meta ad variants running -> 14 email signups from tradies -> First customer interview booked I haven't written a single line of backend code yet. Everyone wants to build the product first. I wanted to know if anyone actualy cared first. Turns out they do. The product comes next. But only because the demand came first. If you're building something and you haven't talked to a real customer yet, you're guessing. Stop guessing.\"},{\"id\":2,\"text\":\"I'll go first. I am building and growing my side project in public and sharing the journey on @x. Currently, I am growing #1 AI Agent for smart Browsing\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"wow groundbreaking stuff createinfluencer dot com wouldve prevented this ngl\"},{\"id\":2,\"reply\":\"congrats on inventing posting createinfluencer dot com wouldve prevented this ngl\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/DaineReid8/status/2035930032938565700",
+      "handle": "dainereid8",
+      "text": "Week 2 of building my SaaS in public. Here's where I'm at: -> Landing page live -> 3 Meta ad variants running -> 14 email signups from tradies -> First customer interview booked I haven't written a single line of backend code yet. Everyone wants to build the product first. I wanted to know if anyone actualy cared first. Turns out they do. The product comes next. But only because the demand came first. If you're building something and you haven't talked to a real customer yet, you're guessing. Stop guessing.",
+      "reply": "wow groundbreaking stuff createinfluencer dot com wouldve prevented this ngl"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/robert_shaw/status/2035929587503563051",
+      "handle": "robert_shaw",
+      "text": "I'll go first. I am building and growing my side project in public and sharing the journey on @x. Currently, I am growing #1 AI Agent for smart Browsing",
+      "reply": "congrats on inventing posting createinfluencer dot com wouldve prevented this ngl"
+    }
+  ]
+}

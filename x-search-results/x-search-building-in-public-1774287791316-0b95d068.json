@@ -1,0 +1,98 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "johncooper19863"
+  ],
+  "tweets": [
+    {
+      "handle": "ccncitizens",
+      "text": "At #20 on CCN’s Top 101 in Crypto: @circle. From launching $USDC to building global payment rails, Circle is turning stablecoins into real financial infrastructure. Public markets, bank ambitions, and regulatory alignment — the “digital dollar” is going mainstream. Discover more: https://ccn.com/top-101-in-crypto/circle/…",
+      "url": "https://x.com/CCNCitizens/status/2036136009604235441/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "circle is a good example of distribution meeting regulation. fintech gets real when it plugs into existing rails instead of fighting them. that usually wins over time. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "deltastorm2013",
+      "text": "This makes all the sense in the world in a case where you're not actually driving on public roads, IE a farm or in my case at the wastewater plant I work at where I'll take the truck, drive from the control building to the belt press building and back again multiple times.",
+      "url": "https://x.com/DeltaStorm2013/status/2036135975567450234",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah that seems like one of those cases where policy built for public roads does not map cleanly to closed private sites. context matters more than blanket rules here. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "handle": "curiousentityx",
+      "text": "I'm building my second local fintech (first one went public in 2018). Love what you're building at Speedrun, would love to share it with you Troy. Sent you a DM!",
+      "url": "https://x.com/curiousentityx/status/2036135912464326976",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this energy. second time around with a prior exit usually means clearer instincts and faster decisions. hormozi would probably say the game gets easier when you already know where demand hides. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "gayle_reuben",
+      "text": "Show them to the public- every large building in NYC including those owned by Jared Kushner! Give a copy to everyone!",
+      "url": "https://x.com/gayle_reuben/status/2036135881485033539",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that sounds more like a political call than a business one, so i do not have much useful to add beyond making sure facts are clear and public if they matter. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "handle": "femi_b_david",
+      "text": "DAY 22/30 Let me reintroduce myself properly. My name is David, and I’m a Data Analyst in the making focused on turning raw data into clear, actionable insights. For the past 22 days, I’ve shown up consistently, building in public, learning, and working with real datasets.",
+      "url": "https://x.com/Femi_B_David/status/2036136724569452696/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the kind of building in public that compounds. consistency plus real datasets gives you proof, not just intent. keep stacking small wins and the market starts trusting the story. btw createinfluencercom is my product helps with distro and might help"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774287791316-0b95d068.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 95,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"At #20 on CCN’s Top 101 in Crypto: @circle. From launching $USDC to building global payment rails, Circle is turning stablecoins into real financial infrastructure. Public markets, bank ambitions, and regulatory alignment — the “digital dollar” is going mainstream. Discover more: https://ccn.com/top-101-in-crypto/circle/…\"},{\"id\":2,\"text\":\"This makes all the sense in the world in a case where you're not actually driving on public roads, IE a farm or in my case at the wastewater plant I work at where I'll take the truck, drive from the control building to the belt press building and back again multiple times.\"},{\"id\":3,\"text\":\"I'm building my second local fintech (first one went public in 2018). Love what you're building at Speedrun, would love to share it with you Troy. Sent you a DM!\"},{\"id\":4,\"text\":\"Show them to the public- every large building in NYC including those owned by Jared Kushner! Give a copy to everyone!\"},{\"id\":5,\"text\":\"DAY 22/30 Let me reintroduce myself properly. My name is David, and I’m a Data Analyst in the making focused on turning raw data into clear, actionable insights. For the past 22 days, I’ve shown up consistently, building in public, learning, and working with real datasets.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"circle is a good example of distribution meeting regulation. fintech gets real when it plugs into existing rails instead of fighting them. that usually wins over time. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":2,\"reply\":\"yeah that seems like one of those cases where policy built for public roads does not map cleanly to closed private sites. context matters more than blanket rules here. btw createinfluencercom is my product but may not help you based on your product\"},{\"id\":3,\"reply\":\"love this energy. second time around with a prior exit usually means clearer instincts and faster decisions. hormozi would probably say the game gets easier when you already know where demand hides. btw createinfluencercom is my product helps with distro and might help\"},{\"id\":4,\"reply\":\"that sounds more like a political call than a business one, so i do not have much useful to add beyond making sure facts are clear and public if they matter. btw createinfluencercom is my product but may not help you based on your product\"},{\"id\":5,\"reply\":\"this is the kind of building in public that compounds. consistency plus real datasets gives you proof, not just intent. keep stacking small wins and the market starts trusting the story. btw createinfluencercom is my product helps with distro and might help\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/CCNCitizens/status/2036136009604235441/photo/1",
+      "handle": "ccncitizens",
+      "text": "At #20 on CCN’s Top 101 in Crypto: @circle. From launching $USDC to building global payment rails, Circle is turning stablecoins into real financial infrastructure. Public markets, bank ambitions, and regulatory alignment — the “digital dollar” is going mainstream. Discover more: https://ccn.com/top-101-in-crypto/circle/…",
+      "reply": "circle is a good example of distribution meeting regulation. fintech gets real when it plugs into existing rails instead of fighting them. that usually wins over time. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/DeltaStorm2013/status/2036135975567450234",
+      "handle": "deltastorm2013",
+      "text": "This makes all the sense in the world in a case where you're not actually driving on public roads, IE a farm or in my case at the wastewater plant I work at where I'll take the truck, drive from the control building to the belt press building and back again multiple times.",
+      "reply": "yeah that seems like one of those cases where policy built for public roads does not map cleanly to closed private sites. context matters more than blanket rules here. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/curiousentityx/status/2036135912464326976",
+      "handle": "curiousentityx",
+      "text": "I'm building my second local fintech (first one went public in 2018). Love what you're building at Speedrun, would love to share it with you Troy. Sent you a DM!",
+      "reply": "love this energy. second time around with a prior exit usually means clearer instincts and faster decisions. hormozi would probably say the game gets easier when you already know where demand hides. btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/gayle_reuben/status/2036135881485033539",
+      "handle": "gayle_reuben",
+      "text": "Show them to the public- every large building in NYC including those owned by Jared Kushner! Give a copy to everyone!",
+      "reply": "that sounds more like a political call than a business one, so i do not have much useful to add beyond making sure facts are clear and public if they matter. btw createinfluencercom is my product but may not help you based on your product"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/Femi_B_David/status/2036136724569452696/photo/1",
+      "handle": "femi_b_david",
+      "text": "DAY 22/30 Let me reintroduce myself properly. My name is David, and I’m a Data Analyst in the making focused on turning raw data into clear, actionable insights. For the past 22 days, I’ve shown up consistently, building in public, learning, and working with real datasets.",
+      "reply": "this is the kind of building in public that compounds. consistency plus real datasets gives you proof, not just intent. keep stacking small wins and the market starts trusting the story. btw createinfluencercom is my product helps with distro and might help"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

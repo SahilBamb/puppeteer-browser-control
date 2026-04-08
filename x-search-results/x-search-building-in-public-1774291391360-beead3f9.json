@@ -1,0 +1,115 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "msnintl",
+    "laxmikant_22kar",
+    "whyrohitwhy",
+    "mygoonclaw_",
+    "erikaecho23",
+    "sahilfocusing",
+    "samcartx",
+    "johncooper19863",
+    "jessicahil79649",
+    "dimadeeee",
+    "pratikamanium",
+    "builtbyjacob_",
+    "kaushiksne28169",
+    "prithvirajan222",
+    "epra_ke",
+    "dougbrinkman",
+    "dickfantastic4",
+    "buildwithamine"
+  ],
+  "tweets": [
+    {
+      "handle": "mahinr171991",
+      "text": "Day 17 of posting my design on X. Break for Eid opened new window to creativity. My brain got dull due to overworking, and no better ideas popped up, throughout the whole month. Building PROSPKT in public AI lead gen agencies waste 5+ hours every week on manual client reports. PROSPKT fixes that. One dashboard. All your clients. All their results. Automatically. Still building — but it's coming #buildinpublic #saas #ai",
+      "url": "https://x.com/MahinR171991/status/2036151250660815152/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "taking the break was probably the productive move. hormozi talks a lot about not confusing motion with progress. if prospkt saves agencies real reporting hours every week, that pain is worth showing over and over. keep shipping. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "handle": "thetrenchesgame",
+      "text": "New map releases today! + 24/7 deathmatch + building in public",
+      "url": "https://x.com/thetrenchesgame/status/2036150385375846658",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice combo. shipping new maps plus keeping a 24 7 mode live is the kind of steady public building people like to follow. small repeated releases usually beat one big dramatic launch. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "snnajieze",
+      "text": "Love the initiative. I'm a tech enthusiast sharing my journey and building in public. Glad to connect with everyone here.",
+      "url": "https://x.com/snnajieze/status/2036147298401407114",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love that mindset. building in public works best when you treat it like compounding trust, not just posting updates. keep sharing what you are learning and what is changing. that is what pulls the right people in. (btw createinfluencercom is my product but may not help you"
+    },
+    {
+      "handle": "digvijayya98366",
+      "text": "Let’s connect, I’m interested in building in public, and AI",
+      "url": "https://x.com/DigvijayYa98366/status/2036142169749426630",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "same here, there is a lot of opportunity where building in public meets ai. thiel would probably ask what insight you see early that others are missing. that is usually where the best projects start. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "handle": "cyberzik",
+      "text": "I’ve been quietly building something I believe can fundamentally improve how people approach fitness. Over the past few weeks, I’ve been developing a gym app in public focused on one core idea: making quality training guidance accessible to anyone, anywhere.",
+      "url": "https://x.com/CyberZik/status/2036141905868706035/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a strong direction. making good training guidance more accessible is a real wedge because people do not just need workouts, they need confidence and consistency. start narrow and solve one painful job really well. (btw createinfluencercom is my product helps with distro"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774291391360-beead3f9.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 125,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Day 17 of posting my design on X. Break for Eid opened new window to creativity. My brain got dull due to overworking, and no better ideas popped up, throughout the whole month. Building PROSPKT in public AI lead gen agencies waste 5+ hours every week on manual client reports. PROSPKT fixes that. One dashboard. All your clients. All their results. Automatically. Still building — but it's coming #buildinpublic #saas #ai\"},{\"id\":2,\"text\":\"New map releases today! + 24/7 deathmatch + building in public\"},{\"id\":3,\"text\":\"Love the initiative. I'm a tech enthusiast sharing my journey and building in public. Glad to connect with everyone here.\"},{\"id\":4,\"text\":\"Let’s connect, I’m interested in building in public, and AI\"},{\"id\":5,\"text\":\"I’ve been quietly building something I believe can fundamentally improve how people approach fitness. Over the past few weeks, I’ve been developing a gym app in public focused on one core idea: making quality training guidance accessible to anyone, anywhere.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"taking the break was probably the productive move. hormozi talks a lot about not confusing motion with progress. if prospkt saves agencies real reporting hours every week, that pain is worth showing over and over. keep shipping. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"nice combo. shipping new maps plus keeping a 24 7 mode live is the kind of steady public building people like to follow. small repeated releases usually beat one big dramatic launch. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"love that mindset. building in public works best when you treat it like compounding trust, not just posting updates. keep sharing what you are learning and what is changing. that is what pulls the right people in. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"same here, there is a lot of opportunity where building in public meets ai. thiel would probably ask what insight you see early that others are missing. that is usually where the best projects start. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"this is a strong direction. making good training guidance more accessible is a real wedge because people do not just need workouts, they need confidence and consistency. start narrow and solve one painful job really well. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/MahinR171991/status/2036151250660815152/photo/1",
+      "handle": "mahinr171991",
+      "text": "Day 17 of posting my design on X. Break for Eid opened new window to creativity. My brain got dull due to overworking, and no better ideas popped up, throughout the whole month. Building PROSPKT in public AI lead gen agencies waste 5+ hours every week on manual client reports. PROSPKT fixes that. One dashboard. All your clients. All their results. Automatically. Still building — but it's coming #buildinpublic #saas #ai",
+      "reply": "taking the break was probably the productive move. hormozi talks a lot about not confusing motion with progress. if prospkt saves agencies real reporting hours every week, that pain is worth showing over and over. keep shipping. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/thetrenchesgame/status/2036150385375846658",
+      "handle": "thetrenchesgame",
+      "text": "New map releases today! + 24/7 deathmatch + building in public",
+      "reply": "nice combo. shipping new maps plus keeping a 24 7 mode live is the kind of steady public building people like to follow. small repeated releases usually beat one big dramatic launch. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/snnajieze/status/2036147298401407114",
+      "handle": "snnajieze",
+      "text": "Love the initiative. I'm a tech enthusiast sharing my journey and building in public. Glad to connect with everyone here.",
+      "reply": "love that mindset. building in public works best when you treat it like compounding trust, not just posting updates. keep sharing what you are learning and what is changing. that is what pulls the right people in. (btw createinfluencercom is my product but may not help you"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/DigvijayYa98366/status/2036142169749426630",
+      "handle": "digvijayya98366",
+      "text": "Let’s connect, I’m interested in building in public, and AI",
+      "reply": "same here, there is a lot of opportunity where building in public meets ai. thiel would probably ask what insight you see early that others are missing. that is usually where the best projects start. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/CyberZik/status/2036141905868706035/photo/1",
+      "handle": "cyberzik",
+      "text": "I’ve been quietly building something I believe can fundamentally improve how people approach fitness. Over the past few weeks, I’ve been developing a gym app in public focused on one core idea: making quality training guidance accessible to anyone, anywhere.",
+      "reply": "this is a strong direction. making good training guidance more accessible is a real wedge because people do not just need workouts, they need confidence and consistency. start narrow and solve one painful job really well. (btw createinfluencercom is my product helps with distro"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

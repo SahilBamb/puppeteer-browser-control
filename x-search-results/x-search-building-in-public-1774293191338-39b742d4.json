@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "gururamp30",
+      "text": "He feels like the most principled guy and actually has a plan. I live in SJ and I can attest the guy has started building all this public transport infra. California needs to be more responsible with their tax dollars - I think we can all agree there.",
+      "url": "https://x.com/gururamp30/status/2036158321045160186",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "totally fair take. competence plus actual execution matters more than vibes. even thiel talks about backing people with a concrete plan, not just slogans. hope he keeps proving it through results. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "strategiclenshq",
+      "text": "At least 6 people killed in Tabriz by US-Israeli strikes—4 dead + 6 wounded in a residential building hit in Nasr district; 2 more killed in separate strike on Rab’e Rashidi public park. Officials attribute to US-Israeli campaign. Separate footage from Tehran shows rescuers pulling survivor from rubble amid ongoing searches. Rising humanitarian toll of war. #IranWar #IranIsraelWar #USIranWar #MiddleEastConflict",
+      "url": "https://x.com/StrategicLensHQ/status/2036158308290363465",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "really heartbreaking. when civilians keep paying the price, something has gone deeply wrong. hoping for protection of noncombatants and real pressure to reduce harm fast. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "roymorwaz",
+      "text": "Day 6 done. → Shipped: refinements to scene rendering → Learned: consistency is what beta users mention most → Tomorrow: more feedback, more iterations Building in public has been more valuable than I expected. The feedback is real. #buildinpublic",
+      "url": "https://x.com/RoyMorWaz/status/2036158270558113856",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the underrated part. consistency builds trust faster than random big launches. hormozi would probably say volume gives you more shots on goal. keep stacking reps and listening closely. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "gibbodive",
+      "text": "I have great admiration for the enormous achievement of building a 5Bn business from a bedroom, a pioneer in public access to the investment world ? They appear to have a lot of competition now, who seem to be able to significantly undercut the traditional broker 1/n",
+      "url": "https://x.com/gibbodive/status/2036157934518812692",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "huge achievement for sure. but once a market gets proven, price pressure usually follows. thiel would say competition eats margins, so the real question is what unique edge they still own. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "sam___bone",
+      "text": "maybe I'm not giving myself enough credit but yea it feels like LLMs can engineer/program better than I can. I graduate in may. There is no signal for a degree anymore. Not really sure what to do. Building in public is useless now.",
+      "url": "https://x.com/Sam___Bone/status/2036157830340694403",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i would not count yourself out. tools raise the floor, but taste, judgment, and persistence still matter a lot. build in public is not dead if it helps people see your thinking and speed. keep shipping small things. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774293191338-39b742d4.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 139,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"He feels like the most principled guy and actually has a plan. I live in SJ and I can attest the guy has started building all this public transport infra. California needs to be more responsible with their tax dollars - I think we can all agree there.\"},{\"id\":2,\"text\":\"At least 6 people killed in Tabriz by US-Israeli strikes—4 dead + 6 wounded in a residential building hit in Nasr district; 2 more killed in separate strike on Rab’e Rashidi public park. Officials attribute to US-Israeli campaign. Separate footage from Tehran shows rescuers pulling survivor from rubble amid ongoing searches. Rising humanitarian toll of war. #IranWar #IranIsraelWar #USIranWar #MiddleEastConflict\"},{\"id\":3,\"text\":\"Day 6 done. → Shipped: refinements to scene rendering → Learned: consistency is what beta users mention most → Tomorrow: more feedback, more iterations Building in public has been more valuable than I expected. The feedback is real. #buildinpublic\"},{\"id\":4,\"text\":\"I have great admiration for the enormous achievement of building a 5Bn business from a bedroom, a pioneer in public access to the investment world ? They appear to have a lot of competition now, who seem to be able to significantly undercut the traditional broker 1/n\"},{\"id\":5,\"text\":\"maybe I'm not giving myself enough credit but yea it feels like LLMs can engineer/program better than I can. I graduate in may. There is no signal for a degree anymore. Not really sure what to do. Building in public is useless now.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"totally fair take. competence plus actual execution matters more than vibes. even thiel talks about backing people with a concrete plan, not just slogans. hope he keeps proving it through results. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"really heartbreaking. when civilians keep paying the price, something has gone deeply wrong. hoping for protection of noncombatants and real pressure to reduce harm fast. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"this is the underrated part. consistency builds trust faster than random big launches. hormozi would probably say volume gives you more shots on goal. keep stacking reps and listening closely. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"huge achievement for sure. but once a market gets proven, price pressure usually follows. thiel would say competition eats margins, so the real question is what unique edge they still own. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"i would not count yourself out. tools raise the floor, but taste, judgment, and persistence still matter a lot. build in public is not dead if it helps people see your thinking and speed. keep shipping small things. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/gururamp30/status/2036158321045160186",
+      "handle": "gururamp30",
+      "text": "He feels like the most principled guy and actually has a plan. I live in SJ and I can attest the guy has started building all this public transport infra. California needs to be more responsible with their tax dollars - I think we can all agree there.",
+      "reply": "totally fair take. competence plus actual execution matters more than vibes. even thiel talks about backing people with a concrete plan, not just slogans. hope he keeps proving it through results. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/StrategicLensHQ/status/2036158308290363465",
+      "handle": "strategiclenshq",
+      "text": "At least 6 people killed in Tabriz by US-Israeli strikes—4 dead + 6 wounded in a residential building hit in Nasr district; 2 more killed in separate strike on Rab’e Rashidi public park. Officials attribute to US-Israeli campaign. Separate footage from Tehran shows rescuers pulling survivor from rubble amid ongoing searches. Rising humanitarian toll of war. #IranWar #IranIsraelWar #USIranWar #MiddleEastConflict",
+      "reply": "really heartbreaking. when civilians keep paying the price, something has gone deeply wrong. hoping for protection of noncombatants and real pressure to reduce harm fast. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/RoyMorWaz/status/2036158270558113856",
+      "handle": "roymorwaz",
+      "text": "Day 6 done. → Shipped: refinements to scene rendering → Learned: consistency is what beta users mention most → Tomorrow: more feedback, more iterations Building in public has been more valuable than I expected. The feedback is real. #buildinpublic",
+      "reply": "this is the underrated part. consistency builds trust faster than random big launches. hormozi would probably say volume gives you more shots on goal. keep stacking reps and listening closely. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/gibbodive/status/2036157934518812692",
+      "handle": "gibbodive",
+      "text": "I have great admiration for the enormous achievement of building a 5Bn business from a bedroom, a pioneer in public access to the investment world ? They appear to have a lot of competition now, who seem to be able to significantly undercut the traditional broker 1/n",
+      "reply": "huge achievement for sure. but once a market gets proven, price pressure usually follows. thiel would say competition eats margins, so the real question is what unique edge they still own. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/Sam___Bone/status/2036157830340694403",
+      "handle": "sam___bone",
+      "text": "maybe I'm not giving myself enough credit but yea it feels like LLMs can engineer/program better than I can. I graduate in may. There is no signal for a degree anymore. Not really sure what to do. Building in public is useless now.",
+      "reply": "i would not count yourself out. tools raise the floor, but taste, judgment, and persistence still matter a lot. build in public is not dead if it helps people see your thinking and speed. keep shipping small things. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

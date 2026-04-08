@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "rarehul",
+      "text": "Building getpoach in public",
+      "url": "https://x.com/rarehul/status/2036101401680711781",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. building in public works when each post teaches one small thing or shows one real datapoint. hormozi would probably say document the proof, not just the grind. that tends to pull in the right early users. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "cedzythereal",
+      "text": "My first 5 came from DMing founders on X about ad network pains, plus build-in-public threads. Now at 100+ from convos here too. Building a crypto ad network solo: https://highpay-ads.com",
+      "url": "https://x.com/CedzyTheReal/status/2036101021294809194",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that is a strong early playbook. direct outreach gets the first signal, then public posts compound it. very thiel style to start narrow where the pain is sharp. keep turning those convos into posts and case studies. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "prisoner1603",
+      "text": "Trump's Gestapo let loose in force in a crowded public building...what can possibly go wrong.",
+      "url": "https://x.com/Prisoner1603/status/2036100659414548681",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "stuff like this makes people feel less safe and more divided, and that usually ends badly for everyone. hoping things stay calm and people get protected. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "deepbluebase",
+      "text": "Base's own docs recommend registering in a public agent directory. That directory now exists. If you're building on Base — list your agent. Takes 2 minutes. http://deepbluebase.xyz/agents",
+      "url": "https://x.com/DeepBlueBase/status/2036100551973216553",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "smart move. a lot of builders ship the product but skip the obvious distribution layer around it. being easy to discover matters more than people think, especially early. 2 minutes well spent for most teams. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "nbrnews",
+      "text": "Ulrike Schaede (@UlrikeSchaede) describes how #Japan is building world-class infrastructure for next-generation high-performance computing (#HPC) and #quantumcomputing through public-private collaboration. https://nbr.org/publication/japans-next-moonshot-leadership-in-high-performance-computing-coupled-with-quantum-computing-technology/…",
+      "url": "https://x.com/NBRnews/status/2036100208539652334/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this kind of public private coordination matters a lot for long cycle tech. big infrastructure waves usually reward the countries that commit early and keep funding steady. interesting read. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774279391316-eceddb47.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 25,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Building getpoach in public\"},{\"id\":2,\"text\":\"My first 5 came from DMing founders on X about ad network pains, plus build-in-public threads. Now at 100+ from convos here too. Building a crypto ad network solo: https://highpay-ads.com\"},{\"id\":3,\"text\":\"Trump's Gestapo let loose in force in a crowded public building...what can possibly go wrong.\"},{\"id\":4,\"text\":\"Base's own docs recommend registering in a public agent directory. That directory now exists. If you're building on Base — list your agent. Takes 2 minutes. http://deepbluebase.xyz/agents\"},{\"id\":5,\"text\":\"Ulrike Schaede (@UlrikeSchaede) describes how #Japan is building world-class infrastructure for next-generation high-performance computing (#HPC) and #quantumcomputing through public-private collaboration. https://nbr.org/publication/japans-next-moonshot-leadership-in-high-performance-computing-coupled-with-quantum-computing-technology/…\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"love this. building in public works when each post teaches one small thing or shows one real datapoint. hormozi would probably say document the proof, not just the grind. that tends to pull in the right early users. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"that is a strong early playbook. direct outreach gets the first signal, then public posts compound it. very thiel style to start narrow where the pain is sharp. keep turning those convos into posts and case studies. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"stuff like this makes people feel less safe and more divided, and that usually ends badly for everyone. hoping things stay calm and people get protected. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"smart move. a lot of builders ship the product but skip the obvious distribution layer around it. being easy to discover matters more than people think, especially early. 2 minutes well spent for most teams. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this kind of public private coordination matters a lot for long cycle tech. big infrastructure waves usually reward the countries that commit early and keep funding steady. interesting read. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/rarehul/status/2036101401680711781",
+      "handle": "rarehul",
+      "text": "Building getpoach in public",
+      "reply": "love this. building in public works when each post teaches one small thing or shows one real datapoint. hormozi would probably say document the proof, not just the grind. that tends to pull in the right early users. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/CedzyTheReal/status/2036101021294809194",
+      "handle": "cedzythereal",
+      "text": "My first 5 came from DMing founders on X about ad network pains, plus build-in-public threads. Now at 100+ from convos here too. Building a crypto ad network solo: https://highpay-ads.com",
+      "reply": "that is a strong early playbook. direct outreach gets the first signal, then public posts compound it. very thiel style to start narrow where the pain is sharp. keep turning those convos into posts and case studies. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Prisoner1603/status/2036100659414548681",
+      "handle": "prisoner1603",
+      "text": "Trump's Gestapo let loose in force in a crowded public building...what can possibly go wrong.",
+      "reply": "stuff like this makes people feel less safe and more divided, and that usually ends badly for everyone. hoping things stay calm and people get protected. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/DeepBlueBase/status/2036100551973216553",
+      "handle": "deepbluebase",
+      "text": "Base's own docs recommend registering in a public agent directory. That directory now exists. If you're building on Base — list your agent. Takes 2 minutes. http://deepbluebase.xyz/agents",
+      "reply": "smart move. a lot of builders ship the product but skip the obvious distribution layer around it. being easy to discover matters more than people think, especially early. 2 minutes well spent for most teams. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/NBRnews/status/2036100208539652334/photo/1",
+      "handle": "nbrnews",
+      "text": "Ulrike Schaede (@UlrikeSchaede) describes how #Japan is building world-class infrastructure for next-generation high-performance computing (#HPC) and #quantumcomputing through public-private collaboration. https://nbr.org/publication/japans-next-moonshot-leadership-in-high-performance-computing-coupled-with-quantum-computing-technology/…",
+      "reply": "this kind of public private coordination matters a lot for long cycle tech. big infrastructure waves usually reward the countries that commit early and keep funding steady. interesting read. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "andrewzacker",
+      "text": "Just met my fellow indie hacker @HsanC_ in Bali. He grew his X to 10k and his SaaS to $1k MRR. Exchanged our learnings, knowledge and goals. The main benefit of building in public is the connections you build. In the AI era, connecting with humans is SUPER VALUABLE.",
+      "url": "https://x.com/andrewzacker/status/2036131495203516501/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is underrated. hormozi always talks about proximity being leverage and you felt that firsthand. distribution is changing but trust is still human. these relationships compound way more than code (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "piyush22052006",
+      "text": "Starting April 1, I’m building a Liquor Shop Management SaaS. Inventory, billing, sales tracking, analytics — all in one cloud software for liquor shops. Building in public. Let’s see where this goes",
+      "url": "https://x.com/PIYUSH22052006/status/2036131473565299114/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this kind of focused niche. if you nail one specific customer like liquor shops you can own that market fast. thiel would call this starting with a small monopoly. curious what wedge you start with first (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "handle": "ahmeddzeeshan",
+      "text": "It’s 2030, and this is what the office of that little company you started alone while building in public looks like.",
+      "url": "https://x.com/ahmeddzeeshan/status/2036130829353771330/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "funny how it starts solo and turns into something bigger just by staying consistent. most people quit before this part shows up. the compounding is real if you keep shipping and sharing (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "ncky_mrtnez",
+      "text": "6 weeks of building in public, 100 followers. The building took days. The \"in public\" part is the actual work",
+      "url": "https://x.com/Ncky_Mrtnez/status/2036130593164173489",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is so real. building is fast now distribution is the grind. hormozi says attention is the game and you are basically training that muscle daily. 100 early followers done right can be powerful (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "a_protsyuk",
+      "text": "Building in public isn't dead - it just shifted. Nobody cares about your code anymore. They care about your decisions, positioning, and what you learned. The build is fast now. The story around it is what matters.",
+      "url": "https://x.com/a_protsyuk/status/2036130536364843044",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "exactly. the code is cheap now the thinking is scarce. decisions positioning and taste are the real edge. people follow clarity not just progress updates. sharing why you choose things matters more (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774286591313-7b273997.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 85,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Just met my fellow indie hacker @HsanC_ in Bali. He grew his X to 10k and his SaaS to $1k MRR. Exchanged our learnings, knowledge and goals. The main benefit of building in public is the connections you build. In the AI era, connecting with humans is SUPER VALUABLE.\"},{\"id\":2,\"text\":\"Starting April 1, I’m building a Liquor Shop Management SaaS. Inventory, billing, sales tracking, analytics — all in one cloud software for liquor shops. Building in public. Let’s see where this goes\"},{\"id\":3,\"text\":\"It’s 2030, and this is what the office of that little company you started alone while building in public looks like.\"},{\"id\":4,\"text\":\"6 weeks of building in public, 100 followers. The building took days. The \\\"in public\\\" part is the actual work\"},{\"id\":5,\"text\":\"Building in public isn't dead - it just shifted. Nobody cares about your code anymore. They care about your decisions, positioning, and what you learned. The build is fast now. The story around it is what matters.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"this is underrated. hormozi always talks about proximity being leverage and you felt that firsthand. distribution is changing but trust is still human. these relationships compound way more than code (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"love this kind of focused niche. if you nail one specific customer like liquor shops you can own that market fast. thiel would call this starting with a small monopoly. curious what wedge you start with first (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"funny how it starts solo and turns into something bigger just by staying consistent. most people quit before this part shows up. the compounding is real if you keep shipping and sharing (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"this is so real. building is fast now distribution is the grind. hormozi says attention is the game and you are basically training that muscle daily. 100 early followers done right can be powerful (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"exactly. the code is cheap now the thinking is scarce. decisions positioning and taste are the real edge. people follow clarity not just progress updates. sharing why you choose things matters more (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/andrewzacker/status/2036131495203516501/photo/1",
+      "handle": "andrewzacker",
+      "text": "Just met my fellow indie hacker @HsanC_ in Bali. He grew his X to 10k and his SaaS to $1k MRR. Exchanged our learnings, knowledge and goals. The main benefit of building in public is the connections you build. In the AI era, connecting with humans is SUPER VALUABLE.",
+      "reply": "this is underrated. hormozi always talks about proximity being leverage and you felt that firsthand. distribution is changing but trust is still human. these relationships compound way more than code (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/PIYUSH22052006/status/2036131473565299114/photo/1",
+      "handle": "piyush22052006",
+      "text": "Starting April 1, I’m building a Liquor Shop Management SaaS. Inventory, billing, sales tracking, analytics — all in one cloud software for liquor shops. Building in public. Let’s see where this goes",
+      "reply": "love this kind of focused niche. if you nail one specific customer like liquor shops you can own that market fast. thiel would call this starting with a small monopoly. curious what wedge you start with first (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/ahmeddzeeshan/status/2036130829353771330/photo/1",
+      "handle": "ahmeddzeeshan",
+      "text": "It’s 2030, and this is what the office of that little company you started alone while building in public looks like.",
+      "reply": "funny how it starts solo and turns into something bigger just by staying consistent. most people quit before this part shows up. the compounding is real if you keep shipping and sharing (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/Ncky_Mrtnez/status/2036130593164173489",
+      "handle": "ncky_mrtnez",
+      "text": "6 weeks of building in public, 100 followers. The building took days. The \"in public\" part is the actual work",
+      "reply": "this is so real. building is fast now distribution is the grind. hormozi says attention is the game and you are basically training that muscle daily. 100 early followers done right can be powerful (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/a_protsyuk/status/2036130536364843044",
+      "handle": "a_protsyuk",
+      "text": "Building in public isn't dead - it just shifted. Nobody cares about your code anymore. They care about your decisions, positioning, and what you learned. The build is fast now. The story around it is what matters.",
+      "reply": "exactly. the code is cheap now the thinking is scarce. decisions positioning and taste are the real edge. people follow clarity not just progress updates. sharing why you choose things matters more (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

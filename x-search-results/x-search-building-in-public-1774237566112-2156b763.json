@@ -1,0 +1,25 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=top",
+  "collectedCount": 2,
+  "tweets": [
+    {
+      "handle": "rexan_wong",
+      "text": "real Gs move in silence \"build in public\" doesn't exist i've grown to 23K followers on X in a year mostly thru \"documenting my journey\" building & growing apps as a high school student here's what i can confidently say: there's no such thing as actual \"build in public\" most of my best posts that drove engagement & followers were W POSTS - posts about specific results i got eg. just hit X amount of users / just built & launched this app / got flown out by a company (insert aesthetic business class pic) that's why when you open this app you see 16 y/o making $100K/mo, college dropouts who got into YC, middle schoolers finding cures for cancer, etc people like seeing cool stuff way more than they like seeing the journey because cool results don't just deliver value - they deliver inspiration for you to do the same i think building in public is actually dangerous for your business if you start yapping too much if you share your distribution strategy or any internal systems that work, you paint a target on your back this is something most founders don't realize until it's too late when you build in public or talk openly about your GTM, or speak too early about your systems... you basically give away your entire playbook for free someone smarter will copy you someone with more money will outbuild you someone with better distribution will beat you to market your edge evaporates before you even capitalize on it the smartest move? make knowledge & speed your moat share results, not roadmaps. share wins, not strategies. share lessons AFTER you've moved on, not while you're executing most of your posts should be value-driven or result posts - not play-by-play documentation of what's working right now talk about WHAT happened, not HOW you're gonna do it next celebrate publicly, strategize privately your competitors are watching - give them inspiration, not instructions this only really applies if u have more than 500 followers and have gotten real motion on X at least once before btw",
+      "url": "https://x.com/rexan_wong/status/1995357041909748113/photo/1",
+      "replyStatus": "pending",
+      "replyError": null
+    },
+    {
+      "handle": "zarazhangrui",
+      "text": "In the last 9 months my X followers grew from 2k to 50k and I met so many cool people here Learning in public & building in public is fun",
+      "url": "https://x.com/zarazhangrui/status/2032140499814088731/photo/1",
+      "replyStatus": "pending",
+      "replyError": null
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774237566112-2156b763.json",
+  "chatgptPrompt": null,
+  "chatgptRawResponse": null,
+  "generatedReplies": []
+}

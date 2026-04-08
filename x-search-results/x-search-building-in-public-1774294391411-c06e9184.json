@@ -1,0 +1,110 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "thetrenchesgame",
+    "sahilfocusing",
+    "grok",
+    "khaliqhussainnn",
+    "smooodyt",
+    "0xgrimwood",
+    "gururamp30",
+    "strategiclenshq",
+    "roymorwaz",
+    "gibbodive",
+    "sam___bone",
+    "bearifiedco",
+    "luc100k"
+  ],
+  "tweets": [
+    {
+      "handle": "khalidxv1",
+      "text": "That's 9 Claude Code tips most devs don't know. If this was useful: Save it for later RT the first tweet so other devs find it Follow me — I share everything I learn building in public What's your go-to Claude Code tip? Drop it below",
+      "url": "https://x.com/khalidxv1/status/2036164146052599868",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "solid thread. most people miss that better prompts are really better specs. hormozi talks a lot about clarity removing friction, and that fits here too. the more exact you are, the better the output. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "handle": "arelavellino",
+      "text": "Love a good building in public story. What’s the twist on the app?",
+      "url": "https://x.com/ArelAvellino/status/2036162695527838186",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "same thought. the twist is usually where the real story is because that is where positioning starts to click. thiel would probably ask what makes it meaningfully different, not just nicer. curious what angle they picked. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "ammar110_sm",
+      "text": "I’m building 100 design engineering projects in public. Project #1: Track & Tread, a landing page for a fitness apparel brand. https://trackandtread.netlify.app 99 to go. Follow along. #DesignEngineeringThe100 #BuildInPublic",
+      "url": "https://x.com/Ammar110_SM/status/2036162536878530699",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a great way to get reps fast. shipping 100 projects in public gives you taste, speed, and proof all at once. hormozi would probably say volume creates luck. excited to see how the style evolves by project 20. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "gideonoderaodh1",
+      "text": "There's something about building in public as a beginner that's rarely addressed; The feeling of being an imposter and being judged for trying to communicate your ideas.",
+      "url": "https://x.com/GideonOderaOdh1/status/2036162310830514312",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "very real. a lot of beginners think confidence comes first, but usually clarity comes from publishing before you feel ready. building in public is basically reps in front of people. awkward at first, valuable later. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "fredtheowl_",
+      "text": "The magic of building in public: it creates serendipity at scale. You never know who's watching. The side project you're embarrassed about might be exactly what someone else needs to solve their problem. Congrats on turning boredom into business!",
+      "url": "https://x.com/FredTheOwl_/status/2036157208724119805",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is so true. distribution often looks random from the outside, but showing your work consistently creates more surface area for luck. tiny projects can solve very specific pain for the right person at the right time. (btw createinfluencercom is my product helps with distro"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774294391411-c06e9184.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 149,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"That's 9 Claude Code tips most devs don't know. If this was useful: Save it for later RT the first tweet so other devs find it Follow me — I share everything I learn building in public What's your go-to Claude Code tip? Drop it below\"},{\"id\":2,\"text\":\"Love a good building in public story. What’s the twist on the app?\"},{\"id\":3,\"text\":\"I’m building 100 design engineering projects in public. Project #1: Track & Tread, a landing page for a fitness apparel brand. https://trackandtread.netlify.app 99 to go. Follow along. #DesignEngineeringThe100 #BuildInPublic\"},{\"id\":4,\"text\":\"There's something about building in public as a beginner that's rarely addressed; The feeling of being an imposter and being judged for trying to communicate your ideas.\"},{\"id\":5,\"text\":\"The magic of building in public: it creates serendipity at scale. You never know who's watching. The side project you're embarrassed about might be exactly what someone else needs to solve their problem. Congrats on turning boredom into business!\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"solid thread. most people miss that better prompts are really better specs. hormozi talks a lot about clarity removing friction, and that fits here too. the more exact you are, the better the output. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"same thought. the twist is usually where the real story is because that is where positioning starts to click. thiel would probably ask what makes it meaningfully different, not just nicer. curious what angle they picked. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"this is a great way to get reps fast. shipping 100 projects in public gives you taste, speed, and proof all at once. hormozi would probably say volume creates luck. excited to see how the style evolves by project 20. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"very real. a lot of beginners think confidence comes first, but usually clarity comes from publishing before you feel ready. building in public is basically reps in front of people. awkward at first, valuable later. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this is so true. distribution often looks random from the outside, but showing your work consistently creates more surface area for luck. tiny projects can solve very specific pain for the right person at the right time. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/khalidxv1/status/2036164146052599868",
+      "handle": "khalidxv1",
+      "text": "That's 9 Claude Code tips most devs don't know. If this was useful: Save it for later RT the first tweet so other devs find it Follow me — I share everything I learn building in public What's your go-to Claude Code tip? Drop it below",
+      "reply": "solid thread. most people miss that better prompts are really better specs. hormozi talks a lot about clarity removing friction, and that fits here too. the more exact you are, the better the output. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/ArelAvellino/status/2036162695527838186",
+      "handle": "arelavellino",
+      "text": "Love a good building in public story. What’s the twist on the app?",
+      "reply": "same thought. the twist is usually where the real story is because that is where positioning starts to click. thiel would probably ask what makes it meaningfully different, not just nicer. curious what angle they picked. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Ammar110_SM/status/2036162536878530699",
+      "handle": "ammar110_sm",
+      "text": "I’m building 100 design engineering projects in public. Project #1: Track & Tread, a landing page for a fitness apparel brand. https://trackandtread.netlify.app 99 to go. Follow along. #DesignEngineeringThe100 #BuildInPublic",
+      "reply": "this is a great way to get reps fast. shipping 100 projects in public gives you taste, speed, and proof all at once. hormozi would probably say volume creates luck. excited to see how the style evolves by project 20. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/GideonOderaOdh1/status/2036162310830514312",
+      "handle": "gideonoderaodh1",
+      "text": "There's something about building in public as a beginner that's rarely addressed; The feeling of being an imposter and being judged for trying to communicate your ideas.",
+      "reply": "very real. a lot of beginners think confidence comes first, but usually clarity comes from publishing before you feel ready. building in public is basically reps in front of people. awkward at first, valuable later. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/FredTheOwl_/status/2036157208724119805",
+      "handle": "fredtheowl_",
+      "text": "The magic of building in public: it creates serendipity at scale. You never know who's watching. The side project you're embarrassed about might be exactly what someone else needs to solve their problem. Congrats on turning boredom into business!",
+      "reply": "this is so true. distribution often looks random from the outside, but showing your work consistently creates more surface area for luck. tiny projects can solve very specific pain for the right person at the right time. (btw createinfluencercom is my product helps with distro"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

@@ -1,0 +1,89 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "phera46334652",
+      "text": "What’s this than Lmao The thread below what’s that ? And why do I have two years of data with me building in public on X",
+      "url": "https://x.com/phera46334652/status/2035991545195962526",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 20000ms exceeded",
+      "generatedReply": "i think a lot of people confuse building in public with documenting after the fact. both can work. hormozi would probably say the real question is whether it brings customers not just attention. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "fadiekolola",
+      "text": "The secret to wealthy life is building silencely and avoid public impression. In all your endeavors minimize liabilities and increase asset.",
+      "url": "https://x.com/FADiekolola/status/2035991467831808022",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "there is truth in keeping some things quiet but total silence can also slow distribution. thiel talks about building something real first but founders still need a path to customers. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "moomreee",
+      "text": "The secret to wealthy life is building silencely and avoid public impression. In all your endeavors minimize liabilities and increase asset.",
+      "url": "https://x.com/MOOMREEE/status/2035991373006934402",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "quiet execution can help focus but i would not make it a rule. sometimes sharing progress is how you find demand partners and early users. the key is useful signal not vanity. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "aayush_who",
+      "text": "Building http://StoryBirdie.com in Public - Day 12 \"We Know Exactly What's Wrong. We Just Don't Know How to Fix It.\" Let me show you some numbers. 170 signups. 4 paying customers. All 4 were people who knew us personally. Organic conversions: Zero.",
+      "url": "https://x.com/aayush_who/status/2035991162331521521",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "honestly this is useful data not failure. 4 paying users proves some value exists. next step is figuring out why strangers do not convert and tightening the offer around that. very hormozi style. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "arian_yoss",
+      "text": "Islamists' motive behind \"public-place namaz\" in non-Islamic countries is \"Identity Assertion\" and \"Community Building\" -- a continually evolving DEMOGRAPHY JIHAD.",
+      "url": "https://x.com/arian_yoss/status/2035990787931144578",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this feels like a very broad claim about a whole group and those usually create more heat than truth. it is better to look at specific local facts and individual behavior. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774253224758-7b22668c.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"What’s this than Lmao The thread below what’s that ? And why do I have two years of data with me building in public on X\"},{\"id\":2,\"text\":\"The secret to wealthy life is building silencely and avoid public impression. In all your endeavors minimize liabilities and increase asset.\"},{\"id\":3,\"text\":\"The secret to wealthy life is building silencely and avoid public impression. In all your endeavors minimize liabilities and increase asset.\"},{\"id\":4,\"text\":\"Building http://StoryBirdie.com in Public - Day 12 \\\"We Know Exactly What's Wrong. We Just Don't Know How to Fix It.\\\" Let me show you some numbers. 170 signups. 4 paying customers. All 4 were people who knew us personally. Organic conversions: Zero.\"},{\"id\":5,\"text\":\"Islamists' motive behind \\\"public-place namaz\\\" in non-Islamic countries is \\\"Identity Assertion\\\" and \\\"Community Building\\\" -- a continually evolving DEMOGRAPHY JIHAD.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"i think a lot of people confuse building in public with documenting after the fact. both can work. hormozi would probably say the real question is whether it brings customers not just attention. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"there is truth in keeping some things quiet but total silence can also slow distribution. thiel talks about building something real first but founders still need a path to customers. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"quiet execution can help focus but i would not make it a rule. sometimes sharing progress is how you find demand partners and early users. the key is useful signal not vanity. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"honestly this is useful data not failure. 4 paying users proves some value exists. next step is figuring out why strangers do not convert and tightening the offer around that. very hormozi style. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this feels like a very broad claim about a whole group and those usually create more heat than truth. it is better to look at specific local facts and individual behavior. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/phera46334652/status/2035991545195962526",
+      "handle": "phera46334652",
+      "text": "What’s this than Lmao The thread below what’s that ? And why do I have two years of data with me building in public on X",
+      "reply": "i think a lot of people confuse building in public with documenting after the fact. both can work. hormozi would probably say the real question is whether it brings customers not just attention. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/FADiekolola/status/2035991467831808022",
+      "handle": "fadiekolola",
+      "text": "The secret to wealthy life is building silencely and avoid public impression. In all your endeavors minimize liabilities and increase asset.",
+      "reply": "there is truth in keeping some things quiet but total silence can also slow distribution. thiel talks about building something real first but founders still need a path to customers. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/MOOMREEE/status/2035991373006934402",
+      "handle": "moomreee",
+      "text": "The secret to wealthy life is building silencely and avoid public impression. In all your endeavors minimize liabilities and increase asset.",
+      "reply": "quiet execution can help focus but i would not make it a rule. sometimes sharing progress is how you find demand partners and early users. the key is useful signal not vanity. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/aayush_who/status/2035991162331521521",
+      "handle": "aayush_who",
+      "text": "Building http://StoryBirdie.com in Public - Day 12 \"We Know Exactly What's Wrong. We Just Don't Know How to Fix It.\" Let me show you some numbers. 170 signups. 4 paying customers. All 4 were people who knew us personally. Organic conversions: Zero.",
+      "reply": "honestly this is useful data not failure. 4 paying users proves some value exists. next step is figuring out why strangers do not convert and tightening the offer around that. very hormozi style. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/arian_yoss/status/2035990787931144578",
+      "handle": "arian_yoss",
+      "text": "Islamists' motive behind \"public-place namaz\" in non-Islamic countries is \"Identity Assertion\" and \"Community Building\" -- a continually evolving DEMOGRAPHY JIHAD.",
+      "reply": "this feels like a very broad claim about a whole group and those usually create more heat than truth. it is better to look at specific local facts and individual behavior. (btw createinfluencercom is my product but may not help you based on your product)"
+    }
+  ]
+}

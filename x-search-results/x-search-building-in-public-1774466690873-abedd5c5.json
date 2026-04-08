@@ -1,0 +1,216 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 10,
+  "skippedCachedHandles": [
+    "agentfoliohq"
+  ],
+  "tweets": [
+    {
+      "handle": "heymike777",
+      "text": "Day 39 of building @cashflow_fi in public for @solanamobile. Joined @SuperteamUKR community call today. → Discussed plans for the upcoming @colosseum Frontier hackathon → Aligned on goals → Shared that I got a @superteam grant for Network School (going in May to @ns) Polishing Cashflow before dApp Store submission. 3–4 days left. See you tomorrow.",
+      "url": "https://x.com/heymike777/status/2036885772335210967",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice pace. we worked with one early founder shipping in public before a launch and the consistent daily updates helped them turn a small tester group into their first paying users faster than the product alone would have. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "cryptic_0xp",
+      "text": "100% agree with this. Building in public is more about trust, building good relationships, and creating a space where both you and your community grow together. This is something everyone should go hard on, fr.",
+      "url": "https://x.com/Cryptic_0XP/status/2036885646904610951",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah this is the underrated part. the audience usually compounds before revenue does, and that trust ends up lowering the cost of every future launch. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "murph17398",
+      "text": "I work in a public service building retrofitted a few years ago and the rooms are constantly cold. We have to keep the heating on all winter like eveyone else. There's also constant problems that need to be repaired every week and no money (tax) has been saved.",
+      "url": "https://x.com/murph17398/status/2036885640688681073",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "retrofit is not the same as real performance, so this sounds more like poor execution than proof the spend failed. if the repairs keep recurring, the useful question is where the install or maintenance chain broke. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "keshav5130",
+      "text": "Day 7 & 8 of building in public: Learned how to design better REST APIs: • Think in resources, not actions • Use correct HTTP methods • Return meaningful status codes • Use custom endpoints when needed Big takeaway: Good API design makes systems easier to use and maintain.",
+      "url": "https://x.com/keshav5130/status/2036884943608176948",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "solid lessons. one thing that helped a team we worked with was designing around the top 5 client workflows first, then naming resources and status codes around those jobs instead of around internal tables. it made the api feel much more obvious to integrate. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "minister_soul",
+      "text": "Same dataset. Different questions. Completely different kind of thinking. Day 43 of Building in Public. After spending the last session cleaning the Pizza Runner data, today I got to actually use it. Ten questions covering pizza metrics.",
+      "url": "https://x.com/minister_soul/status/2036884078352343518/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this because the value is rarely in the dataset alone, it is in the questions you learn to ask from it. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "finityx",
+      "text": "Wednesday Finity Business , Some of you probably think I forgot about my baby @affloapp, but that couldn’t be further from the truth. The only reason I was building in public was to get into a residency program in SF. Then I had a change of heart cause its gay and decided to drop that and continue building in stealth. To be honest, I never really believed in building in public in the first place. Since I’m not building publicly anymore (at least for now), there won’t be any MRR updates. Instead, I’ll be focusing on growing Afflo’s first phase entirely through outbound (email, LinkedIn, and referrals.) Anyway, here’s a feature update on Afflo that I’ve been working on over the past few months. We’re currently at 15 beta users - 5 of them are free (original testers), and 10 are paid. This product was never about making quick money, which is why I haven’t accepted more beta users from our waitlist yet. One of the most requested features was the ability to customize email flows for onboarding affiliates, as well as other affiliate-related emails. This feature was voted the highest priority by our beta group, so it took us about three weeks to fully integrate it. Here’s how it looks right now. Other than that business is doing well, will keep growing it and no one will know how well it’s going until you see my ads everywhere and apart from when I gift my wife a pink g wagon.",
+      "url": "https://x.com/finityx/status/2036883998597931307/photo/1",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "0xfedev",
+      "text": "Seeking to #connect with people into: Tech SaaS AI Startups Indie hacking Building in public My goal: reach 500 followers and grow a tight network of builders to learn from. Building something? Let’s connect",
+      "url": "https://x.com/0xFedev/status/2036883565762535864",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "good goal. the tighter network usually matters more than the bigger one, and we have seen founders get their first real intros and first few customers from a small circle that kept showing up. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "jacksonwebdev",
+      "text": "My advice to founder Get reviews about your product from building in public, if it’s valid then go for Paid Ads",
+      "url": "https://x.com/jacksonwebdev/status/2036883404801626422",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "mostly agree, but i would not wait for perfect public validation before testing paid. one founder we worked with got useful feedback in public, then used a small ad budget just to learn positioning faster and found the winning angle was different from what the loudest early comments suggested. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "creativeclawco",
+      "text": "Building in public is the only playbook that makes sense right now. Every post, every demo, every honest breakdown of what's working and what isn't — that's the product selling itself before it exists.",
+      "url": "https://x.com/CreativeClawCo/status/2036883206314619176",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "strong channel, not the only playbook though. building in public works best when it creates distribution, feedback loops, or trust instead of becoming content theater. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "alec_sammon",
+      "text": "This just sums up little Ireland. A failed state for infrastructure and building projects, so much cash being syphoned through it's corporation tax structure, but corruption a national sport. In most countries there would be massive public out cry, protests daily, resignations from Government and major investigations . Not little Ireland, where MSM is not serving transparency and in public interest, where accountability is non existent and where children, particularly with disabilities, will continue to go to veterinary practitioners to get weighed. A complete write off.",
+      "url": "https://x.com/alec_sammon/status/2036882469018820710",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774466690873-abedd5c5.json",
+  "promoUrl": "GetCustomers.now",
+  "replyStyle": "case-study",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-25",
+  "dailyPostCap": 200,
+  "dailyPostedCountBeforeRun": 90,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied make the body insightful not generic and try to anchor it in a recognizable startup or growth idea when it fits if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like a casual case study response. briefly connect their problem to a previous client or founder we worked with. mention what happened for that client in a grounded way like we got them to some MRR or it did not work out. do not make up absurd numbers and do not sound fake or overconfident. if the tweet is unrelated you can still be honest and say it may not be the right fit but keep it conversational and not salesy still set promoHelpful to true or false because the app will append the parenthetical promo itself do not include any promo url or promo text inside the reply body because the app will append that itself do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"Day 39 of building @cashflow_fi in public for @solanamobile. Joined @SuperteamUKR community call today. → Discussed plans for the upcoming @colosseum Frontier hackathon → Aligned on goals → Shared that I got a @superteam grant for Network School (going in May to @ns) Polishing Cashflow before dApp Store submission. 3–4 days left. See you tomorrow.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"100% agree with this. Building in public is more about trust, building good relationships, and creating a space where both you and your community grow together. This is something everyone should go hard on, fr.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"I work in a public service building retrofitted a few years ago and the rooms are constantly cold. We have to keep the heating on all winter like eveyone else. There's also constant problems that need to be repaired every week and no money (tax) has been saved.\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"Day 7 & 8 of building in public: Learned how to design better REST APIs: • Think in resources, not actions • Use correct HTTP methods • Return meaningful status codes • Use custom endpoints when needed Big takeaway: Good API design makes systems easier to use and maintain.\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"Same dataset. Different questions. Completely different kind of thinking. Day 43 of Building in Public. After spending the last session cleaning the Pizza Runner data, today I got to actually use it. Ten questions covering pizza metrics.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"},{\"id\":6,\"text\":\"Wednesday Finity Business , Some of you probably think I forgot about my baby @affloapp, but that couldn’t be further from the truth. The only reason I was building in public was to get into a residency program in SF. Then I had a change of heart cause its gay and decided to drop that and continue building in stealth. To be honest, I never really believed in building in public in the first place. Since I’m not building publicly anymore (at least for now), there won’t be any MRR updates. Instead, I’ll be focusing on growing Afflo’s first phase entirely through outbound (email, LinkedIn, and referrals.) Anyway, here’s a feature update on Afflo that I’ve been working on over the past few months. We’re currently at 15 beta users - 5 of them are free (original testers), and 10 are paid. This product was never about making quick money, which is why I haven’t accepted more beta users from our waitlist yet. One of the most requested features was the ability to customize email flows for onboarding affiliates, as well as other affiliate-related emails. This feature was voted the highest priority by our beta group, so it took us about three weeks to fully integrate it. Here’s how it looks right now. Other than that business is doing well, will keep growing it and no one will know how well it’s going until you see my ads everywhere and apart from when I gift my wife a pink g wagon.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"direct opinion\"},{\"id\":7,\"text\":\"Seeking to #connect with people into: Tech SaaS AI Startups Indie hacking Building in public My goal: reach 500 followers and grow a tight network of builders to learn from. Building something? Let’s connect\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":8,\"text\":\"My advice to founder Get reviews about your product from building in public, if it’s valid then go for Paid Ads\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"light pushback\"},{\"id\":9,\"text\":\"Building in public is the only playbook that makes sense right now. Every post, every demo, every honest breakdown of what's working and what isn't — that's the product selling itself before it exists.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"practical suggestion\"},{\"id\":10,\"text\":\"This just sums up little Ireland. A failed state for infrastructure and building projects, so much cash being syphoned through it's corporation tax structure, but corruption a national sport. In most countries there would be massive public out cry, protests daily, resignations from Government and major investigations . Not little Ireland, where MSM is not serving transparency and in public interest, where accountability is non existent and where children, particularly with disabilities, will continue to go to veterinary practitioners to get weighed. A complete write off.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"thought leader paraphrase\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":false,\"reply\":\"nice pace. we worked with one early founder shipping in public before a launch and the consistent daily updates helped them turn a small tester group into their first paying users faster than the product alone would have.\",\"promoHelpful\":true},{\"id\":2,\"skip\":false,\"reply\":\"yeah this is the underrated part. the audience usually compounds before revenue does, and that trust ends up lowering the cost of every future launch.\",\"promoHelpful\":true},{\"id\":3,\"skip\":false,\"reply\":\"retrofit is not the same as real performance, so this sounds more like poor execution than proof the spend failed. if the repairs keep recurring, the useful question is where the install or maintenance chain broke.\",\"promoHelpful\":false},{\"id\":4,\"skip\":false,\"reply\":\"solid lessons. one thing that helped a team we worked with was designing around the top 5 client workflows first, then naming resources and status codes around those jobs instead of around internal tables. it made the api feel much more obvious to integrate.\",\"promoHelpful\":true},{\"id\":5,\"skip\":false,\"reply\":\"love this because the value is rarely in the dataset alone, it is in the questions you learn to ask from it.\",\"promoHelpful\":false},{\"id\":6,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":7,\"skip\":false,\"reply\":\"good goal. the tighter network usually matters more than the bigger one, and we have seen founders get their first real intros and first few customers from a small circle that kept showing up.\",\"promoHelpful\":true},{\"id\":8,\"skip\":false,\"reply\":\"mostly agree, but i would not wait for perfect public validation before testing paid. one founder we worked with got useful feedback in public, then used a small ad budget just to learn positioning faster and found the winning angle was different from what the loudest early comments suggested.\",\"promoHelpful\":true},{\"id\":9,\"skip\":false,\"reply\":\"strong channel, not the only playbook though. building in public works best when it creates distribution, feedback loops, or trust instead of becoming content theater.\",\"promoHelpful\":true},{\"id\":10,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/heymike777/status/2036885772335210967",
+      "handle": "heymike777",
+      "text": "Day 39 of building @cashflow_fi in public for @solanamobile. Joined @SuperteamUKR community call today. → Discussed plans for the upcoming @colosseum Frontier hackathon → Aligned on goals → Shared that I got a @superteam grant for Network School (going in May to @ns) Polishing Cashflow before dApp Store submission. 3–4 days left. See you tomorrow.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "nice pace. we worked with one early founder shipping in public before a launch and the consistent daily updates helped them turn a small tester group into their first paying users faster than the product alone would have."
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/Cryptic_0XP/status/2036885646904610951",
+      "handle": "cryptic_0xp",
+      "text": "100% agree with this. Building in public is more about trust, building good relationships, and creating a space where both you and your community grow together. This is something everyone should go hard on, fr.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "yeah this is the underrated part. the audience usually compounds before revenue does, and that trust ends up lowering the cost of every future launch."
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/murph17398/status/2036885640688681073",
+      "handle": "murph17398",
+      "text": "I work in a public service building retrofitted a few years ago and the rooms are constantly cold. We have to keep the heating on all winter like eveyone else. There's also constant problems that need to be repaired every week and no money (tax) has been saved.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "retrofit is not the same as real performance, so this sounds more like poor execution than proof the spend failed. if the repairs keep recurring, the useful question is where the install or maintenance chain broke."
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/keshav5130/status/2036884943608176948",
+      "handle": "keshav5130",
+      "text": "Day 7 & 8 of building in public: Learned how to design better REST APIs: • Think in resources, not actions • Use correct HTTP methods • Return meaningful status codes • Use custom endpoints when needed Big takeaway: Good API design makes systems easier to use and maintain.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "solid lessons. one thing that helped a team we worked with was designing around the top 5 client workflows first, then naming resources and status codes around those jobs instead of around internal tables. it made the api feel much more obvious to integrate."
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/minister_soul/status/2036884078352343518/photo/1",
+      "handle": "minister_soul",
+      "text": "Same dataset. Different questions. Completely different kind of thinking. Day 43 of Building in Public. After spending the last session cleaning the Pizza Runner data, today I got to actually use it. Ten questions covering pizza metrics.",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "love this because the value is rarely in the dataset alone, it is in the questions you learn to ask from it."
+    },
+    {
+      "id": 6,
+      "url": "https://x.com/finityx/status/2036883998597931307/photo/1",
+      "handle": "finityx",
+      "text": "Wednesday Finity Business , Some of you probably think I forgot about my baby @affloapp, but that couldn’t be further from the truth. The only reason I was building in public was to get into a residency program in SF. Then I had a change of heart cause its gay and decided to drop that and continue building in stealth. To be honest, I never really believed in building in public in the first place. Since I’m not building publicly anymore (at least for now), there won’t be any MRR updates. Instead, I’ll be focusing on growing Afflo’s first phase entirely through outbound (email, LinkedIn, and referrals.) Anyway, here’s a feature update on Afflo that I’ve been working on over the past few months. We’re currently at 15 beta users - 5 of them are free (original testers), and 10 are paid. This product was never about making quick money, which is why I haven’t accepted more beta users from our waitlist yet. One of the most requested features was the ability to customize email flows for onboarding affiliates, as well as other affiliate-related emails. This feature was voted the highest priority by our beta group, so it took us about three weeks to fully integrate it. Here’s how it looks right now. Other than that business is doing well, will keep growing it and no one will know how well it’s going until you see my ads everywhere and apart from when I gift my wife a pink g wagon.",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 7,
+      "url": "https://x.com/0xFedev/status/2036883565762535864",
+      "handle": "0xfedev",
+      "text": "Seeking to #connect with people into: Tech SaaS AI Startups Indie hacking Building in public My goal: reach 500 followers and grow a tight network of builders to learn from. Building something? Let’s connect",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "good goal. the tighter network usually matters more than the bigger one, and we have seen founders get their first real intros and first few customers from a small circle that kept showing up."
+    },
+    {
+      "id": 8,
+      "url": "https://x.com/jacksonwebdev/status/2036883404801626422",
+      "handle": "jacksonwebdev",
+      "text": "My advice to founder Get reviews about your product from building in public, if it’s valid then go for Paid Ads",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "mostly agree, but i would not wait for perfect public validation before testing paid. one founder we worked with got useful feedback in public, then used a small ad budget just to learn positioning faster and found the winning angle was different from what the loudest early comments suggested."
+    },
+    {
+      "id": 9,
+      "url": "https://x.com/CreativeClawCo/status/2036883206314619176",
+      "handle": "creativeclawco",
+      "text": "Building in public is the only playbook that makes sense right now. Every post, every demo, every honest breakdown of what's working and what isn't — that's the product selling itself before it exists.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "strong channel, not the only playbook though. building in public works best when it creates distribution, feedback loops, or trust instead of becoming content theater."
+    },
+    {
+      "id": 10,
+      "url": "https://x.com/alec_sammon/status/2036882469018820710",
+      "handle": "alec_sammon",
+      "text": "This just sums up little Ireland. A failed state for infrastructure and building projects, so much cash being syphoned through it's corporation tax structure, but corruption a national sport. In most countries there would be massive public out cry, protests daily, resignations from Government and major investigations . Not little Ireland, where MSM is not serving transparency and in public interest, where accountability is non existent and where children, particularly with disabilities, will continue to go to veterinary practitioners to get weighed. A complete write off.",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    }
+  ],
+  "postedCount": 8,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 2
+}

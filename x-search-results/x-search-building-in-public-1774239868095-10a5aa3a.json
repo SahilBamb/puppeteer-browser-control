@@ -1,0 +1,44 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 2,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "lachiejames_dev",
+      "text": "building in public. SlopWeaver, desktop app, early access.",
+      "url": "https://x.com/lachiejames_dev/status/2035935307275944061",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice start desktop apps with early access can teach you a lot fast ship it to a small group and watch what they actually do not just what they say that is very hormozi coded focus on real demand first btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "handle": "molly_limu",
+      "text": "Love your sharing — it feels so real, and it’s helped me a lot. I first found you on RedNote, and I’ve been really inspired by how openly you share your journey, from learning AI from zero to building in public. Your X tips gave me the push to start my own learn-in-public journey",
+      "url": "https://x.com/Molly_limu/status/2035934929897521428",
+      "replyStatus": "failed_post",
+      "replyError": "Waiting failed: 10000ms exceeded",
+      "generatedReply": "this is really cool to read sharing honestly like that builds trust and momentum over time and that usually compounds more than people expect peter thiel would probably say clear positioning matters too so keep showing your specific angle btw createinfluencercom is my product but may not help you based on your product"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774239868095-10a5aa3a.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"building in public. SlopWeaver, desktop app, early access.\"},{\"id\":2,\"text\":\"Love your sharing — it feels so real, and it’s helped me a lot. I first found you on RedNote, and I’ve been really inspired by how openly you share your journey, from learning AI from zero to building in public. Your X tips gave me the push to start my own learn-in-public journey\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"nice start desktop apps with early access can teach you a lot fast ship it to a small group and watch what they actually do not just what they say that is very hormozi coded focus on real demand first btw createinfluencercom is my product helps with distro and might help\"},{\"id\":2,\"reply\":\"this is really cool to read sharing honestly like that builds trust and momentum over time and that usually compounds more than people expect peter thiel would probably say clear positioning matters too so keep showing your specific angle btw createinfluencercom is my product but may not help you based on your product\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/lachiejames_dev/status/2035935307275944061",
+      "handle": "lachiejames_dev",
+      "text": "building in public. SlopWeaver, desktop app, early access.",
+      "reply": "nice start desktop apps with early access can teach you a lot fast ship it to a small group and watch what they actually do not just what they say that is very hormozi coded focus on real demand first btw createinfluencercom is my product helps with distro and might help"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/Molly_limu/status/2035934929897521428",
+      "handle": "molly_limu",
+      "text": "Love your sharing — it feels so real, and it’s helped me a lot. I first found you on RedNote, and I’ve been really inspired by how openly you share your journey, from learning AI from zero to building in public. Your X tips gave me the push to start my own learn-in-public journey",
+      "reply": "this is really cool to read sharing honestly like that builds trust and momentum over time and that usually compounds more than people expect peter thiel would probably say clear positioning matters too so keep showing your specific angle btw createinfluencercom is my product but may not help you based on your product"
+    }
+  ]
+}

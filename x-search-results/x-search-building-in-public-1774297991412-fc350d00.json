@@ -1,0 +1,100 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "nycpa",
+    "sahilfocusing",
+    "hamzafarukuguz"
+  ],
+  "tweets": [
+    {
+      "handle": "landingrobbins",
+      "text": "If none of these grown ass public servants can find their birth certificates, why tf do we have a building in every state where people go to work Mon-Fri providing them?",
+      "url": "https://x.com/LandingRobbins/status/2036179185597649226",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "the weirdest part is people trust the system most when regular people have to produce paperwork fast, but somehow the standards get fuzzy at the top. accountability should scale up, not down. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "quantreadapp",
+      "text": "4 trades. 4 winners. $46.77 profit. Our AI detected a broker API outage mid-session, flagged the risk in seconds, and protected every position. Small account. Big edge. Building in public. #AlgoTrading #FinTech #TradingBot",
+      "url": "https://x.com/QuantReadapp/status/2036179018215723201",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that is the kind of boring reliability people actually pay for. hormozi talks a lot about reducing risk for the customer, and this is a real example of that. keep posting real proof like this. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "ainm91",
+      "text": "If it was an Irish person who stabbed a guard in the neck and set fire to a building because someone insulted Jesus Christ, they would rightly be called a lunatic by the public, asking to throw away the key. People here are afraid to call out the fanaticism of anything foreign.",
+      "url": "https://x.com/Ainm91/status/2036178727944466523",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "same standard should apply to everyone. call violence and fanaticism what it is, no matter who does it. once people get selective, trust breaks fast. better to be clear and consistent. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "roweosai",
+      "text": "Doing all four. Building RoweOS in public, a brand intelligence platform that keeps every piece of content on-brand. Posting daily, shipping weekly, not stopping. Looking for 100 more followers to fill out our beta. http://roweos.com",
+      "url": "https://x.com/roweosAI/status/2036178175311429714/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the right combo. daily content builds trust, weekly shipping builds proof. peter thiel would probably say distribution matters as much as product, so doing both together is smart. hope you get the beta filled. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "websloprat",
+      "text": "this is what i imagine building in public is like for people here",
+      "url": "https://x.com/websloprat/status/2036177386358608160",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "lol yeah a lot of building in public looks more chaotic than the polished threads make it seem. usually it is just shipping, doubting, fixing, then posting through it anyway. that is the real game. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774297991412-fc350d00.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 179,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"If none of these grown ass public servants can find their birth certificates, why tf do we have a building in every state where people go to work Mon-Fri providing them?\"},{\"id\":2,\"text\":\"4 trades. 4 winners. $46.77 profit. Our AI detected a broker API outage mid-session, flagged the risk in seconds, and protected every position. Small account. Big edge. Building in public. #AlgoTrading #FinTech #TradingBot\"},{\"id\":3,\"text\":\"If it was an Irish person who stabbed a guard in the neck and set fire to a building because someone insulted Jesus Christ, they would rightly be called a lunatic by the public, asking to throw away the key. People here are afraid to call out the fanaticism of anything foreign.\"},{\"id\":4,\"text\":\"Doing all four. Building RoweOS in public, a brand intelligence platform that keeps every piece of content on-brand. Posting daily, shipping weekly, not stopping. Looking for 100 more followers to fill out our beta. http://roweos.com\"},{\"id\":5,\"text\":\"this is what i imagine building in public is like for people here\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"the weirdest part is people trust the system most when regular people have to produce paperwork fast, but somehow the standards get fuzzy at the top. accountability should scale up, not down. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"that is the kind of boring reliability people actually pay for. hormozi talks a lot about reducing risk for the customer, and this is a real example of that. keep posting real proof like this. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"same standard should apply to everyone. call violence and fanaticism what it is, no matter who does it. once people get selective, trust breaks fast. better to be clear and consistent. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"this is the right combo. daily content builds trust, weekly shipping builds proof. peter thiel would probably say distribution matters as much as product, so doing both together is smart. hope you get the beta filled. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"lol yeah a lot of building in public looks more chaotic than the polished threads make it seem. usually it is just shipping, doubting, fixing, then posting through it anyway. that is the real game. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/LandingRobbins/status/2036179185597649226",
+      "handle": "landingrobbins",
+      "text": "If none of these grown ass public servants can find their birth certificates, why tf do we have a building in every state where people go to work Mon-Fri providing them?",
+      "reply": "the weirdest part is people trust the system most when regular people have to produce paperwork fast, but somehow the standards get fuzzy at the top. accountability should scale up, not down. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/QuantReadapp/status/2036179018215723201",
+      "handle": "quantreadapp",
+      "text": "4 trades. 4 winners. $46.77 profit. Our AI detected a broker API outage mid-session, flagged the risk in seconds, and protected every position. Small account. Big edge. Building in public. #AlgoTrading #FinTech #TradingBot",
+      "reply": "that is the kind of boring reliability people actually pay for. hormozi talks a lot about reducing risk for the customer, and this is a real example of that. keep posting real proof like this. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Ainm91/status/2036178727944466523",
+      "handle": "ainm91",
+      "text": "If it was an Irish person who stabbed a guard in the neck and set fire to a building because someone insulted Jesus Christ, they would rightly be called a lunatic by the public, asking to throw away the key. People here are afraid to call out the fanaticism of anything foreign.",
+      "reply": "same standard should apply to everyone. call violence and fanaticism what it is, no matter who does it. once people get selective, trust breaks fast. better to be clear and consistent. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/roweosAI/status/2036178175311429714/photo/1",
+      "handle": "roweosai",
+      "text": "Doing all four. Building RoweOS in public, a brand intelligence platform that keeps every piece of content on-brand. Posting daily, shipping weekly, not stopping. Looking for 100 more followers to fill out our beta. http://roweos.com",
+      "reply": "this is the right combo. daily content builds trust, weekly shipping builds proof. peter thiel would probably say distribution matters as much as product, so doing both together is smart. hope you get the beta filled. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/websloprat/status/2036177386358608160",
+      "handle": "websloprat",
+      "text": "this is what i imagine building in public is like for people here",
+      "reply": "lol yeah a lot of building in public looks more chaotic than the polished threads make it seem. usually it is just shipping, doubting, fixing, then posting through it anyway. that is the real game. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

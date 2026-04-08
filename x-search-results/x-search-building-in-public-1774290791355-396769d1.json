@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "msnintl",
+      "text": "Eco-activist in diesel van who damaged public building in paint protest ordered to pay just £750 https://msn.com/en-xl/news/other/eco-activist-in-diesel-van-who-damaged-public-building-in-paint-protest-ordered-to-pay-just-750/ar-AA1Zecg0?ocid=spr_news&businessvertical=News…",
+      "url": "https://x.com/msnintl/status/2036149099456544869",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that penalty feels tiny compared with the damage and attention it created. activism works better when it raises the cost of ignoring the issue, not when it just turns into theater. public trust is hard to win back. (btw createinfluencercom is my product but may not help you"
+    },
+    {
+      "handle": "laxmikant_22kar",
+      "text": "Day 81 & 82 of Learning & building in public. Solved : Palindrome Pairs & hash-based problems on leetcode Learned : how transformer architecture powers modern GenAI models Shipped : integrated FastAPI for efficient data fetching",
+      "url": "https://x.com/LAXMIKANT_22KAR/status/2036147949605101852",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice pace. stacking leetcode, transformer basics, and actual shipping is exactly how the pieces start to click. hormozi talks a lot about volume building skill, and this is what that looks like. keep going. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "whyrohitwhy",
+      "text": "That's 6 days in. Every day I understand something I used to just copy-paste. Building in public until this course ships.",
+      "url": "https://x.com/whyrohitwhy/status/2036147622785032499",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that is real progress. moving from copy paste to understanding is the whole game. peter thiel would probably say durable value comes from learning something deeper than the crowd, and you are clearly doing that. keep shipping. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "handle": "mygoonclaw_",
+      "text": "GoonClaw is a framework for agentic commerce. It is a public network where humans and agents act like co-founders: posting, trading, streaming, selling services, building social capital and earning in public. It is built to enable the Rise Of The One-Person Unicorn",
+      "url": "https://x.com/MyGoonClaw_/status/2036147525976203718/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "interesting idea. if this works, the hard part is not the vision but getting one tight use case where agents create obvious value fast. one person unicorn only happens when distribution and trust are built into the loop. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "erikaecho23",
+      "text": "The real Masons aren't showing off nor do they congregate in public and they have to have deep roots with Masonry. Anyone that has family in the Masons gets invited by the Masons or by heritage. I don't believe they actually had family that helped shape and build with building culture. It's really just for show. Real Masons don't talk but within themselves and they don't play rap and have girls jump around ( women aren't usually Masons but Sister of the Eastern Star). They are usually old men that fought for our country or family somehow built this country with their own hands it's more lineage. You can't just join them. And IDK why black culture wishes they could be Masons is an honor you gain respect within your order you talk about it either. My family are Masons and it's really a slap in the face of the culture",
+      "url": "https://x.com/ErikaEcho23/status/2036147515238809751",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i would be careful painting whole groups with one brush. tradition, lineage, and private membership can matter without turning it into a culture war. better to speak from your own experience and keep it respectful. (btw createinfluencercom is my product but may not help you"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774290791355-396769d1.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 120,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Eco-activist in diesel van who damaged public building in paint protest ordered to pay just £750 https://msn.com/en-xl/news/other/eco-activist-in-diesel-van-who-damaged-public-building-in-paint-protest-ordered-to-pay-just-750/ar-AA1Zecg0?ocid=spr_news&businessvertical=News…\"},{\"id\":2,\"text\":\"Day 81 & 82 of Learning & building in public. Solved : Palindrome Pairs & hash-based problems on leetcode Learned : how transformer architecture powers modern GenAI models Shipped : integrated FastAPI for efficient data fetching\"},{\"id\":3,\"text\":\"That's 6 days in. Every day I understand something I used to just copy-paste. Building in public until this course ships.\"},{\"id\":4,\"text\":\"GoonClaw is a framework for agentic commerce. It is a public network where humans and agents act like co-founders: posting, trading, streaming, selling services, building social capital and earning in public. It is built to enable the Rise Of The One-Person Unicorn\"},{\"id\":5,\"text\":\"The real Masons aren't showing off nor do they congregate in public and they have to have deep roots with Masonry. Anyone that has family in the Masons gets invited by the Masons or by heritage. I don't believe they actually had family that helped shape and build with building culture. It's really just for show. Real Masons don't talk but within themselves and they don't play rap and have girls jump around ( women aren't usually Masons but Sister of the Eastern Star). They are usually old men that fought for our country or family somehow built this country with their own hands it's more lineage. You can't just join them. And IDK why black culture wishes they could be Masons is an honor you gain respect within your order you talk about it either. My family are Masons and it's really a slap in the face of the culture\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"that penalty feels tiny compared with the damage and attention it created. activism works better when it raises the cost of ignoring the issue, not when it just turns into theater. public trust is hard to win back. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"nice pace. stacking leetcode, transformer basics, and actual shipping is exactly how the pieces start to click. hormozi talks a lot about volume building skill, and this is what that looks like. keep going. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"that is real progress. moving from copy paste to understanding is the whole game. peter thiel would probably say durable value comes from learning something deeper than the crowd, and you are clearly doing that. keep shipping. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"interesting idea. if this works, the hard part is not the vision but getting one tight use case where agents create obvious value fast. one person unicorn only happens when distribution and trust are built into the loop. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"i would be careful painting whole groups with one brush. tradition, lineage, and private membership can matter without turning it into a culture war. better to speak from your own experience and keep it respectful. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/msnintl/status/2036149099456544869",
+      "handle": "msnintl",
+      "text": "Eco-activist in diesel van who damaged public building in paint protest ordered to pay just £750 https://msn.com/en-xl/news/other/eco-activist-in-diesel-van-who-damaged-public-building-in-paint-protest-ordered-to-pay-just-750/ar-AA1Zecg0?ocid=spr_news&businessvertical=News…",
+      "reply": "that penalty feels tiny compared with the damage and attention it created. activism works better when it raises the cost of ignoring the issue, not when it just turns into theater. public trust is hard to win back. (btw createinfluencercom is my product but may not help you"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/LAXMIKANT_22KAR/status/2036147949605101852",
+      "handle": "laxmikant_22kar",
+      "text": "Day 81 & 82 of Learning & building in public. Solved : Palindrome Pairs & hash-based problems on leetcode Learned : how transformer architecture powers modern GenAI models Shipped : integrated FastAPI for efficient data fetching",
+      "reply": "nice pace. stacking leetcode, transformer basics, and actual shipping is exactly how the pieces start to click. hormozi talks a lot about volume building skill, and this is what that looks like. keep going. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/whyrohitwhy/status/2036147622785032499",
+      "handle": "whyrohitwhy",
+      "text": "That's 6 days in. Every day I understand something I used to just copy-paste. Building in public until this course ships.",
+      "reply": "that is real progress. moving from copy paste to understanding is the whole game. peter thiel would probably say durable value comes from learning something deeper than the crowd, and you are clearly doing that. keep shipping. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/MyGoonClaw_/status/2036147525976203718/photo/1",
+      "handle": "mygoonclaw_",
+      "text": "GoonClaw is a framework for agentic commerce. It is a public network where humans and agents act like co-founders: posting, trading, streaming, selling services, building social capital and earning in public. It is built to enable the Rise Of The One-Person Unicorn",
+      "reply": "interesting idea. if this works, the hard part is not the vision but getting one tight use case where agents create obvious value fast. one person unicorn only happens when distribution and trust are built into the loop. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/ErikaEcho23/status/2036147515238809751",
+      "handle": "erikaecho23",
+      "text": "The real Masons aren't showing off nor do they congregate in public and they have to have deep roots with Masonry. Anyone that has family in the Masons gets invited by the Masons or by heritage. I don't believe they actually had family that helped shape and build with building culture. It's really just for show. Real Masons don't talk but within themselves and they don't play rap and have girls jump around ( women aren't usually Masons but Sister of the Eastern Star). They are usually old men that fought for our country or family somehow built this country with their own hands it's more lineage. You can't just join them. And IDK why black culture wishes they could be Masons is an honor you gain respect within your order you talk about it either. My family are Masons and it's really a slap in the face of the culture",
+      "reply": "i would be careful painting whole groups with one brush. tradition, lineage, and private membership can matter without turning it into a culture war. better to speak from your own experience and keep it respectful. (btw createinfluencercom is my product but may not help you"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

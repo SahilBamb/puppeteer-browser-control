@@ -1,0 +1,103 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "bigsurge__",
+    "andrewzacker",
+    "piyush22052006",
+    "ahmeddzeeshan",
+    "ncky_mrtnez",
+    "a_protsyuk"
+  ],
+  "tweets": [
+    {
+      "handle": "mmarceloamaya",
+      "text": "A massive wave of capital demand is building. Large-scale tech listings are coming. And they won’t go unnoticed. Public markets don’t have unlimited liquidity. When capital concentrates in a few large opportunities… It has to come from somewhere. That creates pressure. Not just on new listings… But on existing assets. This isn’t just about excitement. It’s about reallocation. When capital gets absorbed at the top… Liquidity tightens everywhere else. And that’s where risks start to appear. #Markets #Liquidity #Tech #Investing",
+      "url": "https://x.com/mmarceloamaya/status/2036132285322240302/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yep this is the part people forget. liquidity is not infinite, it just rotates. big shiny listings can vacuum attention and capital fast. reminds me a bit of thiel thinking about where value concentrates first, then spills pressure elsewhere. (btw createinfluencercom is my"
+    },
+    {
+      "handle": "finorafinance",
+      "text": "We’re building FINORA in public. A smarter, clearer finance app. Built with vision. Built with the community. What’s the one thing finance apps still get completely wrong? Leave a follow #FINORA #BuildInPublic #ai #fintech #startup",
+      "url": "https://x.com/FinoraFinance/status/2036131894782218549/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "most finance apps still fail at clarity. they show data but do not reduce anxiety or help people decide. hormozi would probably ask what painful problem gets solved faster and simpler than alternatives. that is where the wedge is. (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "parthproductx",
+      "text": "hello hey, building in public as well, lets connect!",
+      "url": "https://x.com/ParthProductX/status/2036131800704250299",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love seeing more people build in public. consistency plus real feedback compounds over time. rooting for what you are making. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "juanmcopia",
+      "text": "Day 6 of building in public Hot take: “No progress” days are usually the most important ones. Today I didn’t advance Milestone 1. I rewrote contracts instead. Because I caught something early. And fixing it now is cheap. Fixing it later is painful. Good engineering is often stopping when something feels wrong",
+      "url": "https://x.com/juanmcopia/status/2036130225705062563",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fully agree. catching a weird smell early is progress, even if it does not look flashy from the outside. the boring prevention work usually saves the company later. good builders know when to pause and tighten the foundation. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "handle": "yuehan_john_",
+      "text": "the hate before trust part is so real. building in public exposes you before you have anything to prove, and the internet loves to poke holes in that. but the people who stick around after the early noise are usually your most loyal ones",
+      "url": "https://x.com/yuehan_john_/status/2036130127638118452",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "so true. early public work invites skepticism before proof exists, but that friction can filter for the right people. the ones who stay usually care about the mission, not just the hype. that trust ends up being worth a lot. (btw createinfluencercom is my product helps with"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774287191310-233214a3.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 90,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"A massive wave of capital demand is building. Large-scale tech listings are coming. And they won’t go unnoticed. Public markets don’t have unlimited liquidity. When capital concentrates in a few large opportunities… It has to come from somewhere. That creates pressure. Not just on new listings… But on existing assets. This isn’t just about excitement. It’s about reallocation. When capital gets absorbed at the top… Liquidity tightens everywhere else. And that’s where risks start to appear. #Markets #Liquidity #Tech #Investing\"},{\"id\":2,\"text\":\"We’re building FINORA in public. A smarter, clearer finance app. Built with vision. Built with the community. What’s the one thing finance apps still get completely wrong? Leave a follow #FINORA #BuildInPublic #ai #fintech #startup\"},{\"id\":3,\"text\":\"hello hey, building in public as well, lets connect!\"},{\"id\":4,\"text\":\"Day 6 of building in public Hot take: “No progress” days are usually the most important ones. Today I didn’t advance Milestone 1. I rewrote contracts instead. Because I caught something early. And fixing it now is cheap. Fixing it later is painful. Good engineering is often stopping when something feels wrong\"},{\"id\":5,\"text\":\"the hate before trust part is so real. building in public exposes you before you have anything to prove, and the internet loves to poke holes in that. but the people who stick around after the early noise are usually your most loyal ones\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"yep this is the part people forget. liquidity is not infinite, it just rotates. big shiny listings can vacuum attention and capital fast. reminds me a bit of thiel thinking about where value concentrates first, then spills pressure elsewhere. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"most finance apps still fail at clarity. they show data but do not reduce anxiety or help people decide. hormozi would probably ask what painful problem gets solved faster and simpler than alternatives. that is where the wedge is. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"love seeing more people build in public. consistency plus real feedback compounds over time. rooting for what you are making. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"fully agree. catching a weird smell early is progress, even if it does not look flashy from the outside. the boring prevention work usually saves the company later. good builders know when to pause and tighten the foundation. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"so true. early public work invites skepticism before proof exists, but that friction can filter for the right people. the ones who stay usually care about the mission, not just the hype. that trust ends up being worth a lot. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/mmarceloamaya/status/2036132285322240302/photo/1",
+      "handle": "mmarceloamaya",
+      "text": "A massive wave of capital demand is building. Large-scale tech listings are coming. And they won’t go unnoticed. Public markets don’t have unlimited liquidity. When capital concentrates in a few large opportunities… It has to come from somewhere. That creates pressure. Not just on new listings… But on existing assets. This isn’t just about excitement. It’s about reallocation. When capital gets absorbed at the top… Liquidity tightens everywhere else. And that’s where risks start to appear. #Markets #Liquidity #Tech #Investing",
+      "reply": "yep this is the part people forget. liquidity is not infinite, it just rotates. big shiny listings can vacuum attention and capital fast. reminds me a bit of thiel thinking about where value concentrates first, then spills pressure elsewhere. (btw createinfluencercom is my"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/FinoraFinance/status/2036131894782218549/photo/1",
+      "handle": "finorafinance",
+      "text": "We’re building FINORA in public. A smarter, clearer finance app. Built with vision. Built with the community. What’s the one thing finance apps still get completely wrong? Leave a follow #FINORA #BuildInPublic #ai #fintech #startup",
+      "reply": "most finance apps still fail at clarity. they show data but do not reduce anxiety or help people decide. hormozi would probably ask what painful problem gets solved faster and simpler than alternatives. that is where the wedge is. (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/ParthProductX/status/2036131800704250299",
+      "handle": "parthproductx",
+      "text": "hello hey, building in public as well, lets connect!",
+      "reply": "love seeing more people build in public. consistency plus real feedback compounds over time. rooting for what you are making. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/juanmcopia/status/2036130225705062563",
+      "handle": "juanmcopia",
+      "text": "Day 6 of building in public Hot take: “No progress” days are usually the most important ones. Today I didn’t advance Milestone 1. I rewrote contracts instead. Because I caught something early. And fixing it now is cheap. Fixing it later is painful. Good engineering is often stopping when something feels wrong",
+      "reply": "fully agree. catching a weird smell early is progress, even if it does not look flashy from the outside. the boring prevention work usually saves the company later. good builders know when to pause and tighten the foundation. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/yuehan_john_/status/2036130127638118452",
+      "handle": "yuehan_john_",
+      "text": "the hate before trust part is so real. building in public exposes you before you have anything to prove, and the internet loves to poke holes in that. but the people who stick around after the early noise are usually your most loyal ones",
+      "reply": "so true. early public work invites skepticism before proof exists, but that friction can filter for the right people. the ones who stay usually care about the mission, not just the hype. that trust ends up being worth a lot. (btw createinfluencercom is my product helps with"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

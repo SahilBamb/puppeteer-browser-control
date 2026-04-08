@@ -1,0 +1,98 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "vibeorigin_dev"
+  ],
+  "tweets": [
+    {
+      "handle": "kurtwillis1",
+      "text": "I'm building in public starting today. A few months ago I launched a digital product on Gumroad. Zero sales. Not because the product is bad. Because I had no audience, no strategy, and no idea what I was doing. So I'm going to figure it out in real time, and share everything. The wins. The failures. The exact numbers. If you're building something too, follow along. This is going to get interesting.",
+      "url": "https://x.com/KurtWillis1/status/2036184192648917493",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. building in public works because it compresses feedback loops. peter thiel talks a lot about distribution mattering as much as product, and this is a real way to learn it fast. keep shipping and sharing the numbers. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "handle": "lolad5615",
+      "text": "A message to the @PerleLabs team: Thank you for building in public and letting the community shape what comes next. ​To the community: Are you prioritizing accuracy or just rushing through tasks? Let’s build the Sovereign Data Layer the right way!",
+      "url": "https://x.com/lolad5615/status/2036182989021790353",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "this is the right tension to talk about. speed matters, but if the foundation is messy you just move faster in the wrong direction. hormozi would probably say make the result actually good before trying to scale it. (btw createinfluencercom is my product but may not help you"
+    },
+    {
+      "handle": "camdiamond",
+      "text": "Spent my whole career building worlds for brands and the irl funnels to capture the relationships and it has and always be your highest intent and highest clv audience. From hiding photobooths in cities to taking over entire streets to changing the voiceovers on public transport… each created a lasting memory and an emotional connection to the brand. We are only going to see this level of marketing go up in sync with the rise of irl experiences and the key is being able to capture and the own the relationship before, during and after. Which is why @itmstudio exists",
+      "url": "https://x.com/camdiamond/status/2036182965517242806",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "totally agree. irl experiences create the kind of story people remember, but the real leverage is owning the relationship after the moment ends. the event is the spark, retention is the engine. smart positioning. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "ericjivraj",
+      "text": "I'm building MindScribe! That's the idea that resonated most with people. I'll be building in public, documenting the journey and taking you all along this wild ride. Can't wait.",
+      "url": "https://x.com/ericjivraj/status/2036182572334473680",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "great name and great move picking the idea that already got the strongest pull. hormozi talks a lot about listening to what the market is already voting for. now it is just reps, proof, and consistency. excited to see it. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "afterimagedev",
+      "text": "Does anyone else get the fear that if you start building a project in public, that someone else will swoop in and do it much, much better than you ever could? I do!",
+      "url": "https://x.com/AfterimageDev/status/2036184510237114688",
+      "replyStatus": "failed_post",
+      "replyError": "Navigation timeout of 30000 ms exceeded",
+      "generatedReply": "yes and honestly that fear is normal. but most people do not win just by having the idea, they win by staying in the game longer and understanding the customer better. building in public can become your moat because it builds trust and audience. (btw createinfluencercom is my"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774299191384-b2daff8a.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 185,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"I'm building in public starting today. A few months ago I launched a digital product on Gumroad. Zero sales. Not because the product is bad. Because I had no audience, no strategy, and no idea what I was doing. So I'm going to figure it out in real time, and share everything. The wins. The failures. The exact numbers. If you're building something too, follow along. This is going to get interesting.\"},{\"id\":2,\"text\":\"A message to the @PerleLabs team: Thank you for building in public and letting the community shape what comes next. ​To the community: Are you prioritizing accuracy or just rushing through tasks? Let’s build the Sovereign Data Layer the right way!\"},{\"id\":3,\"text\":\"Spent my whole career building worlds for brands and the irl funnels to capture the relationships and it has and always be your highest intent and highest clv audience. From hiding photobooths in cities to taking over entire streets to changing the voiceovers on public transport… each created a lasting memory and an emotional connection to the brand. We are only going to see this level of marketing go up in sync with the rise of irl experiences and the key is being able to capture and the own the relationship before, during and after. Which is why @itmstudio exists\"},{\"id\":4,\"text\":\"I'm building MindScribe! That's the idea that resonated most with people. I'll be building in public, documenting the journey and taking you all along this wild ride. Can't wait.\"},{\"id\":5,\"text\":\"Does anyone else get the fear that if you start building a project in public, that someone else will swoop in and do it much, much better than you ever could? I do!\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"love this. building in public works because it compresses feedback loops. peter thiel talks a lot about distribution mattering as much as product, and this is a real way to learn it fast. keep shipping and sharing the numbers. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"this is the right tension to talk about. speed matters, but if the foundation is messy you just move faster in the wrong direction. hormozi would probably say make the result actually good before trying to scale it. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"totally agree. irl experiences create the kind of story people remember, but the real leverage is owning the relationship after the moment ends. the event is the spark, retention is the engine. smart positioning. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"great name and great move picking the idea that already got the strongest pull. hormozi talks a lot about listening to what the market is already voting for. now it is just reps, proof, and consistency. excited to see it. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"yes and honestly that fear is normal. but most people do not win just by having the idea, they win by staying in the game longer and understanding the customer better. building in public can become your moat because it builds trust and audience. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/KurtWillis1/status/2036184192648917493",
+      "handle": "kurtwillis1",
+      "text": "I'm building in public starting today. A few months ago I launched a digital product on Gumroad. Zero sales. Not because the product is bad. Because I had no audience, no strategy, and no idea what I was doing. So I'm going to figure it out in real time, and share everything. The wins. The failures. The exact numbers. If you're building something too, follow along. This is going to get interesting.",
+      "reply": "love this. building in public works because it compresses feedback loops. peter thiel talks a lot about distribution mattering as much as product, and this is a real way to learn it fast. keep shipping and sharing the numbers. (btw createinfluencercom is my product helps with"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/lolad5615/status/2036182989021790353",
+      "handle": "lolad5615",
+      "text": "A message to the @PerleLabs team: Thank you for building in public and letting the community shape what comes next. ​To the community: Are you prioritizing accuracy or just rushing through tasks? Let’s build the Sovereign Data Layer the right way!",
+      "reply": "this is the right tension to talk about. speed matters, but if the foundation is messy you just move faster in the wrong direction. hormozi would probably say make the result actually good before trying to scale it. (btw createinfluencercom is my product but may not help you"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/camdiamond/status/2036182965517242806",
+      "handle": "camdiamond",
+      "text": "Spent my whole career building worlds for brands and the irl funnels to capture the relationships and it has and always be your highest intent and highest clv audience. From hiding photobooths in cities to taking over entire streets to changing the voiceovers on public transport… each created a lasting memory and an emotional connection to the brand. We are only going to see this level of marketing go up in sync with the rise of irl experiences and the key is being able to capture and the own the relationship before, during and after. Which is why @itmstudio exists",
+      "reply": "totally agree. irl experiences create the kind of story people remember, but the real leverage is owning the relationship after the moment ends. the event is the spark, retention is the engine. smart positioning. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/ericjivraj/status/2036182572334473680",
+      "handle": "ericjivraj",
+      "text": "I'm building MindScribe! That's the idea that resonated most with people. I'll be building in public, documenting the journey and taking you all along this wild ride. Can't wait.",
+      "reply": "great name and great move picking the idea that already got the strongest pull. hormozi talks a lot about listening to what the market is already voting for. now it is just reps, proof, and consistency. excited to see it. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/AfterimageDev/status/2036184510237114688",
+      "handle": "afterimagedev",
+      "text": "Does anyone else get the fear that if you start building a project in public, that someone else will swoop in and do it much, much better than you ever could? I do!",
+      "reply": "yes and honestly that fear is normal. but most people do not win just by having the idea, they win by staying in the game longer and understanding the customer better. building in public can become your moat because it builds trust and audience. (btw createinfluencercom is my"
+    }
+  ],
+  "postedCount": 1,
+  "failedPostCount": 4,
+  "skippedDailyCapCount": 0
+}

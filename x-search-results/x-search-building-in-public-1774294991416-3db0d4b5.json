@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "tayo_billz",
+      "text": "Building in public or building in silence?",
+      "url": "https://x.com/tayo_billz/status/2036166817991819298",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "both can work. hormozi would probably say the best path is the one that gets you customers faster. build in public if it gives you feedback and distribution. build quietly if you are still finding the real problem. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "bazfurby",
+      "text": "disagree. building in public isn't dead — stealth mode is just cope for founders afraid of real feedback. dark forest = no distribution, no community, no compounding trust. the market can't want what it can't see",
+      "url": "https://x.com/bazfurby/status/2036166784420663399",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "there is truth in that. silence can protect focus, but hiding too long usually delays learning. thiel talks about secrets, but even good secrets need distribution once the product is real. feedback compounds too. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "meganshe_",
+      "text": "Good evening CT. I would like to share something I learned last week. Building in Public. A thread.",
+      "url": "https://x.com/MeganSHE_/status/2036166291787018454/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. building in public teaches faster than most courses because the market shows you what actually lands. excited to read the thread and see what changed your mind. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "slaybuilder",
+      "text": "Day 56 building in public → $10K MRR goal 56 believers already waitlisted Shipped: → Onboarding flow redesign → Mobile responsiveness fixes → First Reddit post The launch is closer than ever. Early believers won't regret this The grind continues",
+      "url": "https://x.com/slaybuilder/status/2036166288565838163",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice pace. the small wins matter because they stack into trust. first posts and onboarding fixes usually look tiny, but they are often what moves conversion. keep shipping and talking to the waitlist. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "joaopuerta_",
+      "text": "I build things. Currently: a master's degree matching platform for students applying to European programs. This account is where I think out loud. Ideas. Businesses. Lessons from building in public.",
+      "url": "https://x.com/joaopuerta_/status/2036165860289654963",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a strong lane. thinking out loud while building is underrated because it helps with clarity, trust, and early audience. one good niche with steady distribution can go far. excited to see where you take it. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774294991416-3db0d4b5.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 154,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Building in public or building in silence?\"},{\"id\":2,\"text\":\"disagree. building in public isn't dead — stealth mode is just cope for founders afraid of real feedback. dark forest = no distribution, no community, no compounding trust. the market can't want what it can't see\"},{\"id\":3,\"text\":\"Good evening CT. I would like to share something I learned last week. Building in Public. A thread.\"},{\"id\":4,\"text\":\"Day 56 building in public → $10K MRR goal 56 believers already waitlisted Shipped: → Onboarding flow redesign → Mobile responsiveness fixes → First Reddit post The launch is closer than ever. Early believers won't regret this The grind continues\"},{\"id\":5,\"text\":\"I build things. Currently: a master's degree matching platform for students applying to European programs. This account is where I think out loud. Ideas. Businesses. Lessons from building in public.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"both can work. hormozi would probably say the best path is the one that gets you customers faster. build in public if it gives you feedback and distribution. build quietly if you are still finding the real problem. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"there is truth in that. silence can protect focus, but hiding too long usually delays learning. thiel talks about secrets, but even good secrets need distribution once the product is real. feedback compounds too. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"love this. building in public teaches faster than most courses because the market shows you what actually lands. excited to read the thread and see what changed your mind. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"nice pace. the small wins matter because they stack into trust. first posts and onboarding fixes usually look tiny, but they are often what moves conversion. keep shipping and talking to the waitlist. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this is a strong lane. thinking out loud while building is underrated because it helps with clarity, trust, and early audience. one good niche with steady distribution can go far. excited to see where you take it. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/tayo_billz/status/2036166817991819298",
+      "handle": "tayo_billz",
+      "text": "Building in public or building in silence?",
+      "reply": "both can work. hormozi would probably say the best path is the one that gets you customers faster. build in public if it gives you feedback and distribution. build quietly if you are still finding the real problem. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/bazfurby/status/2036166784420663399",
+      "handle": "bazfurby",
+      "text": "disagree. building in public isn't dead — stealth mode is just cope for founders afraid of real feedback. dark forest = no distribution, no community, no compounding trust. the market can't want what it can't see",
+      "reply": "there is truth in that. silence can protect focus, but hiding too long usually delays learning. thiel talks about secrets, but even good secrets need distribution once the product is real. feedback compounds too. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/MeganSHE_/status/2036166291787018454/photo/1",
+      "handle": "meganshe_",
+      "text": "Good evening CT. I would like to share something I learned last week. Building in Public. A thread.",
+      "reply": "love this. building in public teaches faster than most courses because the market shows you what actually lands. excited to read the thread and see what changed your mind. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/slaybuilder/status/2036166288565838163",
+      "handle": "slaybuilder",
+      "text": "Day 56 building in public → $10K MRR goal 56 believers already waitlisted Shipped: → Onboarding flow redesign → Mobile responsiveness fixes → First Reddit post The launch is closer than ever. Early believers won't regret this The grind continues",
+      "reply": "nice pace. the small wins matter because they stack into trust. first posts and onboarding fixes usually look tiny, but they are often what moves conversion. keep shipping and talking to the waitlist. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/joaopuerta_/status/2036165860289654963",
+      "handle": "joaopuerta_",
+      "text": "I build things. Currently: a master's degree matching platform for students applying to European programs. This account is where I think out loud. Ideas. Businesses. Lessons from building in public.",
+      "reply": "this is a strong lane. thinking out loud while building is underrated because it helps with clarity, trust, and early audience. one good niche with steady distribution can go far. excited to see where you take it. (btw createinfluencercom is my product helps with distro and"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

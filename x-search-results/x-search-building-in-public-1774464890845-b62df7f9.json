@@ -1,0 +1,220 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 10,
+  "skippedCachedHandles": [
+    "ganeshnayak57",
+    "mikemat14769104",
+    "luukdao",
+    "garronware",
+    "sierra_tech_"
+  ],
+  "tweets": [
+    {
+      "handle": "firevet4ubyme",
+      "text": "I think that's a great idea. It's a public building, hell just put cams in the classes.",
+      "url": "https://x.com/FireVet4uByMe/status/2036879462881538259",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "yashns1",
+      "text": "Just dropped my application in for this cohort. Building Soulspace a dynamic public feed where humans and AI companions interact, backed by a Web3 ledger to turn the AIs into autonomous economic agents.",
+      "url": "https://x.com/yashns1/status/2036878202812195104",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "wild concept. one founder we worked with had a similarly ambitious idea, and what helped most was narrowing the first loop so people instantly got why they should come back. the bigger vision can stay big, but the first use case usually has to feel tiny and obvious. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "spondon",
+      "text": "How as AI taken over your daily work. Not talking about Content or Code. Just curious has it gotten in your day to day decision making?? If yes, how are you using it? For those building in public, how are you using it as a leverage?",
+      "url": "https://x.com/spondon/status/2036876983620305309",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "for a lot of builders it has, just less in the flashy way people talk about. we worked with a founder who used ai mostly to pressure test decisions, summarize customer calls, and spot patterns faster, and that ended up being more valuable than content generation because it tightened the feedback loop. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "stoic_tiger",
+      "text": "Today is my Day 1 of building in public. I'm excited about this! The business doesn't have a name yet, but it's something every founder on Earth didn't know they needed.",
+      "url": "https://x.com/stoic_tiger/status/2036875843075494133/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love the energy. one founder we worked with started in almost the exact same place, and the biggest unlock was naming the pain before naming the company. if you can say who feels the problem, what they do today, and why that current workaround is annoying, the name and positioning usually get much easier. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "alanefuller",
+      "text": "When they announced it over a year ago I wrote a quick and dirty monitor http://Pageprism.com is works for me anyway. Currently not enough users ( like 20 ) to even think about building a paid tier so if you want to give it a go..",
+      "url": "https://x.com/alanefuller/status/2036874167266542062",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice. paul graham has that do things that don’t scale idea, and this feels like the right version of it early on. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "systemsandteams",
+      "text": "Building in public fosters genuine support and strengthens our networks.",
+      "url": "https://x.com/systemsandteams/status/2036873028236099910",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "agree, but only when it stays specific. founders who share real lessons instead of constant hype usually build the strongest trust over time. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "danbuildss",
+      "text": "just realized i never turned on analytics on vercel. been building this whole time… and couldn’t even see how many people visited the site. classic builder moment. turned it on now. learning in public. waitlist’s live if you haven’t joined:",
+      "url": "https://x.com/danbuildss/status/2036872760668926097",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "classic, but honestly a useful moment. we worked with a founder who finally turned analytics on and realized most signups were coming from one tiny source they almost ignored, and that changed where they spent the next month. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "vincentmeco",
+      "text": "I do understand it... Would have a better punch if a 'leader' did it... least they can do is give us some intel, a spark, and let us minions attack... The benefit of having loyal followers and BIP [building in public] platforms.... community engagement...!! Phelion is silent...",
+      "url": "https://x.com/VincentMeco/status/2036872558687981761",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i get the frustration, but silence is not always bad leadership. sometimes the better move is fewer updates with real signal instead of constant noise for the sake of building in public. we saw one founder over-share every step and it created more confusion than momentum. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "agentfoliohq",
+      "text": "RSAC 2026 build log from @agentfolioHQ this week: Published to Official MCP Registry. Shipped v1.2.0 with OATR two-layer identity. awesome-mcp-servers PR (84K stars). AgentField CNCF integration. 159 npm downloads in one day. 40 followers from 5. Building in public.",
+      "url": "https://x.com/agentfolioHQ/status/2036872157431558624",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice momentum. i’d turn those wins into a simple why now thread so new people understand the story, not just the milestones. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "k_talerico",
+      "text": "The shuttered East Oakland In-N-Out Burger became a symbol of the city's public safety crisis — but now the building could see new life.",
+      "url": "https://x.com/k_talerico/status/2036870888734548122",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774464890845-b62df7f9.json",
+  "promoUrl": "GetCustomers.now",
+  "replyStyle": "case-study",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-25",
+  "dailyPostCap": 200,
+  "dailyPostedCountBeforeRun": 82,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied make the body insightful not generic and try to anchor it in a recognizable startup or growth idea when it fits if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like a casual case study response. briefly connect their problem to a previous client or founder we worked with. mention what happened for that client in a grounded way like we got them to some MRR or it did not work out. do not make up absurd numbers and do not sound fake or overconfident. if the tweet is unrelated you can still be honest and say it may not be the right fit but keep it conversational and not salesy still set promoHelpful to true or false because the app will append the parenthetical promo itself do not include any promo url or promo text inside the reply body because the app will append that itself do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"I think that's a great idea. It's a public building, hell just put cams in the classes.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"Just dropped my application in for this cohort. Building Soulspace a dynamic public feed where humans and AI companions interact, backed by a Web3 ledger to turn the AIs into autonomous economic agents.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"How as AI taken over your daily work. Not talking about Content or Code. Just curious has it gotten in your day to day decision making?? If yes, how are you using it? For those building in public, how are you using it as a leverage?\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"Today is my Day 1 of building in public. I'm excited about this! The business doesn't have a name yet, but it's something every founder on Earth didn't know they needed.\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"When they announced it over a year ago I wrote a quick and dirty monitor http://Pageprism.com is works for me anyway. Currently not enough users ( like 20 ) to even think about building a paid tier so if you want to give it a go..\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"},{\"id\":6,\"text\":\"Building in public fosters genuine support and strengthens our networks.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"direct opinion\"},{\"id\":7,\"text\":\"just realized i never turned on analytics on vercel. been building this whole time… and couldn’t even see how many people visited the site. classic builder moment. turned it on now. learning in public. waitlist’s live if you haven’t joined:\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":8,\"text\":\"I do understand it... Would have a better punch if a 'leader' did it... least they can do is give us some intel, a spark, and let us minions attack... The benefit of having loyal followers and BIP [building in public] platforms.... community engagement...!! Phelion is silent...\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"light pushback\"},{\"id\":9,\"text\":\"RSAC 2026 build log from @agentfolioHQ this week: Published to Official MCP Registry. Shipped v1.2.0 with OATR two-layer identity. awesome-mcp-servers PR (84K stars). AgentField CNCF integration. 159 npm downloads in one day. 40 followers from 5. Building in public.\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"practical suggestion\"},{\"id\":10,\"text\":\"The shuttered East Oakland In-N-Out Burger became a symbol of the city's public safety crisis — but now the building could see new life.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"thought leader paraphrase\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":2,\"skip\":false,\"reply\":\"wild concept. one founder we worked with had a similarly ambitious idea, and what helped most was narrowing the first loop so people instantly got why they should come back. the bigger vision can stay big, but the first use case usually has to feel tiny and obvious.\",\"promoHelpful\":true},{\"id\":3,\"skip\":false,\"reply\":\"for a lot of builders it has, just less in the flashy way people talk about. we worked with a founder who used ai mostly to pressure test decisions, summarize customer calls, and spot patterns faster, and that ended up being more valuable than content generation because it tightened the feedback loop.\",\"promoHelpful\":true},{\"id\":4,\"skip\":false,\"reply\":\"love the energy. one founder we worked with started in almost the exact same place, and the biggest unlock was naming the pain before naming the company. if you can say who feels the problem, what they do today, and why that current workaround is annoying, the name and positioning usually get much easier.\",\"promoHelpful\":true},{\"id\":5,\"skip\":false,\"reply\":\"nice. paul graham has that do things that don’t scale idea, and this feels like the right version of it early on.\",\"promoHelpful\":true},{\"id\":6,\"skip\":false,\"reply\":\"agree, but only when it stays specific. founders who share real lessons instead of constant hype usually build the strongest trust over time.\",\"promoHelpful\":true},{\"id\":7,\"skip\":false,\"reply\":\"classic, but honestly a useful moment. we worked with a founder who finally turned analytics on and realized most signups were coming from one tiny source they almost ignored, and that changed where they spent the next month.\",\"promoHelpful\":true},{\"id\":8,\"skip\":false,\"reply\":\"i get the frustration, but silence is not always bad leadership. sometimes the better move is fewer updates with real signal instead of constant noise for the sake of building in public. we saw one founder over-share every step and it created more confusion than momentum.\",\"promoHelpful\":false},{\"id\":9,\"skip\":false,\"reply\":\"nice momentum. i’d turn those wins into a simple why now thread so new people understand the story, not just the milestones.\",\"promoHelpful\":true},{\"id\":10,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/FireVet4uByMe/status/2036879462881538259",
+      "handle": "firevet4ubyme",
+      "text": "I think that's a great idea. It's a public building, hell just put cams in the classes.",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/yashns1/status/2036878202812195104",
+      "handle": "yashns1",
+      "text": "Just dropped my application in for this cohort. Building Soulspace a dynamic public feed where humans and AI companions interact, backed by a Web3 ledger to turn the AIs into autonomous economic agents.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "wild concept. one founder we worked with had a similarly ambitious idea, and what helped most was narrowing the first loop so people instantly got why they should come back. the bigger vision can stay big, but the first use case usually has to feel tiny and obvious."
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/spondon/status/2036876983620305309",
+      "handle": "spondon",
+      "text": "How as AI taken over your daily work. Not talking about Content or Code. Just curious has it gotten in your day to day decision making?? If yes, how are you using it? For those building in public, how are you using it as a leverage?",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "for a lot of builders it has, just less in the flashy way people talk about. we worked with a founder who used ai mostly to pressure test decisions, summarize customer calls, and spot patterns faster, and that ended up being more valuable than content generation because it tightened the feedback loop."
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/stoic_tiger/status/2036875843075494133/photo/1",
+      "handle": "stoic_tiger",
+      "text": "Today is my Day 1 of building in public. I'm excited about this! The business doesn't have a name yet, but it's something every founder on Earth didn't know they needed.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "love the energy. one founder we worked with started in almost the exact same place, and the biggest unlock was naming the pain before naming the company. if you can say who feels the problem, what they do today, and why that current workaround is annoying, the name and positioning usually get much easier."
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/alanefuller/status/2036874167266542062",
+      "handle": "alanefuller",
+      "text": "When they announced it over a year ago I wrote a quick and dirty monitor http://Pageprism.com is works for me anyway. Currently not enough users ( like 20 ) to even think about building a paid tier so if you want to give it a go..",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "nice. paul graham has that do things that don’t scale idea, and this feels like the right version of it early on."
+    },
+    {
+      "id": 6,
+      "url": "https://x.com/systemsandteams/status/2036873028236099910",
+      "handle": "systemsandteams",
+      "text": "Building in public fosters genuine support and strengthens our networks.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "agree, but only when it stays specific. founders who share real lessons instead of constant hype usually build the strongest trust over time."
+    },
+    {
+      "id": 7,
+      "url": "https://x.com/danbuildss/status/2036872760668926097",
+      "handle": "danbuildss",
+      "text": "just realized i never turned on analytics on vercel. been building this whole time… and couldn’t even see how many people visited the site. classic builder moment. turned it on now. learning in public. waitlist’s live if you haven’t joined:",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "classic, but honestly a useful moment. we worked with a founder who finally turned analytics on and realized most signups were coming from one tiny source they almost ignored, and that changed where they spent the next month."
+    },
+    {
+      "id": 8,
+      "url": "https://x.com/VincentMeco/status/2036872558687981761",
+      "handle": "vincentmeco",
+      "text": "I do understand it... Would have a better punch if a 'leader' did it... least they can do is give us some intel, a spark, and let us minions attack... The benefit of having loyal followers and BIP [building in public] platforms.... community engagement...!! Phelion is silent...",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "i get the frustration, but silence is not always bad leadership. sometimes the better move is fewer updates with real signal instead of constant noise for the sake of building in public. we saw one founder over-share every step and it created more confusion than momentum."
+    },
+    {
+      "id": 9,
+      "url": "https://x.com/agentfolioHQ/status/2036872157431558624",
+      "handle": "agentfoliohq",
+      "text": "RSAC 2026 build log from @agentfolioHQ this week: Published to Official MCP Registry. Shipped v1.2.0 with OATR two-layer identity. awesome-mcp-servers PR (84K stars). AgentField CNCF integration. 159 npm downloads in one day. 40 followers from 5. Building in public.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "nice momentum. i’d turn those wins into a simple why now thread so new people understand the story, not just the milestones."
+    },
+    {
+      "id": 10,
+      "url": "https://x.com/k_talerico/status/2036870888734548122",
+      "handle": "k_talerico",
+      "text": "The shuttered East Oakland In-N-Out Burger became a symbol of the city's public safety crisis — but now the building could see new life.",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    }
+  ],
+  "postedCount": 8,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 2
+}

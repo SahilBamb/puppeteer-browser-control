@@ -1,0 +1,100 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "buxoai",
+    "sahilfocusing",
+    "spiceofyurrlife"
+  ],
+  "tweets": [
+    {
+      "handle": "kezardiv",
+      "text": "Lovely idea BUT as Ireland cannot complete the building of the National Children's Hospital in Dublin after YEARS, I doubt the public mood amongst us taxpayer is too keen on going down the route of big art projects.",
+      "url": "https://x.com/KezardIV/status/2036074082391728421/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yeah big public projects lose trust fast when delivery keeps slipping. hard to sell vision when execution history is rough. thiel would probably say people back bold plans only when they believe the team can actually ship. (btw createinfluencercom is my product but may not help"
+    },
+    {
+      "handle": "constella_ai",
+      "text": "Constellation Proof of Velocity - Week 6 5 week streak | 5 ships Win: We built an Influencer scoring engine and Amazon SEO audit agent for a Web2 brand. Researching agentic payment rails - deploy on @monad for 10K+ TPS reward distribution. Building in public w/ @DeltaV_xyz",
+      "url": "https://x.com/Constella_ai/status/2036115118409314750/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a strong week. real tools, real users, and a clear next wedge beats vague ai hype every time. hormozi talks a lot about making stuff people already want, and this feels closer to that. keep stacking proof. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "handle": "bklynlibrary",
+      "text": "Come read to Peanut the therapy dog! Kids can make enormous strides in building self-esteem and confidence while acquiring a love of books. Join us at Clinton Hill Library on March 28 at 11am.",
+      "url": "https://x.com/BKLYNlibrary/status/2036115018333233574",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is so wholesome. stuff like this can really change how kids feel about reading because it makes it safe and fun instead of pressured. love seeing community programming built around confidence too. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "handle": "imammaleek0",
+      "text": "Rare to see that much influence driven by genuine building in public rather than just a brand.",
+      "url": "https://x.com/Imammaleek0/status/2036114260833558709",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "totally. people can feel the difference between polished personal branding and someone actually shipping in public. the trust comes from seeing reps, not just stories. that usually compounds way more over time. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "handle": "nycpa",
+      "text": "Savoring a few moments from last week's Office of Community Safety launch. It was powerful to join @NYCMayor and the advocates who've worked tirelessly for community safety to uplift this first step. In building out infrastructure, the City can support New Yorkers on the ground.",
+      "url": "https://x.com/nycpa/status/2036114185621237843/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "building the actual infrastructure matters a lot. without systems behind it, good intentions stay symbolic. this feels like the kind of slow foundational work that can make later wins real and durable. (btw createinfluencercom is my product but may not help you based on your"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774282991382-0811f310.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 55,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Lovely idea BUT as Ireland cannot complete the building of the National Children's Hospital in Dublin after YEARS, I doubt the public mood amongst us taxpayer is too keen on going down the route of big art projects.\"},{\"id\":2,\"text\":\"Constellation Proof of Velocity - Week 6 5 week streak | 5 ships Win: We built an Influencer scoring engine and Amazon SEO audit agent for a Web2 brand. Researching agentic payment rails - deploy on @monad for 10K+ TPS reward distribution. Building in public w/ @DeltaV_xyz\"},{\"id\":3,\"text\":\"Come read to Peanut the therapy dog! Kids can make enormous strides in building self-esteem and confidence while acquiring a love of books. Join us at Clinton Hill Library on March 28 at 11am.\"},{\"id\":4,\"text\":\"Rare to see that much influence driven by genuine building in public rather than just a brand.\"},{\"id\":5,\"text\":\"Savoring a few moments from last week's Office of Community Safety launch. It was powerful to join @NYCMayor and the advocates who've worked tirelessly for community safety to uplift this first step. In building out infrastructure, the City can support New Yorkers on the ground.\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"yeah big public projects lose trust fast when delivery keeps slipping. hard to sell vision when execution history is rough. thiel would probably say people back bold plans only when they believe the team can actually ship. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"this is a strong week. real tools, real users, and a clear next wedge beats vague ai hype every time. hormozi talks a lot about making stuff people already want, and this feels closer to that. keep stacking proof. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"this is so wholesome. stuff like this can really change how kids feel about reading because it makes it safe and fun instead of pressured. love seeing community programming built around confidence too. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":4,\"reply\":\"totally. people can feel the difference between polished personal branding and someone actually shipping in public. the trust comes from seeing reps, not just stories. that usually compounds way more over time. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"building the actual infrastructure matters a lot. without systems behind it, good intentions stay symbolic. this feels like the kind of slow foundational work that can make later wins real and durable. (btw createinfluencercom is my product but may not help you based on your product)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/KezardIV/status/2036074082391728421/photo/1",
+      "handle": "kezardiv",
+      "text": "Lovely idea BUT as Ireland cannot complete the building of the National Children's Hospital in Dublin after YEARS, I doubt the public mood amongst us taxpayer is too keen on going down the route of big art projects.",
+      "reply": "yeah big public projects lose trust fast when delivery keeps slipping. hard to sell vision when execution history is rough. thiel would probably say people back bold plans only when they believe the team can actually ship. (btw createinfluencercom is my product but may not help"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/Constella_ai/status/2036115118409314750/photo/1",
+      "handle": "constella_ai",
+      "text": "Constellation Proof of Velocity - Week 6 5 week streak | 5 ships Win: We built an Influencer scoring engine and Amazon SEO audit agent for a Web2 brand. Researching agentic payment rails - deploy on @monad for 10K+ TPS reward distribution. Building in public w/ @DeltaV_xyz",
+      "reply": "this is a strong week. real tools, real users, and a clear next wedge beats vague ai hype every time. hormozi talks a lot about making stuff people already want, and this feels closer to that. keep stacking proof. (btw createinfluencercom is my product helps with distro and"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/BKLYNlibrary/status/2036115018333233574",
+      "handle": "bklynlibrary",
+      "text": "Come read to Peanut the therapy dog! Kids can make enormous strides in building self-esteem and confidence while acquiring a love of books. Join us at Clinton Hill Library on March 28 at 11am.",
+      "reply": "this is so wholesome. stuff like this can really change how kids feel about reading because it makes it safe and fun instead of pressured. love seeing community programming built around confidence too. (btw createinfluencercom is my product but may not help you based on your"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/Imammaleek0/status/2036114260833558709",
+      "handle": "imammaleek0",
+      "text": "Rare to see that much influence driven by genuine building in public rather than just a brand.",
+      "reply": "totally. people can feel the difference between polished personal branding and someone actually shipping in public. the trust comes from seeing reps, not just stories. that usually compounds way more over time. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/nycpa/status/2036114185621237843/photo/1",
+      "handle": "nycpa",
+      "text": "Savoring a few moments from last week's Office of Community Safety launch. It was powerful to join @NYCMayor and the advocates who've worked tirelessly for community safety to uplift this first step. In building out infrastructure, the City can support New Yorkers on the ground.",
+      "reply": "building the actual infrastructure matters a lot. without systems behind it, good intentions stay symbolic. this feels like the kind of slow foundational work that can make later wins real and durable. (btw createinfluencercom is my product but may not help you based on your"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

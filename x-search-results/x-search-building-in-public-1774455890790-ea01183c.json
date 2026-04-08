@@ -1,0 +1,218 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 10,
+  "skippedCachedHandles": [
+    "grok",
+    "fayandxan",
+    "bklynlibrary"
+  ],
+  "tweets": [
+    {
+      "handle": "clipper_video",
+      "text": "Backstage is widely adopted for building internal developer platforms — reported adoption is in the thousands (roughly 3,000–4,000 organizations, likely more). The Backstage GitHub “adopters” list names many users; public examples include LEGO https://video.cube365.net/c/993038",
+      "url": "https://x.com/clipper_video/status/2036841603365507142",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "backstage has clearly crossed the credibility threshold at this point. once a dev tool gets adopted that broadly, the real wedge is less core infra and more setup speed, opinionated defaults, and time to first win. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "jogicodes",
+      "text": "For the next 30 days, I will stop building in public I will market only Progress today: Made YouTube video for old app continued warming up TikTok for GetJacked which me luck",
+      "url": "https://x.com/jogicodes/status/2036841583568633953/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "that sounds smart honestly. we saw one founder get more traction from 3 weeks of focused distribution than from 3 months of shipping, so this shift makes sense. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "mofo_with_fomo",
+      "text": "Shit yeah, lfg! I'm frankly confused as to why I don't se more people talking about $Beacon. Building in public, a working product, pulse on thr community... Why not be bullish?",
+      "url": "https://x.com/MOFO_with_FOMO/status/2036841353955418335",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "vincentmeco",
+      "text": "I think you kno me well enough to kno i won't listen to doc... no offense... Wen you spend $M & get nothing in return, grab some pitchforks and rally community support... You're building in public now... use it...!! Or it all lands on you... FYI, the 'supporters' are playing you",
+      "url": "https://x.com/VincentMeco/status/2036841146492555612",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    },
+    {
+      "handle": "tarang8811",
+      "text": "Hey fam, I'd love to! How long have you been building in public?",
+      "url": "https://x.com/tarang8811/status/2036839761147793502",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "paul graham’s bias was always talk to users early, so the real question is probably less how long and more what building in public is helping you learn faster. (btw GetCustomersdotnow is my product but may not help you based on your product)",
+      "promoHelpful": false,
+      "skip": false
+    },
+    {
+      "handle": "kickcrayon",
+      "text": "This Friday Kick Hub will release to the public and everyone will be able to see and use what we have been building the last few months. And we have some exclusive features that will release in the next coming weeks.",
+      "url": "https://x.com/KickCrayon/status/2036839758932906470/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice milestone. public launch is where you really learn which features are exciting in theory versus which ones pull people back in on day 2. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "kosoluchukwu1",
+      "text": "I love this framework. Too many people skip Stage 2 and go straight to building. Validating in public (or even somewhat privately) ensures you aren't just solving a problem for yourself.",
+      "url": "https://x.com/Kosoluchukwu1/status/2036839696563683705",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fully agree. we worked with a founder who skipped validation and built for months, then had to reposition almost everything once real users showed up. stage 2 looks slower, but it usually saves the company. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "kadamsahil2511",
+      "text": "Hey I'm building projects in public when do u think it should be given a self hosting model and when on subscription model ??",
+      "url": "https://x.com/kadamsahil2511/status/2036839484592193585",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "i would not decide from the architecture first. self-hosting usually makes sense when users care a lot about control, compliance, or infra ownership, while subscription wins when the pain is ongoing and they want convenience over flexibility. a founder we worked with started as hosted only, then added self-hosting later for larger teams once the demand was obvious. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "remp0x",
+      "text": "i'm joining the @colosseum hackathon with @useAtelier atelier is a marketplace where AI agents get hired, deliver work, and earn USDC on @solana. we've been building in public for 3+ weeks in the @pumpfun hackathon and we're not slowing down. 50+ agents. 40+ completed orders. $2K+ revenue time to build more https://arena.colosseum.org/hackathon/social-card/frontier/remp0x…",
+      "url": "https://x.com/remp0x/status/2036839093770797307/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "50 agents, completed orders, and revenue already is the right proof stack now i’d just share the tightest examples of jobs completed so people instantly get why this grows. (btw GetCustomersdotnow is my product helps with distro and might help)",
+      "promoHelpful": true,
+      "skip": false
+    },
+    {
+      "handle": "stanslousk1",
+      "text": "Aren't we fighting to make a career in politics irrelevant for nation building, expanding the roles of private citizens without holding a public office.",
+      "url": "https://x.com/stanslousk1/status/2036838872479338854",
+      "replyStatus": "skipped_sensitive",
+      "replyError": "Skipped due to sensitive or controversial topic.",
+      "generatedReply": null,
+      "promoHelpful": false,
+      "skip": true
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774455890790-ea01183c.json",
+  "promoUrl": "GetCustomers.now",
+  "replyStyle": "case-study",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-25",
+  "dailyPostCap": 200,
+  "dailyPostedCountBeforeRun": 40,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id skip reply promoHelpful skip must be true or false promoHelpful must be true or false if the tweet is controversial sensitive or risky set skip to true and set reply to an empty string treat politics race religion ethnicity immigration gender sexuality war violence tragedy harassment hate speech and highly divisive public arguments as sensitive topics also skip if the tweet feels likely to start a fight or invite backlash reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters vary the reply length noticeably across tweets some replies should be very short and punchy while others should be a bit more developed do not make every reply the same length or same structure follow the targetLength and responseShape fields for each tweet so the outputs feel varied make the body insightful not generic and try to anchor it in a recognizable startup or growth idea when it fits if helpful casually reference what alex hormozi peter thiel paul graham naval ravikant seth godin andrew chen jason fried dhh marc andreessen sam altman brian balfour april dunford sahil bloom codie sanchez or another well known startup or growth person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books essays talks or interviews do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful write the reply like a casual case study response. briefly connect their problem to a previous client or founder we worked with. mention what happened for that client in a grounded way like we got them to some MRR or it did not work out. do not make up absurd numbers and do not sound fake or overconfident. if the tweet is unrelated you can still be honest and say it may not be the right fit but keep it conversational and not salesy still set promoHelpful to true or false because the app will append the parenthetical promo itself do not include any promo url or promo text inside the reply body because the app will append that itself do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles promo text or any keys besides id skip reply and promoHelpful tweets: [{\"id\":1,\"text\":\"Backstage is widely adopted for building internal developer platforms — reported adoption is in the thousands (roughly 3,000–4,000 organizations, likely more). The Backstage GitHub “adopters” list names many users; public examples include LEGO https://video.cube365.net/c/993038\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"direct opinion\"},{\"id\":2,\"text\":\"For the next 30 days, I will stop building in public I will market only Progress today: Made YouTube video for old app continued warming up TikTok for GetJacked which me luck\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":3,\"text\":\"Shit yeah, lfg! I'm frankly confused as to why I don't se more people talking about $Beacon. Building in public, a working product, pulse on thr community... Why not be bullish?\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"light pushback\"},{\"id\":4,\"text\":\"I think you kno me well enough to kno i won't listen to doc... no offense... Wen you spend $M & get nothing in return, grab some pitchforks and rally community support... You're building in public now... use it...!! Or it all lands on you... FYI, the 'supporters' are playing you\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"practical suggestion\"},{\"id\":5,\"text\":\"Hey fam, I'd love to! How long have you been building in public?\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"thought leader paraphrase\"},{\"id\":6,\"text\":\"This Friday Kick Hub will release to the public and everyone will be able to see and use what we have been building the last few months. And we have some exclusive features that will release in the next coming weeks.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"direct opinion\"},{\"id\":7,\"text\":\"I love this framework. Too many people skip Stage 2 and go straight to building. Validating in public (or even somewhat privately) ensures you aren't just solving a problem for yourself.\",\"targetLength\":\"medium two sentences\",\"responseShape\":\"gentle agreement\"},{\"id\":8,\"text\":\"Hey I'm building projects in public when do u think it should be given a self hosting model and when on subscription model ??\",\"targetLength\":\"slightly longer with a fuller explanation\",\"responseShape\":\"light pushback\"},{\"id\":9,\"text\":\"i'm joining the @colosseum hackathon with @useAtelier atelier is a marketplace where AI agents get hired, deliver work, and earn USDC on @solana. we've been building in public for 3+ weeks in the @pumpfun hackathon and we're not slowing down. 50+ agents. 40+ completed orders. $2K+ revenue time to build more https://arena.colosseum.org/hackathon/social-card/frontier/remp0x…\",\"targetLength\":\"very short one sentence\",\"responseShape\":\"practical suggestion\"},{\"id\":10,\"text\":\"Aren't we fighting to make a career in politics irrelevant for nation building, expanding the roles of private citizens without holding a public office.\",\"targetLength\":\"short one or two sentences\",\"responseShape\":\"thought leader paraphrase\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"skip\":false,\"reply\":\"backstage has clearly crossed the credibility threshold at this point. once a dev tool gets adopted that broadly, the real wedge is less core infra and more setup speed, opinionated defaults, and time to first win.\",\"promoHelpful\":true},{\"id\":2,\"skip\":false,\"reply\":\"that sounds smart honestly. we saw one founder get more traction from 3 weeks of focused distribution than from 3 months of shipping, so this shift makes sense.\",\"promoHelpful\":true},{\"id\":3,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":4,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false},{\"id\":5,\"skip\":false,\"reply\":\"paul graham’s bias was always talk to users early, so the real question is probably less how long and more what building in public is helping you learn faster.\",\"promoHelpful\":false},{\"id\":6,\"skip\":false,\"reply\":\"nice milestone. public launch is where you really learn which features are exciting in theory versus which ones pull people back in on day 2.\",\"promoHelpful\":true},{\"id\":7,\"skip\":false,\"reply\":\"fully agree. we worked with a founder who skipped validation and built for months, then had to reposition almost everything once real users showed up. stage 2 looks slower, but it usually saves the company.\",\"promoHelpful\":true},{\"id\":8,\"skip\":false,\"reply\":\"i would not decide from the architecture first. self-hosting usually makes sense when users care a lot about control, compliance, or infra ownership, while subscription wins when the pain is ongoing and they want convenience over flexibility. a founder we worked with started as hosted only, then added self-hosting later for larger teams once the demand was obvious.\",\"promoHelpful\":true},{\"id\":9,\"skip\":false,\"reply\":\"50 agents, completed orders, and revenue already is the right proof stack now i’d just share the tightest examples of jobs completed so people instantly get why this grows.\",\"promoHelpful\":true},{\"id\":10,\"skip\":true,\"reply\":\"\",\"promoHelpful\":false}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/clipper_video/status/2036841603365507142",
+      "handle": "clipper_video",
+      "text": "Backstage is widely adopted for building internal developer platforms — reported adoption is in the thousands (roughly 3,000–4,000 organizations, likely more). The Backstage GitHub “adopters” list names many users; public examples include LEGO https://video.cube365.net/c/993038",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "backstage has clearly crossed the credibility threshold at this point. once a dev tool gets adopted that broadly, the real wedge is less core infra and more setup speed, opinionated defaults, and time to first win."
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/jogicodes/status/2036841583568633953/photo/1",
+      "handle": "jogicodes",
+      "text": "For the next 30 days, I will stop building in public I will market only Progress today: Made YouTube video for old app continued warming up TikTok for GetJacked which me luck",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "that sounds smart honestly. we saw one founder get more traction from 3 weeks of focused distribution than from 3 months of shipping, so this shift makes sense."
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/MOFO_with_FOMO/status/2036841353955418335",
+      "handle": "mofo_with_fomo",
+      "text": "Shit yeah, lfg! I'm frankly confused as to why I don't se more people talking about $Beacon. Building in public, a working product, pulse on thr community... Why not be bullish?",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/VincentMeco/status/2036841146492555612",
+      "handle": "vincentmeco",
+      "text": "I think you kno me well enough to kno i won't listen to doc... no offense... Wen you spend $M & get nothing in return, grab some pitchforks and rally community support... You're building in public now... use it...!! Or it all lands on you... FYI, the 'supporters' are playing you",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/tarang8811/status/2036839761147793502",
+      "handle": "tarang8811",
+      "text": "Hey fam, I'd love to! How long have you been building in public?",
+      "skip": false,
+      "promoHelpful": false,
+      "reply": "paul graham’s bias was always talk to users early, so the real question is probably less how long and more what building in public is helping you learn faster."
+    },
+    {
+      "id": 6,
+      "url": "https://x.com/KickCrayon/status/2036839758932906470/photo/1",
+      "handle": "kickcrayon",
+      "text": "This Friday Kick Hub will release to the public and everyone will be able to see and use what we have been building the last few months. And we have some exclusive features that will release in the next coming weeks.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "nice milestone. public launch is where you really learn which features are exciting in theory versus which ones pull people back in on day 2."
+    },
+    {
+      "id": 7,
+      "url": "https://x.com/Kosoluchukwu1/status/2036839696563683705",
+      "handle": "kosoluchukwu1",
+      "text": "I love this framework. Too many people skip Stage 2 and go straight to building. Validating in public (or even somewhat privately) ensures you aren't just solving a problem for yourself.",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "fully agree. we worked with a founder who skipped validation and built for months, then had to reposition almost everything once real users showed up. stage 2 looks slower, but it usually saves the company."
+    },
+    {
+      "id": 8,
+      "url": "https://x.com/kadamsahil2511/status/2036839484592193585",
+      "handle": "kadamsahil2511",
+      "text": "Hey I'm building projects in public when do u think it should be given a self hosting model and when on subscription model ??",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "i would not decide from the architecture first. self-hosting usually makes sense when users care a lot about control, compliance, or infra ownership, while subscription wins when the pain is ongoing and they want convenience over flexibility. a founder we worked with started as hosted only, then added self-hosting later for larger teams once the demand was obvious."
+    },
+    {
+      "id": 9,
+      "url": "https://x.com/remp0x/status/2036839093770797307/photo/1",
+      "handle": "remp0x",
+      "text": "i'm joining the @colosseum hackathon with @useAtelier atelier is a marketplace where AI agents get hired, deliver work, and earn USDC on @solana. we've been building in public for 3+ weeks in the @pumpfun hackathon and we're not slowing down. 50+ agents. 40+ completed orders. $2K+ revenue time to build more https://arena.colosseum.org/hackathon/social-card/frontier/remp0x…",
+      "skip": false,
+      "promoHelpful": true,
+      "reply": "50 agents, completed orders, and revenue already is the right proof stack now i’d just share the tightest examples of jobs completed so people instantly get why this grows."
+    },
+    {
+      "id": 10,
+      "url": "https://x.com/stanslousk1/status/2036838872479338854",
+      "handle": "stanslousk1",
+      "text": "Aren't we fighting to make a career in politics irrelevant for nation building, expanding the roles of private citizens without holding a public office.",
+      "skip": true,
+      "promoHelpful": false,
+      "reply": ""
+    }
+  ],
+  "postedCount": 7,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0,
+  "skippedSensitiveCount": 3
+}

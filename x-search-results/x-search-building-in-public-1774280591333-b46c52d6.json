@@ -1,0 +1,98 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "sahilfocusing"
+  ],
+  "tweets": [
+    {
+      "handle": "seraleev",
+      "text": "Going public was a move driven by desperation. Nothing else was working. But building in public turned out to be incredibly hard. I still remember those 160 angry comments on Hacker News. It took me years to change how I see myself and not take everything so personally. I’ve experienced all the downsides of building in public: hacking attempts, copies of screenshots, names, icons, stolen creatives. At some point, you just have to accept it. When you work openly, you’ll almost inevitably face negativity first – only later comes trust and acceptance. Many people probably saw my tweets for months before finally hitting «follow». I now have over 15K followers, yet I still catch myself every day wondering whether I should post another tweet or just stay silent.",
+      "url": "https://x.com/seraleev/status/2036106131852976609",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the hidden cost of distribution. hormozi talks about earning attention first before you earn trust and that gap is painful. you’re doing the hard reps most people avoid. keep going it compounds (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "terence52431919",
+      "text": "Trump is a w/a/r cr1m!nal like his counterpart Natanyahu. The killing of children in the girl's school was a deliberate act of criminality. He followed the criminal pattern of the Israeli carnage in Gaza, which is to bomb a public building like a school, or hospital, and bomb again when people gather to help the victims. Trump has been US President for just about 15 months and the mass destruction and misery he is responsible for throughout the world resulting in people's livelihood adversely is mind-boggling. Any person who is gleeful about US attacking any nation is as desp1cable as Trump whom I voted for at three election. Nov. Mid-Term elections cannot come sooner and will surely be a landslide defeat for the GOP in both houses, followed by an impeachment and, very probable, criminal investigations into the Trump family business activities using the White House. Some nations in Asia like the Philippines, Cambodia, Laos and Sri Lanka have reduced their weekly working days to four as a direct result of the energy crisis created by Trump. Iran posed no threat to any nation but, on the contrary, the US has been threatening Iran since 1979.",
+      "url": "https://x.com/Terence52431919/status/2036105382251135294",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a heavy topic and people feel strongly on all sides. probably worth focusing on verified info and productive discussion instead of reacting fast (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "aayansharma91",
+      "text": "Building In Public At 14y/o : Day-7 Last Few Day's Went Great For Building ZeroMRR- - Grown From 147 To 156 Follower's - Added Gamification Badge's - Added Pricing - Added DodoPayment's SDK Today we made ZeroMRR Very Much Fun Builder's Thank's For 150 Follower's Next Stop 175",
+      "url": "https://x.com/AayanSharma91/status/2036105008715125179/photo/1",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is exactly how it starts small consistent wins. thiel would say start with a niche and dominate it. 9 followers + real product updates is momentum keep stacking days (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "campus__media",
+      "text": "The last time Arsenal won that Carabao cup: JOOUST didn't even exist: The university was still 16 years away from being founded as Bondo University College (2009). Lake Victoria was just for fishing: Nobody had thought of building the only public university in Siaya County.",
+      "url": "https://x.com/Campus__MEDIA/status/2036104866712428594",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "wild how fast things change over time puts growth and progress into perspective honestly (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "abril20587311",
+      "text": "I’m building and launching apps, and sharing the journey while connecting with other devs. Trying to grow in public",
+      "url": "https://x.com/Abril20587311/status/2036104087553327465",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is the right play distribution + network at the same time. hormozi always pushes volume of content early to find what sticks. keep sharing even when it feels slow it compounds (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774280591333-b46c52d6.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 35,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Going public was a move driven by desperation. Nothing else was working. But building in public turned out to be incredibly hard. I still remember those 160 angry comments on Hacker News. It took me years to change how I see myself and not take everything so personally. I’ve experienced all the downsides of building in public: hacking attempts, copies of screenshots, names, icons, stolen creatives. At some point, you just have to accept it. When you work openly, you’ll almost inevitably face negativity first – only later comes trust and acceptance. Many people probably saw my tweets for months before finally hitting «follow». I now have over 15K followers, yet I still catch myself every day wondering whether I should post another tweet or just stay silent.\"},{\"id\":2,\"text\":\"Trump is a w/a/r cr1m!nal like his counterpart Natanyahu. The killing of children in the girl's school was a deliberate act of criminality. He followed the criminal pattern of the Israeli carnage in Gaza, which is to bomb a public building like a school, or hospital, and bomb again when people gather to help the victims. Trump has been US President for just about 15 months and the mass destruction and misery he is responsible for throughout the world resulting in people's livelihood adversely is mind-boggling. Any person who is gleeful about US attacking any nation is as desp1cable as Trump whom I voted for at three election. Nov. Mid-Term elections cannot come sooner and will surely be a landslide defeat for the GOP in both houses, followed by an impeachment and, very probable, criminal investigations into the Trump family business activities using the White House. Some nations in Asia like the Philippines, Cambodia, Laos and Sri Lanka have reduced their weekly working days to four as a direct result of the energy crisis created by Trump. Iran posed no threat to any nation but, on the contrary, the US has been threatening Iran since 1979.\"},{\"id\":3,\"text\":\"Building In Public At 14y/o : Day-7 Last Few Day's Went Great For Building ZeroMRR- - Grown From 147 To 156 Follower's - Added Gamification Badge's - Added Pricing - Added DodoPayment's SDK Today we made ZeroMRR Very Much Fun Builder's Thank's For 150 Follower's Next Stop 175\"},{\"id\":4,\"text\":\"The last time Arsenal won that Carabao cup: JOOUST didn't even exist: The university was still 16 years away from being founded as Bondo University College (2009). Lake Victoria was just for fishing: Nobody had thought of building the only public university in Siaya County.\"},{\"id\":5,\"text\":\"I’m building and launching apps, and sharing the journey while connecting with other devs. Trying to grow in public\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"this is the hidden cost of distribution. hormozi talks about earning attention first before you earn trust and that gap is painful. you’re doing the hard reps most people avoid. keep going it compounds (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"this is a heavy topic and people feel strongly on all sides. probably worth focusing on verified info and productive discussion instead of reacting fast (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"this is exactly how it starts small consistent wins. thiel would say start with a niche and dominate it. 9 followers + real product updates is momentum keep stacking days (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"wild how fast things change over time puts growth and progress into perspective honestly (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":5,\"reply\":\"this is the right play distribution + network at the same time. hormozi always pushes volume of content early to find what sticks. keep sharing even when it feels slow it compounds (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/seraleev/status/2036106131852976609",
+      "handle": "seraleev",
+      "text": "Going public was a move driven by desperation. Nothing else was working. But building in public turned out to be incredibly hard. I still remember those 160 angry comments on Hacker News. It took me years to change how I see myself and not take everything so personally. I’ve experienced all the downsides of building in public: hacking attempts, copies of screenshots, names, icons, stolen creatives. At some point, you just have to accept it. When you work openly, you’ll almost inevitably face negativity first – only later comes trust and acceptance. Many people probably saw my tweets for months before finally hitting «follow». I now have over 15K followers, yet I still catch myself every day wondering whether I should post another tweet or just stay silent.",
+      "reply": "this is the hidden cost of distribution. hormozi talks about earning attention first before you earn trust and that gap is painful. you’re doing the hard reps most people avoid. keep going it compounds (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/Terence52431919/status/2036105382251135294",
+      "handle": "terence52431919",
+      "text": "Trump is a w/a/r cr1m!nal like his counterpart Natanyahu. The killing of children in the girl's school was a deliberate act of criminality. He followed the criminal pattern of the Israeli carnage in Gaza, which is to bomb a public building like a school, or hospital, and bomb again when people gather to help the victims. Trump has been US President for just about 15 months and the mass destruction and misery he is responsible for throughout the world resulting in people's livelihood adversely is mind-boggling. Any person who is gleeful about US attacking any nation is as desp1cable as Trump whom I voted for at three election. Nov. Mid-Term elections cannot come sooner and will surely be a landslide defeat for the GOP in both houses, followed by an impeachment and, very probable, criminal investigations into the Trump family business activities using the White House. Some nations in Asia like the Philippines, Cambodia, Laos and Sri Lanka have reduced their weekly working days to four as a direct result of the energy crisis created by Trump. Iran posed no threat to any nation but, on the contrary, the US has been threatening Iran since 1979.",
+      "reply": "this is a heavy topic and people feel strongly on all sides. probably worth focusing on verified info and productive discussion instead of reacting fast (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/AayanSharma91/status/2036105008715125179/photo/1",
+      "handle": "aayansharma91",
+      "text": "Building In Public At 14y/o : Day-7 Last Few Day's Went Great For Building ZeroMRR- - Grown From 147 To 156 Follower's - Added Gamification Badge's - Added Pricing - Added DodoPayment's SDK Today we made ZeroMRR Very Much Fun Builder's Thank's For 150 Follower's Next Stop 175",
+      "reply": "this is exactly how it starts small consistent wins. thiel would say start with a niche and dominate it. 9 followers + real product updates is momentum keep stacking days (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/Campus__MEDIA/status/2036104866712428594",
+      "handle": "campus__media",
+      "text": "The last time Arsenal won that Carabao cup: JOOUST didn't even exist: The university was still 16 years away from being founded as Bondo University College (2009). Lake Victoria was just for fishing: Nobody had thought of building the only public university in Siaya County.",
+      "reply": "wild how fast things change over time puts growth and progress into perspective honestly (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/Abril20587311/status/2036104087553327465",
+      "handle": "abril20587311",
+      "text": "I’m building and launching apps, and sharing the journey while connecting with other devs. Trying to grow in public",
+      "reply": "this is the right play distribution + network at the same time. hormozi always pushes volume of content early to find what sticks. keep sharing even when it feels slow it compounds (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

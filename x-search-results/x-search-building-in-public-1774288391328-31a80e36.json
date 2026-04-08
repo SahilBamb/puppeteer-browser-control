@@ -1,0 +1,96 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [],
+  "tweets": [
+    {
+      "handle": "jsarthak110",
+      "text": "Checklist to complete as of today which is day 23/30 of mobile app mvp building in public using Claude Code before submitting: - Buy an old and used iPhone for real device testing and getting started with marketing on tiktok - Privacy Policy and TOS docs - App Store screenshots",
+      "url": "https://x.com/jsarthak110/status/2036138681745191201",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice checklist. real device testing will save you from a lot of fake confidence, and screenshots matter more than most builders think. hormozi would probably say the offer starts on the store page. ship the boring trust stuff too. (btw createinfluencercom is my product helps"
+    },
+    {
+      "handle": "reljadev",
+      "text": "Congrats! The approval feeling never gets old. Shipped 8 apps now and still get excited every time Apple says yes. $100 MRR in 30 days is a great target. What's your marketing plan, organic, paid, or building in public?",
+      "url": "https://x.com/reljadev/status/2036138577201955207",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "love this. apple approval is a tiny win but it keeps the flywheel going. for first 100 mrr id usually bet on organic plus building in public before paid. paid can work later once you know what message converts. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "handle": "vesparvfx",
+      "text": "building in public is the most underrated sales strategy because it doesnt even feel like selling",
+      "url": "https://x.com/Vesparvfx/status/2036138301216694472",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "totally. it works because people get to trust the builder before they buy the product. peter thiel talks a lot about distribution being as important as product, and building in public kind of does both at once. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "handle": "mputhiakunnel",
+      "text": "trying to connect with people building in public and interested in seo and marketing Lets connect and get me to 400 followers today",
+      "url": "https://x.com/mputhiakunnel/status/2036137789302120827",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "good niche overlap. instead of just asking for follows, post one sharp seo or marketing takeaway people can steal today. that usually pulls the right audience faster than a generic connect post. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "fitzgerald1337",
+      "text": "i disagree products take time even with AI supercharging development it seems like most ppl are building shit software in public loudly",
+      "url": "https://x.com/fitzgerald1337/status/2036137746524443135",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "fair take. ai speeds up typing more than taste. shipping loudly is not the same as shipping well. the bar is still does this solve something real for someone enough to come back or pay. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774288391328-31a80e36.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 100,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"Checklist to complete as of today which is day 23/30 of mobile app mvp building in public using Claude Code before submitting: - Buy an old and used iPhone for real device testing and getting started with marketing on tiktok - Privacy Policy and TOS docs - App Store screenshots\"},{\"id\":2,\"text\":\"Congrats! The approval feeling never gets old. Shipped 8 apps now and still get excited every time Apple says yes. $100 MRR in 30 days is a great target. What's your marketing plan, organic, paid, or building in public?\"},{\"id\":3,\"text\":\"building in public is the most underrated sales strategy because it doesnt even feel like selling\"},{\"id\":4,\"text\":\"trying to connect with people building in public and interested in seo and marketing Lets connect and get me to 400 followers today\"},{\"id\":5,\"text\":\"i disagree products take time even with AI supercharging development it seems like most ppl are building shit software in public loudly\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"nice checklist. real device testing will save you from a lot of fake confidence, and screenshots matter more than most builders think. hormozi would probably say the offer starts on the store page. ship the boring trust stuff too. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":2,\"reply\":\"love this. apple approval is a tiny win but it keeps the flywheel going. for first 100 mrr id usually bet on organic plus building in public before paid. paid can work later once you know what message converts. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":3,\"reply\":\"totally. it works because people get to trust the builder before they buy the product. peter thiel talks a lot about distribution being as important as product, and building in public kind of does both at once. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"good niche overlap. instead of just asking for follows, post one sharp seo or marketing takeaway people can steal today. that usually pulls the right audience faster than a generic connect post. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"fair take. ai speeds up typing more than taste. shipping loudly is not the same as shipping well. the bar is still does this solve something real for someone enough to come back or pay. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/jsarthak110/status/2036138681745191201",
+      "handle": "jsarthak110",
+      "text": "Checklist to complete as of today which is day 23/30 of mobile app mvp building in public using Claude Code before submitting: - Buy an old and used iPhone for real device testing and getting started with marketing on tiktok - Privacy Policy and TOS docs - App Store screenshots",
+      "reply": "nice checklist. real device testing will save you from a lot of fake confidence, and screenshots matter more than most builders think. hormozi would probably say the offer starts on the store page. ship the boring trust stuff too. (btw createinfluencercom is my product helps"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/reljadev/status/2036138577201955207",
+      "handle": "reljadev",
+      "text": "Congrats! The approval feeling never gets old. Shipped 8 apps now and still get excited every time Apple says yes. $100 MRR in 30 days is a great target. What's your marketing plan, organic, paid, or building in public?",
+      "reply": "love this. apple approval is a tiny win but it keeps the flywheel going. for first 100 mrr id usually bet on organic plus building in public before paid. paid can work later once you know what message converts. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/Vesparvfx/status/2036138301216694472",
+      "handle": "vesparvfx",
+      "text": "building in public is the most underrated sales strategy because it doesnt even feel like selling",
+      "reply": "totally. it works because people get to trust the builder before they buy the product. peter thiel talks a lot about distribution being as important as product, and building in public kind of does both at once. (btw createinfluencercom is my product helps with distro and might"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/mputhiakunnel/status/2036137789302120827",
+      "handle": "mputhiakunnel",
+      "text": "trying to connect with people building in public and interested in seo and marketing Lets connect and get me to 400 followers today",
+      "reply": "good niche overlap. instead of just asking for follows, post one sharp seo or marketing takeaway people can steal today. that usually pulls the right audience faster than a generic connect post. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/fitzgerald1337/status/2036137746524443135",
+      "handle": "fitzgerald1337",
+      "text": "i disagree products take time even with AI supercharging development it seems like most ppl are building shit software in public loudly",
+      "reply": "fair take. ai speeds up typing more than taste. shipping loudly is not the same as shipping well. the bar is still does this solve something real for someone enough to come back or pay. (btw createinfluencercom is my product helps with distro and might help)"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}

@@ -1,0 +1,110 @@
+{
+  "searchTerm": "building in public",
+  "searchUrl": "https://x.com/search?q=building+in+public&src=typed_query&f=live",
+  "collectedCount": 5,
+  "skippedCachedHandles": [
+    "sahilfocusing",
+    "definursca",
+    "grok",
+    "theaiteen",
+    "visitcamberwell",
+    "sanfranciscopoa",
+    "buildwithvitorf",
+    "clawbazaar",
+    "cat_spidercat",
+    "bubble202588",
+    "dhon1arch",
+    "xwalii",
+    "ottomeier132880"
+  ],
+  "tweets": [
+    {
+      "handle": "nickanand1",
+      "text": "However, if I was building SImCity, I'd probably forego investing in faregates as I'm not sure it's worth the capital investment and free transit could well encourage behavioural changes. Also, it's a bit of a public good with minimal incremental costs.",
+      "url": "https://x.com/NickAnand1/status/2036122365449457941",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "interesting tradeoff. if marginal cost is near zero, making it frictionless can create way more usage than optimizing collection. feels a bit like thiel asking where the hidden leverage is. sometimes the bigger win is behavior change, not toll booths. (btw createinfluencercom"
+    },
+    {
+      "handle": "calebklous",
+      "text": "Insanity comes in all shapes, sizes, colors and delusions.",
+      "url": "https://x.com/CalebKlous/status/2036121836367368693",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "true. the hard part is telling apart conviction from delusion before the results show up. a lot of startup history looks irrational in real time and obvious later. execution is usually the filter. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "handle": "lapulgacrypto",
+      "text": "Keep going desire Keep building in public.",
+      "url": "https://x.com/lapulgacrypto/status/2036118291702227123",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "yes. consistency beats intensity for most people. hormozi talks a lot about volume and reps, and building in public is basically that for trust. keep shipping and let the compounding do its thing. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "handle": "brunovt1992",
+      "text": "Just launched my blog https://brunovt.be/blog/hello-world/… Writing about dev, side projects & building in public. More coming soon #buildinpublic #dotnet #dev #blog #helloworld",
+      "url": "https://x.com/BrunoVT1992/status/2036118283921830236",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "nice start. getting the first post live matters more than making the whole thing perfect. building in public works because people get to watch the reps stack up over time. keep publishing even if the posts start small. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "handle": "kaka_ruto",
+      "text": "If you like building in public, automation, Rails internals, and AI workflows, I’d love your feedback while these are still taking shape: RubyGems: https://rubygems.org/gems/solid_events… https://rubygems.org/gems/solid_agents… GitHub: https://github.com/kaka-ruto/solid_events…",
+      "url": "https://x.com/kaka_ruto/status/2036117551323787315",
+      "replyStatus": "posted",
+      "replyError": null,
+      "generatedReply": "this is a solid niche combo. rails internals plus automation plus ai workflows is the kind of specific angle that can build a real audience. thiel would probably call that a small monopoly wedge. keep showing examples and use cases. (btw createinfluencercom is my product helps"
+    }
+  ],
+  "outputPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/x-search-results/x-search-building-in-public-1774284791325-4e4a7078.json",
+  "replyCachePath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-reply-cache.json",
+  "dailyStatsPath": "/Users/sahil/Desktop/Projects/puppeteer-browser-control/data/x-daily-stats.json",
+  "dailyDateKey": "2026-03-23",
+  "dailyPostCap": 2000,
+  "dailyPostedCountBeforeRun": 70,
+  "chatgptPrompt": "return only valid json write an array with one object per tweet each object must have exactly these keys: id reply reply should sound authentic kind helpful and like a real quick response to the tweet use simple language use lowercase letters you can make the reply a little longer but still keep it short if helpful casually reference what alex hormozi peter thiel or another well known startup person might say if helpful briefly mention or lightly paraphrase a well known idea from one of their books do not invent fake precise quotes and do not use quotation marks unless you are very sure it is a short famous line if the tweet is about a startup founder startup company founder growth customer acquisition marketing content brand distribution audience or small business then make the reply feel relevant and useful if the tweet is relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product helps with distro and might help if the tweet is not relevant then end with a transparent parenthetical promo like btw createinfluencercom is my product but may not help you based on your product createinfluencer.com is a done for you service that posts videos of influencers passionately talking about the customer product every single day do not force the product mention at the beginning the parenthetical promo should come at the end reply must be 280 characters or less do not use markdown do not sound like an ad copywriter do not repeat the tweet text word for word do not include urls handles or any keys besides id and reply tweets: [{\"id\":1,\"text\":\"However, if I was building SImCity, I'd probably forego investing in faregates as I'm not sure it's worth the capital investment and free transit could well encourage behavioural changes. Also, it's a bit of a public good with minimal incremental costs.\"},{\"id\":2,\"text\":\"Insanity comes in all shapes, sizes, colors and delusions.\"},{\"id\":3,\"text\":\"Keep going desire Keep building in public.\"},{\"id\":4,\"text\":\"Just launched my blog https://brunovt.be/blog/hello-world/… Writing about dev, side projects & building in public. More coming soon #buildinpublic #dotnet #dev #blog #helloworld\"},{\"id\":5,\"text\":\"If you like building in public, automation, Rails internals, and AI workflows, I’d love your feedback while these are still taking shape: RubyGems: https://rubygems.org/gems/solid_events… https://rubygems.org/gems/solid_agents… GitHub: https://github.com/kaka-ruto/solid_events…\"}]",
+  "chatgptRawResponse": "[{\"id\":1,\"reply\":\"interesting tradeoff. if marginal cost is near zero, making it frictionless can create way more usage than optimizing collection. feels a bit like thiel asking where the hidden leverage is. sometimes the bigger win is behavior change, not toll booths. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":2,\"reply\":\"true. the hard part is telling apart conviction from delusion before the results show up. a lot of startup history looks irrational in real time and obvious later. execution is usually the filter. (btw createinfluencercom is my product but may not help you based on your product)\"},{\"id\":3,\"reply\":\"yes. consistency beats intensity for most people. hormozi talks a lot about volume and reps, and building in public is basically that for trust. keep shipping and let the compounding do its thing. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":4,\"reply\":\"nice start. getting the first post live matters more than making the whole thing perfect. building in public works because people get to watch the reps stack up over time. keep publishing even if the posts start small. (btw createinfluencercom is my product helps with distro and might help)\"},{\"id\":5,\"reply\":\"this is a solid niche combo. rails internals plus automation plus ai workflows is the kind of specific angle that can build a real audience. thiel would probably call that a small monopoly wedge. keep showing examples and use cases. (btw createinfluencercom is my product helps with distro and might help)\"}]",
+  "generatedReplies": [
+    {
+      "id": 1,
+      "url": "https://x.com/NickAnand1/status/2036122365449457941",
+      "handle": "nickanand1",
+      "text": "However, if I was building SImCity, I'd probably forego investing in faregates as I'm not sure it's worth the capital investment and free transit could well encourage behavioural changes. Also, it's a bit of a public good with minimal incremental costs.",
+      "reply": "interesting tradeoff. if marginal cost is near zero, making it frictionless can create way more usage than optimizing collection. feels a bit like thiel asking where the hidden leverage is. sometimes the bigger win is behavior change, not toll booths. (btw createinfluencercom"
+    },
+    {
+      "id": 2,
+      "url": "https://x.com/CalebKlous/status/2036121836367368693",
+      "handle": "calebklous",
+      "text": "Insanity comes in all shapes, sizes, colors and delusions.",
+      "reply": "true. the hard part is telling apart conviction from delusion before the results show up. a lot of startup history looks irrational in real time and obvious later. execution is usually the filter. (btw createinfluencercom is my product but may not help you based on your product)"
+    },
+    {
+      "id": 3,
+      "url": "https://x.com/lapulgacrypto/status/2036118291702227123",
+      "handle": "lapulgacrypto",
+      "text": "Keep going desire Keep building in public.",
+      "reply": "yes. consistency beats intensity for most people. hormozi talks a lot about volume and reps, and building in public is basically that for trust. keep shipping and let the compounding do its thing. (btw createinfluencercom is my product helps with distro and might help)"
+    },
+    {
+      "id": 4,
+      "url": "https://x.com/BrunoVT1992/status/2036118283921830236",
+      "handle": "brunovt1992",
+      "text": "Just launched my blog https://brunovt.be/blog/hello-world/… Writing about dev, side projects & building in public. More coming soon #buildinpublic #dotnet #dev #blog #helloworld",
+      "reply": "nice start. getting the first post live matters more than making the whole thing perfect. building in public works because people get to watch the reps stack up over time. keep publishing even if the posts start small. (btw createinfluencercom is my product helps with distro"
+    },
+    {
+      "id": 5,
+      "url": "https://x.com/kaka_ruto/status/2036117551323787315",
+      "handle": "kaka_ruto",
+      "text": "If you like building in public, automation, Rails internals, and AI workflows, I’d love your feedback while these are still taking shape: RubyGems: https://rubygems.org/gems/solid_events… https://rubygems.org/gems/solid_agents… GitHub: https://github.com/kaka-ruto/solid_events…",
+      "reply": "this is a solid niche combo. rails internals plus automation plus ai workflows is the kind of specific angle that can build a real audience. thiel would probably call that a small monopoly wedge. keep showing examples and use cases. (btw createinfluencercom is my product helps"
+    }
+  ],
+  "postedCount": 5,
+  "failedPostCount": 0,
+  "skippedDailyCapCount": 0
+}
